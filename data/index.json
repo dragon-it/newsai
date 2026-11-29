@@ -1,7 +1,42 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T03:40:56.471Z",
+  "updatedAt": "2026-11-29T02:45:48.389Z",
   "reports": [
+    {
+      "lastUpdated": "2026-11-29T02:45:48.375Z",
+      "reportDate": "2026. 11. 29.",
+      "summary": "- 인프라 및 생태계 확장: 국내외 대규모 AI 데이터센터 건립과 인프라 투자가 가속화되며 하드웨어 공급망과 전력 자원 관리가 핵심 과제로 대두됨.\n\n- 산업 현장 및 공공 적용: 발전소 점검, 농업 수확, 행정 보조 등 다양한 실무 영역에 AI 로봇과 솔루션의 현장 도입이 활발히 추진됨.\n\n- 보안 및 제도적 통제 강화: AI 안경 등을 악용한 시험 부정행위와 가짜 광고가 사회적 문제로 대부각되면서 정부와 공공기관의 강력한 규제 및 단속 체계가 마련됨.",
+      "summaryScore": 88,
+      "dailyVelocity": 1.2,
+      "velocityReason": "대규모 AI 데이터센터 신설과 산업 현장 도입 소식이 이어지며 인프라 확장 및 자동화 가속화가 진행됨.",
+      "cumulativeRiskScore": 55.5,
+      "jobRiskScore": 55.5,
+      "riskScoreBreakdown": [
+        {
+          "event": "동해 및 강원 AI 데이터센터 첫 삽",
+          "sign": "+",
+          "impact": 4,
+          "newsIndex": 2
+        },
+        {
+          "event": "AI 기반 가짜 전문가 광고 전면 금지",
+          "sign": "+",
+          "impact": 2,
+          "newsIndex": 14
+        }
+      ],
+      "occupationRisks": [],
+      "occupationAnalysis": {
+        "startDate": "2026-10-31",
+        "endDate": "2026-11-29",
+        "articleCount": 100,
+        "model": "gemini-3.5-flash-lite",
+        "proposedCount": 0,
+        "acceptedCount": 0
+      },
+      "id": "2026-11-29",
+      "fileName": "2026-11-29.json"
+    },
     {
       "lastUpdated": "2026-11-28T03:40:56.451Z",
       "reportDate": "2026. 11. 28.",

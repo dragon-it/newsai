@@ -1,0 +1,86 @@
+{
+  "lastUpdated": "2026-11-29T02:45:48.375Z",
+  "reportDate": "2026. 11. 29.",
+  "summary": "- 인프라 및 생태계 확장: 국내외 대규모 AI 데이터센터 건립과 인프라 투자가 가속화되며 하드웨어 공급망과 전력 자원 관리가 핵심 과제로 대두됨.\n\n- 산업 현장 및 공공 적용: 발전소 점검, 농업 수확, 행정 보조 등 다양한 실무 영역에 AI 로봇과 솔루션의 현장 도입이 활발히 추진됨.\n\n- 보안 및 제도적 통제 강화: AI 안경 등을 악용한 시험 부정행위와 가짜 광고가 사회적 문제로 대부각되면서 정부와 공공기관의 강력한 규제 및 단속 체계가 마련됨.",
+  "summaryScore": 88,
+  "dailyVelocity": 1.2,
+  "velocityReason": "대규모 AI 데이터센터 신설과 산업 현장 도입 소식이 이어지며 인프라 확장 및 자동화 가속화가 진행됨.",
+  "cumulativeRiskScore": 55.5,
+  "jobRiskScore": 55.5,
+  "riskScoreBreakdown": [
+    {
+      "event": "동해 및 강원 AI 데이터센터 첫 삽",
+      "sign": "+",
+      "impact": 4,
+      "newsIndex": 2
+    },
+    {
+      "event": "AI 기반 가짜 전문가 광고 전면 금지",
+      "sign": "+",
+      "impact": 2,
+      "newsIndex": 14
+    }
+  ],
+  "news": [
+    {
+      "title": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래 - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 12:54:00 GMT",
+      "summary": "AI 과학자가 대다수 교육 영역에서 공부의 종말이 올 것이라고 경고하며 기존 교육 및 평가 방식의 전면적인 변화를 시사했다. AI의 급격한 고도화가 학습과 평가 체계 전반에 심오한 도전 과제를 던지고 있다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 4,
+      "investmentImpact": 3
+    },
+    {
+      "title": "'동해 AI 데이터센터' 첫 삽‥\"거대한 전환점\" - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4eWN6c19XRERvcXZsV0xObVNLR0NSN29nZDFpMzhnd05vS0tMaGlwVmlXU2t1dTE1dG9CbGZrNW1oVTgzVnMtS0FYUEg0YVQwd1FwNzNwY21qVUJrOVB1TXNvd1lDYmI2NHhPZWE2MFdrc0tMTWI5U0Zn0gF6QVVfeXFMTWFuSTRMSFFlR2dzV3J2NDlURXloT1piVUg3d29SVkpCT2VVLUliNldiUWZyLUpnQUNKdWFNSzRmaWFpV2h4elNGVmV2a1Z6cUVaQlFyMEFYaVhDTVNlQjZ6elExTFF3dU9YN1NQMnlfQm9hVHY1MHZrb1E?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 22:05:31 GMT",
+      "summary": "아시아 최대 규모의 동해 GS AI데이터센터가 첫 삽을 뜨며 거대한 전환점을 맞이했다. 대규모 인프라 구축을 통해 국내외 AI 연산 수요를 뒷받침할 핵심 거점이 조성될 예정이다.",
+      "importance": 5,
+      "aiImpact": 5,
+      "automationPotential": 2,
+      "investmentImpact": 5
+    },
+    {
+      "title": "아시아 최대 규모 동해 GS AI데이터센터 첫 삽…최대 120조원 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1penppMHc1bExJS0JDaV9RY0NHQXNiNVp4SXY4eklwellMcmQ5eVpSUWpnUy0yUl9JZFlnNnozcWFQMzhFZDJwM0Vhb0w3WVNtUF9seXRZWGVHWFXSAWBBVV95cUxORXJNNXMyNlFER0JiODc0V1B3NkNvUGVzUlNpeGlMX244Uk1BNjVWMW5Camg5OXVMWnZyOWY2WlhMRlhlV185NXZIdWE5ZE5JYzI2eDhiMG9BN3pfM0VlLWE?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 03:03:02 GMT",
+      "summary": "동해안에 아시아 최대 규모의 AI데이터센터 건설이 시작되면서 최대 120조원 규모의 투자 효과가 기대되고 있다. 국가 차원의 인프라 패권 경쟁 속에서 대규모 자본 유치가 본격화되고 있다.",
+      "importance": 5,
+      "aiImpact": 4,
+      "automationPotential": 2,
+      "investmentImpact": 5
+    },
+    {
+      "title": "“인허가 속도 엄청나”…李대통령 혀 내두른 강원 AI 데이터센터 - 동아일보",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01Y2VqZzA5SEIzQmR1SlhfanVnQk9JMXdsYk5ZZE9sVkNmZHR4Ql9lOXNZWlBVVVF0VmptX3Q3djVUbk40ZHV4bGZtZThhNHBKcUlrdXRsUnlrck1pMW1CdUJlczBrcDg2ZFZocmxfTVpMajRYTzY40gFmQVVfeXFMUHg0WmhlTmtWa05EQm5YMjBQTjd0MklLN1lPbGx4RVc1RWU0YXl0X0lnVGxYOW5LVTlSNjlmX2lwWTF0R3BNcVFOcThBamVZancydFJ6b2tCMFZMUFpRb0VCVy1JN0JB?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 03:40:00 GMT",
+      "summary": "강원 AI 데이터센터 건립의 인허가 속도가 엄청나게 빠른 속도로 진행되며 정부의 적극적인 지원이 확인되었다. 국가 차원의 AI 경쟁력 강화를 위한 행정적, 전략적 역량이 총동원되고 있다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 2,
+      "investmentImpact": 4
+    },
+    {
+      "title": "Jaxon, IBM watsonx 파운데이션 모델을 통합한 도메인별 AI 언어 출시로 AI 할루시네이션 문제에 대응 - IBM",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZ2NaSHVMbU5oYmVCVENfVlBNbkh6ZHFZV2hxOVRqRnpHSng4RUZrU1Iza0JUektHT0NyS1M2eGgxYjhmUHJfNTM0bGx5MHpqY0FuMWh1NEQzRGRRLXlHVFhJV2tybE4yamtwY1pXamRNcm1KR1J0eEN1UTRlaHpROWdNMi1SN0hNaEVIOGVUc1JDVXlIWG9XNzJ4alJXY1oyVTBXajBUUmJfLUkwM09ZQjI3eGFTbTkydG5pd24xMFBNbVZZLTMtTW1jM2Y2Uzh6XzdfOWNGTENQb3NHSXJ4LW5qTGhRMUVJbS10MWw4NGZjY1N2RER6aWN5ZTROZw?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 01:19:14 GMT",
+      "summary": "Jaxon이 IBM watsonx 파운데이션 모델을 통합한 도메인별 AI 언어를 출시하여 AI 할루시네이션 문제에 대응하고 있다. 특정 도메인에 특화된 정확도 높은 모델 제공으로 신뢰성이 향상되고 있다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 3,
+      "investmentImpact": 4
+    }
+  ],
+  "occupationRisks": [],
+  "occupationAnalysis": {
+    "startDate": "2026-10-31",
+    "endDate": "2026-11-29",
+    "articleCount": 100,
+    "model": "gemini-3.5-flash-lite",
+    "proposedCount": 0,
+    "acceptedCount": 0
+  },
+  "id": "2026-11-29"
+}
