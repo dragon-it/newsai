@@ -1,5 +1,108 @@
 [
   {
+    "lastUpdated": "2026-11-30T03:04:36.221Z",
+    "reportDate": "2026. 11. 30.",
+    "summary": "- 저작권 및 학습료 논란: 유엔기구에서 한국의 AI 학습료 지불 유인이 적다는 지적을 제기하며 저작권 시장의 한계를 시사함.\n\n- 양자중력 이론 제안: 오픈AI가 GPT-6를 활용해 상대성이론과 양자역학을 연결하는 새로운 양자중력 이론의 실마리를 제안함.\n\n- 스마트도시 및 인재 육성: 국토부가 부산대 등 4곳을 선정하여 AI 및 스마트도시 전문 인재 육성에 나섬.",
+    "summaryScore": 75,
+    "dailyVelocity": 1,
+    "velocityReason": "오픈AI의 과학·이론 연구 적용 및 AI 기술의 학술적 영역 확장 소식이 보도됨.",
+    "cumulativeRiskScore": 55.6,
+    "jobRiskScore": 55.6,
+    "riskScoreBreakdown": [
+      {
+        "event": "OpenAI GPT-6 과학 이론 제안",
+        "sign": "+",
+        "impact": 4,
+        "newsIndex": 2
+      },
+      {
+        "event": "유엔기구 AI 저작권 시장 한계 지적",
+        "sign": "+",
+        "impact": 2,
+        "newsIndex": 1
+      }
+    ],
+    "news": [
+      {
+        "title": "[단독] 유엔기구 “韓, AI 학습료 낼 유인 적다”…저작권 시장 한계 지적 - 중앙일보",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UTThWcWpiVTllRXhFemRTN1B3bWxRU1FVeTNILWd6M2VtRmVTOHNoLTd1OXpYNXctWWV3UUhGLVZwa3FNMkJJay0yUHktUlJWVV9CdlVR?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 20:00:01 GMT",
+        "summary": "유엔기구가 한국의 AI 학습료 지불 유인이 적다고 지적하며 국내 저작권 시장의 구조적 한계를 짚었다. AI 학습 데이터 보상 체계와 관련된 제도적 논의에 영향을 줄 것으로 보인다.",
+        "importance": 4,
+        "aiImpact": 3,
+        "automationPotential": 2,
+        "investmentImpact": 3
+      },
+      {
+        "title": "오픈AI, GPT-6로 새 양자중력 이론 제안…상대성이론·양자역학 연결 실마리 - 지디넷코리아",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkZ05oRFdlcnFkSWxDeENmaGpiRWRCUkttX0UwNUY4ci11b3RuT3JYTmRHbDF3N3hKc29Wamt6NDVHOUpjWnRyamJYeXVaTndJRDhlVDZB?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 00:10:10 GMT",
+        "summary": "오픈AI가 GPT-6를 활용해 상대성이론과 양자역학을 연결하는 새로운 양자중력 이론의 실마리를 제안했다. AI가 단순 텍스트 처리를 넘어 고차원 과학 이론 연구 영역까지 활용 범위를 넓히고 있다.",
+        "importance": 5,
+        "aiImpact": 5,
+        "automationPotential": 4,
+        "investmentImpact": 4
+      },
+      {
+        "title": "요즘 블로그 어딘가 이상하더니…현실이 된 '섬뜩한 이론' [유지희의 ITMI] - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UdlhVMXJrRzZQamRMVVFMSnhiTVFNenRtZXpYMDBieWg3NnAwVnJwX1VBdUNrbElxRm9OeWZrYmFyZjNBY3UxWFllSjdpUG5WeFd1aWo2NzFWdw?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 01:07:01 GMT",
+        "summary": "온라인 블로그와 콘텐츠 생태계에 AI가 생성한 게시물이 범람하며 섬뜩한 현실을 마주하고 있다는 진단이 나왔다. 디지털 콘텐츠의 신뢰 저하와 정보 환경 변화에 대한 우려가 커지고 있다.",
+        "importance": 3,
+        "aiImpact": 3,
+        "automationPotential": 4,
+        "investmentImpact": 2
+      },
+      {
+        "title": "인천시, '글로벌 AI 허브 유치'에 지역사회 맞손 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54UWJ1ekJOTXdBaXpHSEhCSlp5UkdaZVFTakdYdmhYOFZ3azduRjNxUTRGeW9zdC11MEFEMjhndGd4QS1TSHJqXzZhdXZ5V0loWlV0YzZOWFZuVFXSAWBBVV95cUxPejRDclZreHUtSkNyMHVHeW45ZUhuMEZVdnhud2J4bzVHdEU0WVktb2F2dnN3MG1JUkdMdmZyVmlEYlQyQkFpTWoyRmVZekZvQVVSRFRCS1ZkMGdFd3lJU3g?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 02:22:19 GMT",
+        "summary": "인천시와 지역사회가 글로벌 AI 허브 유치를 위해 맞손을 잡고 협력 기반을 다졌다. 지역 경제 활성화와 첨단 산업 인프라 구축을 위한 지자체 차원의 노력이 이어지고 있다.",
+        "importance": 3,
+        "aiImpact": 3,
+        "automationPotential": 2,
+        "investmentImpact": 3
+      },
+      {
+        "title": "국토부, AI·스마트도시 전문인재 육성…부산대 등 4곳 선정 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NZHhZeXRTaEp1ckVYNGJab1BHMlU5Nkk0Rld2MTFnMU1aak1pYXZsX19FOTNSNk94UFBXOWxxU3haWXhIN1E1dHlxd2NaZw?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 02:00:00 GMT",
+        "summary": "국토교통부가 부산대 등 4개 대학을 AI 및 스마트도시 전문 인재 육성 기관으로 선정했다. 도시 인프라와 AI 기술을 융합할 전문 인력을 체계적으로 양성할 계획이다.",
+        "importance": 3,
+        "aiImpact": 3,
+        "automationPotential": 2,
+        "investmentImpact": 3
+      }
+    ],
+    "occupationRisks": [
+      {
+        "occupation": "특수교사",
+        "tasks": [
+          "행정 업무",
+          "반복 업무"
+        ],
+        "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 사회혁신 대상을 수상하며 교육 현장에서의 보조적 도입이 확인됨.",
+        "stage": "현장 도입",
+        "evidence": [
+          {
+            "id": "article-67",
+            "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+            "reportDate": "2026-11-16"
+          }
+        ]
+      }
+    ],
+    "occupationAnalysis": {
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30",
+      "articleCount": 100,
+      "model": "gemini-3.5-flash-lite",
+      "proposedCount": 1,
+      "acceptedCount": 1
+    }
+  },
+  {
     "lastUpdated": "2026-11-29T02:45:48.375Z",
     "reportDate": "2026. 11. 29.",
     "summary": "- 인프라 및 생태계 확장: 국내외 대규모 AI 데이터센터 건립과 인프라 투자가 가속화되며 하드웨어 공급망과 전력 자원 관리가 핵심 과제로 대두됨.\n\n- 산업 현장 및 공공 적용: 발전소 점검, 농업 수확, 행정 보조 등 다양한 실무 영역에 AI 로봇과 솔루션의 현장 도입이 활발히 추진됨.\n\n- 보안 및 제도적 통제 강화: AI 안경 등을 악용한 시험 부정행위와 가짜 광고가 사회적 문제로 대부각되면서 정부와 공공기관의 강력한 규제 및 단속 체계가 마련됨.",
@@ -82,7 +185,8 @@
       "model": "gemini-3.5-flash-lite",
       "proposedCount": 0,
       "acceptedCount": 0
-    }
+    },
+    "id": "2026-11-29"
   },
   {
     "lastUpdated": "2026-11-28T03:40:56.451Z",
@@ -3305,88 +3409,5 @@
       }
     ],
     "id": "2026-10-31"
-  },
-  {
-    "lastUpdated": "2026-10-30T01:29:49.689Z",
-    "reportDate": "2026. 10. 30.",
-    "summary": "- AI 하드웨어 및 인프라 투자 급증: 퓨리오사AI의 대규모 투자 유치 성공으로 국내 AI 반도체 생태계 경쟁력 강화 및 산업 가치 제고.\n\n- AI 활용성 및 비즈니스 고도화: LG CNS의 AI 기반 실적 견인 및 '사람 냄새' 나는 AI 기술 도입을 통해 기업 내 AI 업무 효율과 가치 창출이 가시화됨.\n\n- AI 윤리 및 공공분야 적용 확대: 동의대의 AI 윤리 가이드 제정과 공공데이터 경진대회 성과를 통해 AI의 건전한 활용 문화와 사회적 활용 범위가 점진적으로 확산됨.",
-    "summaryScore": 82,
-    "dailyVelocity": 0.8,
-    "velocityReason": "AI 기술의 기업 현장 도입과 생산성 향상 요구가 가속화되면서, 기존 업무 방식의 대체와 변화가 더욱 구체화되고 있음.",
-    "cumulativeRiskScore": 55,
-    "jobRiskScore": 55,
-    "riskScoreBreakdown": [
-      {
-        "event": "기업 내 AI 실무 도입 가속화",
-        "sign": "+",
-        "impact": 4,
-        "newsIndex": 2
-      },
-      {
-        "event": "LG CNS AI 중심 실적 견인",
-        "sign": "+",
-        "impact": 3,
-        "newsIndex": 3
-      },
-      {
-        "event": "AI 윤리 가이드라인 제정",
-        "sign": "-",
-        "impact": 2,
-        "newsIndex": 4
-      }
-    ],
-    "news": [
-      {
-        "title": "퓨리오사AI, 8200억 규모 투자 유치...기업가치 3.8조원 돌파 - AI타임스",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UM3BUa3RrVnAxc1BjVkV4UWZ4SF91REVmWFRCeDMzRkdZVzZTbHZibHZHUko4azJMd0RBUV81UlVxQUJSdXJNaEpkVjNIR1RpQkx5V1IwTFFxTHBGcTY5WXZpelRmTW5LV3c?oc=5",
-        "pubDate": "Thu, 29 Oct 2026 03:40:49 GMT",
-        "summary": "퓨리오사AI가 8200억 원 규모의 대규모 투자를 유치하며 기업가치 3.8조 원을 돌파했습니다. 국내 AI 반도체 설계 역량이 글로벌 시장에서 인정받고 있음을 시사합니다.",
-        "importance": 5,
-        "aiImpact": 5,
-        "automationPotential": 2,
-        "investmentImpact": 5
-      },
-      {
-        "title": "“후배가 쓴 보고서, 대놓고 AI 썼네요”...이제 ‘사람 냄새’ 풍기는 기술이 돈 - 매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IdEdiS3hSaGk0b0gzNHZTNFlHdHVzd3M1MEozWkw1QzFOMFlpU3gtb0xFSWM2MUMtSVpMY1pPczVENTRGam1kU2JkRTlEUQ?oc=5",
-        "pubDate": "Wed, 28 Oct 2026 08:51:55 GMT",
-        "summary": "AI를 활용한 결과물에 대한 사회적 인식이 변화하며, 기계적인 결과물보다 인간의 감성과 창의성이 반영된 기술이 높은 평가를 받는 추세입니다. 이는 AI와 협업하는 방식의 새로운 기준을 제시합니다.",
-        "importance": 4,
-        "aiImpact": 3,
-        "automationPotential": 4,
-        "investmentImpact": 3
-      },
-      {
-        "title": "LG CNS, 3Q 실적 컨센서스 부합…\"AI·클라우드와 금융이 견인\"(종합) - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5Y3YyUDZUSGQwNE05Y1I5VGxGYlE2emlZb01iMHRqajhZTFM1Skg0bmRhVG9WWEF2ekhCeS1nVngyMWxFb09vNXltU19PMkF5SWFqQmxhRHM0clVxektZZ3E0bjRCVjdGRzNKdEdtOGk?oc=5",
-        "pubDate": "Fri, 30 Oct 2026 00:55:25 GMT",
-        "summary": "LG CNS의 3분기 실적이 AI와 클라우드 사업의 성장으로 인해 시장 기대치에 부합했습니다. 기업의 핵심 비즈니스 모델로서 AI 역량의 실질적인 수익화가 입증되고 있습니다.",
-        "importance": 4,
-        "aiImpact": 4,
-        "automationPotential": 3,
-        "investmentImpact": 4
-      },
-      {
-        "title": "[부산소식] 동의대, 'AI 윤리 및 활용정책 가이드' 제정 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9keHJDRE9LaTdLZ0REM0xqM2tXWkQ0Q2lWa2pWamtIVHNkaV9ESDRrNnRsTXlQQlA4UjN2Y0o3cFUxVlhmX3hFN011cXZ0ZVBkRFNsVXhPYnUtSlnSAWBBVV95cUxPSmphSE9lTG9sWXNTaktoTVE3ZE1HRjBoUmdKbFBhRUFhTDJLT2Y4NFYxT1VTcE5kd29GTXpDdnd5UC16SU9MNFZmRkEzZEdPWnhlbTRQRnNJLWZIRmlWcmY?oc=5",
-        "pubDate": "Fri, 30 Oct 2026 00:49:45 GMT",
-        "summary": "동의대가 AI 윤리 및 활용 정책 가이드를 제정하여 대학 내 AI 활용의 기준을 마련했습니다. 기술 발전 속도에 맞춘 올바른 가이드라인 확립이 더욱 중요해지고 있습니다.",
-        "importance": 3,
-        "aiImpact": 2,
-        "automationPotential": 1,
-        "investmentImpact": 1
-      },
-      {
-        "title": "전남대·마틸로AI, 식약처 '식의약 공공데이터·AI 경진대회' 최우수상 - 머니투데이 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1blJ2Mkt1RHpkblMzNWVNOWZoUkVsLWIzd1F3Vm9TV0lMY2RxMzJ6NkJUZG5JNURiZVZBbk1uSm5YVEZrWkZLcWM2NGVJSFBoSFhsZjVyMG4xR096czNqeVNDaTdHa1B2RkHSAW9BVV95cUxOM0tTOE5ieW04ZHZqY1c1S2U1anlZQ2Vsck1tdjI3TFpCQnNua095a0wwWkF1Y09PYkE1UENmRHlBUzc1bjRzSk1DSTFSLUtlOEFHYWRoR0xZeXVYSXc5Z3QtMUd1TFFHMWRuN3BHWDA?oc=5",
-        "pubDate": "Fri, 30 Oct 2026 01:12:24 GMT",
-        "summary": "전남대와 마틸로AI 팀이 식약처 주관 경진대회에서 최우수상을 수상하며 공공데이터와 AI의 결합 성공 사례를 만들었습니다. 공공 부문에서의 AI 활용 가능성이 꾸준히 증명되고 있습니다.",
-        "importance": 3,
-        "aiImpact": 3,
-        "automationPotential": 2,
-        "investmentImpact": 2
-      }
-    ],
-    "id": "2026-10-30"
   }
 ]

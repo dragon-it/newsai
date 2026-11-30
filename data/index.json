@@ -1,7 +1,60 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T02:45:48.389Z",
+  "updatedAt": "2026-11-30T03:04:36.261Z",
   "reports": [
+    {
+      "lastUpdated": "2026-11-30T03:04:36.221Z",
+      "reportDate": "2026. 11. 30.",
+      "summary": "- 저작권 및 학습료 논란: 유엔기구에서 한국의 AI 학습료 지불 유인이 적다는 지적을 제기하며 저작권 시장의 한계를 시사함.\n\n- 양자중력 이론 제안: 오픈AI가 GPT-6를 활용해 상대성이론과 양자역학을 연결하는 새로운 양자중력 이론의 실마리를 제안함.\n\n- 스마트도시 및 인재 육성: 국토부가 부산대 등 4곳을 선정하여 AI 및 스마트도시 전문 인재 육성에 나섬.",
+      "summaryScore": 75,
+      "dailyVelocity": 1,
+      "velocityReason": "오픈AI의 과학·이론 연구 적용 및 AI 기술의 학술적 영역 확장 소식이 보도됨.",
+      "cumulativeRiskScore": 55.6,
+      "jobRiskScore": 55.6,
+      "riskScoreBreakdown": [
+        {
+          "event": "OpenAI GPT-6 과학 이론 제안",
+          "sign": "+",
+          "impact": 4,
+          "newsIndex": 2
+        },
+        {
+          "event": "유엔기구 AI 저작권 시장 한계 지적",
+          "sign": "+",
+          "impact": 2,
+          "newsIndex": 1
+        }
+      ],
+      "occupationRisks": [
+        {
+          "occupation": "특수교사",
+          "tasks": [
+            "행정 업무",
+            "반복 업무"
+          ],
+          "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 사회혁신 대상을 수상하며 교육 현장에서의 보조적 도입이 확인됨.",
+          "stage": "현장 도입",
+          "evidence": [
+            {
+              "id": "article-67",
+              "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+              "reportDate": "2026-11-16"
+            }
+          ]
+        }
+      ],
+      "occupationAnalysis": {
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-30",
+        "articleCount": 100,
+        "model": "gemini-3.5-flash-lite",
+        "proposedCount": 1,
+        "acceptedCount": 1
+      },
+      "id": "2026-11-30",
+      "fileName": "2026-11-30.json"
+    },
     {
       "lastUpdated": "2026-11-29T02:45:48.375Z",
       "reportDate": "2026. 11. 29.",
@@ -4014,44 +4067,6 @@
       ]
     },
     {
-      "id": "교사",
-      "occupation": "교사",
-      "tasks": [
-        "특수교사 행정 및 반복 업무 처리"
-      ],
-      "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되어 업무 보조 효과가 확인됨.",
-      "stage": "현장 도입",
-      "firstObserved": "2026-11-28",
-      "lastObserved": "2026-11-28",
-      "lastEvidenceDate": "2026-11-16",
-      "evidence": [
-        {
-          "id": "article-57",
-          "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
-          "reportDate": "2026-11-16"
-        }
-      ],
-      "observations": [
-        {
-          "date": "2026-11-28",
-          "stage": "현장 도입",
-          "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되어 업무 보조 효과가 확인됨.",
-          "tasks": [
-            "특수교사 행정 및 반복 업무 처리"
-          ],
-          "evidence": [
-            {
-              "id": "article-57",
-              "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
-              "reportDate": "2026-11-16"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "특수교사",
       "occupation": "특수교사",
       "tasks": [
@@ -4060,10 +4075,10 @@
         "반복 업무",
         "반복적 업무 처리"
       ],
-      "reason": "행정 및 반복 업무를 경감해 주는 AI 솔루션이 도입되어 현장 업무 부담이 줄어들고 있으나 직업 대체가 아닌 보조 수단으로 활용되는 단계임.",
+      "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 사회혁신 대상을 수상하며 교육 현장에서의 보조적 도입이 확인됨.",
       "stage": "현장 도입",
       "firstObserved": "2026-11-16",
-      "lastObserved": "2026-11-26",
+      "lastObserved": "2026-11-30",
       "lastEvidenceDate": "2026-11-16",
       "evidence": [
         {
@@ -4185,6 +4200,61 @@
           "evidence": [
             {
               "id": "article-49",
+              "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+              "reportDate": "2026-11-16"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "stage": "현장 도입",
+          "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 사회혁신 대상을 수상하며 교육 현장에서의 보조적 도입이 확인됨.",
+          "tasks": [
+            "행정 업무",
+            "반복 업무"
+          ],
+          "evidence": [
+            {
+              "id": "article-67",
+              "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+              "reportDate": "2026-11-16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "교사",
+      "occupation": "교사",
+      "tasks": [
+        "특수교사 행정 및 반복 업무 처리"
+      ],
+      "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되어 업무 보조 효과가 확인됨.",
+      "stage": "현장 도입",
+      "firstObserved": "2026-11-28",
+      "lastObserved": "2026-11-28",
+      "lastEvidenceDate": "2026-11-16",
+      "evidence": [
+        {
+          "id": "article-57",
+          "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+          "reportDate": "2026-11-16"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2026-11-28",
+          "stage": "현장 도입",
+          "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되어 업무 보조 효과가 확인됨.",
+          "tasks": [
+            "특수교사 행정 및 반복 업무 처리"
+          ],
+          "evidence": [
+            {
+              "id": "article-57",
               "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
               "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
               "reportDate": "2026-11-16"
