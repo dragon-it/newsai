@@ -1,7 +1,77 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T03:04:36.261Z",
+  "updatedAt": "2026-12-01T10:20:08.496Z",
   "reports": [
+    {
+      "lastUpdated": "2026-12-01T10:20:08.469Z",
+      "reportDate": "2026. 12. 1.",
+      "summary": "- 공공 및 정부 주도 인프라 확장: 정부가 '모두의 AI'를 출시하고 '데이터 배당'을 제안하며 공공 중심의 보급형 AI 생태계 구축에 나서고 있음.\n\n- 피지컬 AI와 산업 현장 도입 가속화: 무인 트럭 및 물류·제조 현장에서의 안전 관리와 자율화 적용을 위한 실증 연구가 활발히 진행됨.\n\n- 웨어러블 AI 기반 시험 보안 강화: AI 안경 등을 악용한 자격시험 부정행위가 잇따라 적발되면서 당국이 전면적인 시험 제도 개편과 대책 마련을 추진함.",
+      "summaryScore": 82,
+      "dailyVelocity": 1.2,
+      "velocityReason": "보급형 AI 모델 출시와 산업 현장의 피지컬 AI 도입 시도가 이어지면서 업무 자동화 가속도가 완만하게 상승함.",
+      "cumulativeRiskScore": 55.7,
+      "jobRiskScore": 55.7,
+      "riskScoreBreakdown": [
+        {
+          "event": "보급형 '모두의 AI' 출시 및 보급",
+          "sign": "+",
+          "impact": 3,
+          "newsIndex": 1
+        },
+        {
+          "event": "피지컬 AI 및 스마트 현장 도입",
+          "sign": "+",
+          "impact": 2,
+          "newsIndex": 4
+        }
+      ],
+      "occupationRisks": [
+        {
+          "occupation": "공무원",
+          "tasks": [
+            "행정 업무 보조",
+            "실무 지원"
+          ],
+          "reason": "정부혁신 박람회 등에서 공무원 업무를 보조하는 AI 솔루션이 선보이며 실무 보조 단계의 도입이 확인됨.",
+          "stage": "현장 도입",
+          "evidence": [
+            {
+              "id": "article-27",
+              "title": "[르포] 공무원 옆자리에 AI가 앉는다…정부혁신 박람회 가보니 - 지디넷코리아",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04d002ak43MklPUmhNRTE4Y1N1TjZvb2t0dnFBNjJjN0ZwdWFBNXM0Z0d1ZmlWNnVVaXl6dHdmZHdFaGVzTUhEci1HaFRieTVwRVRTYlJR?oc=5",
+              "reportDate": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "occupation": "특수교사",
+          "tasks": [
+            "행정 업무",
+            "반복 업무 처리"
+          ],
+          "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되어 업무 부담이 줄어드는 효과가 확인됨.",
+          "stage": "현장 도입",
+          "evidence": [
+            {
+              "id": "article-72",
+              "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+              "reportDate": "2026-11-16"
+            }
+          ]
+        }
+      ],
+      "occupationAnalysis": {
+        "startDate": "2026-11-02",
+        "endDate": "2026-12-01",
+        "articleCount": 100,
+        "model": "gemini-3.5-flash-lite",
+        "proposedCount": 2,
+        "acceptedCount": 2
+      },
+      "id": "2026-12-01",
+      "fileName": "2026-12-01.json"
+    },
     {
       "lastUpdated": "2026-11-30T03:04:36.221Z",
       "reportDate": "2026. 11. 30.",
@@ -3683,12 +3753,13 @@
         "일반 행정 지원 업무",
         "행정 업무 보조",
         "실무 지원 처리",
-        "행정 업무 보조 및 실무 지원"
+        "행정 업무 보조 및 실무 지원",
+        "실무 지원"
       ],
-      "reason": "정부혁신 박람회 등에서 공무원 업무를 보조하는 AI 솔루션이 선보이며 행정 지원 영역으로의 도입이 가시화됨.",
+      "reason": "정부혁신 박람회 등에서 공무원 업무를 보조하는 AI 솔루션이 선보이며 실무 보조 단계의 도입이 확인됨.",
       "stage": "현장 도입",
       "firstObserved": "2026-11-09",
-      "lastObserved": "2026-11-28",
+      "lastObserved": "2026-12-01",
       "lastEvidenceDate": "2026-11-26",
       "evidence": [
         {
@@ -3943,6 +4014,23 @@
               "reportDate": "2026-11-26"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "stage": "현장 도입",
+          "reason": "정부혁신 박람회 등에서 공무원 업무를 보조하는 AI 솔루션이 선보이며 실무 보조 단계의 도입이 확인됨.",
+          "tasks": [
+            "행정 업무 보조",
+            "실무 지원"
+          ],
+          "evidence": [
+            {
+              "id": "article-27",
+              "title": "[르포] 공무원 옆자리에 AI가 앉는다…정부혁신 박람회 가보니 - 지디넷코리아",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04d002ak43MklPUmhNRTE4Y1N1TjZvb2t0dnFBNjJjN0ZwdWFBNXM0Z0d1ZmlWNnVVaXl6dHdmZHdFaGVzTUhEci1HaFRieTVwRVRTYlJR?oc=5",
+              "reportDate": "2026-11-26"
+            }
+          ]
         }
       ]
     },
@@ -4073,12 +4161,13 @@
         "행정 업무",
         "행정 및 반복 업무 처리",
         "반복 업무",
-        "반복적 업무 처리"
+        "반복적 업무 처리",
+        "반복 업무 처리"
       ],
-      "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 사회혁신 대상을 수상하며 교육 현장에서의 보조적 도입이 확인됨.",
+      "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되어 업무 부담이 줄어드는 효과가 확인됨.",
       "stage": "현장 도입",
       "firstObserved": "2026-11-16",
-      "lastObserved": "2026-11-30",
+      "lastObserved": "2026-12-01",
       "lastEvidenceDate": "2026-11-16",
       "evidence": [
         {
@@ -4217,6 +4306,23 @@
           "evidence": [
             {
               "id": "article-67",
+              "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+              "reportDate": "2026-11-16"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "stage": "현장 도입",
+          "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되어 업무 부담이 줄어드는 효과가 확인됨.",
+          "tasks": [
+            "행정 업무",
+            "반복 업무 처리"
+          ],
+          "evidence": [
+            {
+              "id": "article-72",
               "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
               "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
               "reportDate": "2026-11-16"
