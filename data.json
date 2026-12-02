@@ -1,5 +1,90 @@
 [
   {
+    "lastUpdated": "2026-12-02T17:12:06.183Z",
+    "reportDate": "2026. 12. 3.",
+    "summary": "- 일상 및 공공 영역의 AI 에이전트 확산: 전화, 카카오톡, TV 등을 통해 대국민 AI 서비스가 도입되고 기차표 예매나 식당 예약 등 일상 업무를 자동화하는 에이전트 서비스가 본격화됨.\n\n- 웨어러블 AI 기기와 보안 위협 대두: AI 안경 등을 활용한 부정행위 사례가 잇따라 적발되면서 공공 시험 제도의 보안 기준 강화와 당국의 규제가 시급한 현안으로 부상함.\n\n- 인프라 패권 경쟁과 공급망 재편: 대규모 AI 데이터센터 건립과 하드웨어 투자가 지속되는 한편, 반도체 수출 통제 및 지정학적 리스크를 둘러싼 글로벌 공급망의 불확실성이 커짐.",
+    "summaryScore": 88,
+    "dailyVelocity": 1.5,
+    "velocityReason": "AI 에이전트 서비스의 대중화와 예약·구매 등 실무 업무 자동화 확산으로 일자리 자동화 속도가 완만하게 가속화됨.",
+    "cumulativeRiskScore": 55.9,
+    "jobRiskScore": 55.9,
+    "riskScoreBreakdown": [
+      {
+        "event": "AI 에이전트 서비스 상용화 및 확대",
+        "sign": "+",
+        "impact": 4,
+        "newsIndex": 1
+      },
+      {
+        "event": "기업들의 AI 에이전트 차단 대응",
+        "sign": "+",
+        "impact": 2,
+        "newsIndex": 2
+      }
+    ],
+    "news": [
+      {
+        "title": "대국민 AI 서비스 ‘모두의 AI’로 확정... 15일부터 전화·카톡·TV로 이용 - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWpnc0Z4cTJOMlNNbUVlMEZEd0NzSUtjNl9YZmF5UEQ2MzdqQXJPa3ZZdU5KMXBiSEFTWlFkYXk3N0E0OElSSzcxNTlESS04YU9zMHFZbGR2OFA4T3plTW9yQlFGN2NWOVMta2JHX2pPMjItNnFIODBhMEFBb1JOUi1OWQ?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 02:05:45 GMT",
+        "summary": "정부가 대국민 AI 서비스인 '모두의 AI'를 확정하고 전화, 카톡, TV 등 다양한 채널을 통해 15일부터 제공한다. 고성능 AI의 접근성을 높여 공공 및 대중적 활용을 가속화할 전망이다.",
+        "importance": 5,
+        "aiImpact": 4,
+        "automationPotential": 4,
+        "investmentImpact": 4
+      },
+      {
+        "title": "AI비서가 기차표·경품 싹쓸이… 차단 나선 기업들 - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaXhPdTkzQml4RmRNZTNDcVlWQWcwTm04aV9WbHgzbE9VMEJLUHYyVzFZMG96Mm85emJ3dm9ZRzJBVDVJM3JBMXhHN2xXeXgtbVkxdV9VdkJCb2JFSjRZdVQzN1NYelp3MkxCSE9GOU1BSTI1ZU1PSFVKSjZGeVBQYmRaS0Q0Y09xaGJKTm9PRXE?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 15:46:00 GMT",
+        "summary": "AI 비서가 기차표 예매와 경품 수령을 싹쓸이하는 현상이 발생하자 기업들이 차단 조치에 나섰다. 에이전트 서비스의 급격한 확산이 기존 서비스 운영 방식에 새로운 과제를 던지고 있다.",
+        "importance": 4,
+        "aiImpact": 4,
+        "automationPotential": 4,
+        "investmentImpact": 3
+      },
+      {
+        "title": "“내일 부산행 기차표 끊어줘”… 모두의 AI로 예매 - 동아일보",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrWDdRU0R6emgzTE9EUmhtdjdDWUprR1ZmMVhodTNTSHI0a0NkYkVxVTZxeWNzeHFUUXRpOWxzbnMwYm9SaHBGZFN0X3VkMnNxcmhuUnVETGpSTFluckttLWt0WERFYnZDUWhYdmV6eG12TzZ2NWfSAWZBVV95cUxOVjVBMXJsSm04Ri1pN2tWdmJjUUhWMFNUNmdjb041aUV3aDFRQkJPb3Z4TzF6V1c0Z212TTBXcWhxdUhZQkZRbVpGRFF4a2puS1hQR3dkME9nWmdpY1NqTzRDWkU5WVE?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 15:30:00 GMT",
+        "summary": "‘모두의 AI’ 서비스를 활용해 음성이나 텍스트로 부산행 기차표를 예매하는 등 일상생활 속 AI 예매가 가능해졌다. 사용자의 편의를 높이는 에이전트 기능이 실생활에 빠르게 스며들고 있다.",
+        "importance": 4,
+        "aiImpact": 4,
+        "automationPotential": 4,
+        "investmentImpact": 3
+      },
+      {
+        "title": "메타 뮤즈, 이달 韓 상륙 …국내 AI 에이전트 시장 지각변동 예고 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMRUY1alZ6dER3RjRPQ1YwNGdYUFQwZTdfVWhyVTRaeFBnYnd0VkM4akVfVTJabEZ2Zm84RTFLTVJ3Rm1HOGNVOGtJdEVzdw?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 05:53:03 GMT",
+        "summary": "메타의 '뮤즈'가 이달 한국 시장에 상륙할 예정으로 국내 AI 에이전트 시장에 지각변동을 예고하고 있다. 글로벌 빅테크의 진입으로 국내 에이전트 시장 경쟁이 한층 치열해질 전망이다.",
+        "importance": 4,
+        "aiImpact": 4,
+        "automationPotential": 3,
+        "investmentImpact": 4
+      },
+      {
+        "title": "에이전트 AI 어떻게 쓸 것인가[청계광장] - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NQ2VyNnZDNFNrTl82Ni16bzdmRWFiekJpSkFIbU9vUm1BUl9VYlhqazU0cEZhWjNPWlkzdDhtMklSOUJ4dDZEVFMyOXMtMHZTY2JXOUJVanQ0ZDZlWGE3cWNtOEJILURmbVMw0gFwQVVfeXFMTWJVeFgyRVp4U2xOZHEwOHYxWTRickwzUUtkQ3d6c0cydV9RcVJUYjVPbUhoM3FWcFBHTXJQU29qcnFfWmNJZWZxeXBlWkNxY3hMMmRwQjdjZFVTdU5jcUoxT2N0cGNDcDdzSXhVcWdLaQ?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 17:00:00 GMT",
+        "summary": "에이전트 AI의 활용 방안과 실무 적용에 대한 기대와 과제가 조명되고 있다. 단순 정보 검색을 넘어 사용자를 대신해 실제 업무를 수행하는 에이전트 기술의 영향력이 커지고 있다.",
+        "importance": 3,
+        "aiImpact": 3,
+        "automationPotential": 4,
+        "investmentImpact": 3
+      }
+    ],
+    "occupationRisks": [],
+    "occupationAnalysis": {
+      "startDate": "2026-11-04",
+      "endDate": "2026-12-03",
+      "articleCount": 100,
+      "model": "gemini-3.5-flash-lite",
+      "proposedCount": 0,
+      "acceptedCount": 0
+    }
+  },
+  {
     "lastUpdated": "2026-12-01T10:20:08.469Z",
     "reportDate": "2026. 12. 1.",
     "summary": "- 공공 및 정부 주도 인프라 확장: 정부가 '모두의 AI'를 출시하고 '데이터 배당'을 제안하며 공공 중심의 보급형 AI 생태계 구축에 나서고 있음.\n\n- 피지컬 AI와 산업 현장 도입 가속화: 무인 트럭 및 물류·제조 현장에서의 안전 관리와 자율화 적용을 위한 실증 연구가 활발히 진행됨.\n\n- 웨어러블 AI 기반 시험 보안 강화: AI 안경 등을 악용한 자격시험 부정행위가 잇따라 적발되면서 당국이 전면적인 시험 제도 개편과 대책 마련을 추진함.",
@@ -117,7 +202,8 @@
       "model": "gemini-3.5-flash-lite",
       "proposedCount": 2,
       "acceptedCount": 2
-    }
+    },
+    "id": "2026-12-01"
   },
   {
     "lastUpdated": "2026-11-30T03:04:36.221Z",
@@ -3364,88 +3450,5 @@
       }
     ],
     "id": "2026-11-02"
-  },
-  {
-    "lastUpdated": "2026-11-01T00:36:46.608Z",
-    "reportDate": "2026. 11. 1.",
-    "summary": "- 공공 부문 AI 도입 가속화: 네덜란드 등 공공 영역에서 AI를 통한 업무 효율성 실험이 진행되며 행정 직무 재편 가능성이 논의되고 있음.\n\n- 온디바이스 및 우주 AI 확장: 구글의 인터넷 연결 없는 제미나이 라이브 개발과 우주 데이터센터를 통한 AI 연산 실험은 AI의 적용 범위를 지상에서 궤도까지 대폭 확장함.\n\n- AI 시장 및 기업 가치 변동: 앤스로픽 등 AI 기업의 상장 이슈가 주식 시장의 주요 화두로 떠오르며 투자자들의 AI 기업 평가에 대한 관심이 집중되고 있음.",
-    "summaryScore": 82,
-    "dailyVelocity": 1.2,
-    "velocityReason": "공공 부문의 AI 도입 실험과 온디바이스 AI 기술 진보가 결합하여 직무 자동화의 범위를 확장한 것이 핵심임.",
-    "cumulativeRiskScore": 55.2,
-    "jobRiskScore": 55.2,
-    "riskScoreBreakdown": [
-      {
-        "event": "네덜란드 공공 부문 AI 업무 대체 실험",
-        "sign": "+",
-        "impact": 4,
-        "newsIndex": 1
-      },
-      {
-        "event": "온디바이스 AI(제미나이 라이브) 개발",
-        "sign": "+",
-        "impact": 2,
-        "newsIndex": 2
-      },
-      {
-        "event": "AI 기업 상장으로 인한 시장 변동성 확대",
-        "sign": "+",
-        "impact": 3,
-        "newsIndex": 5
-      }
-    ],
-    "news": [
-      {
-        "title": "AI가 공무원을 대체한다면…네덜란드의 실험[딥다이브] - 동아일보",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56RnVJLXNjWVJRbVpULWtuY0R2ZnU0TnI2NFZVVzk3NWdrOEZEMjlpOHpDR3BCWXJLQVBDNVp0VHl6amZyODVMSXkyZzNvX1hYNXFrXzBGT3ZQbkhYOUIwbC1EUHktbE9pTWxWX3ZBRXVSNVR6WUHSAWZBVV95cUxOektsald5VkkxbGpyaVpwMXZXT0N4TFE0SE5ya2txRmNVNjUya0hUWGRXT1FQR0VvRDFlNUZLN1B3ODdNc2dmRmdpOXVLM0ZjMFI4N2xWUzJIc3NGbloxZHlFQ1NPdnc?oc=5",
-        "pubDate": "Sat, 31 Oct 2026 01:00:00 GMT",
-        "summary": "네덜란드가 공무원 업무에 AI를 도입하여 행정 효율성을 검증하는 실험을 진행 중입니다. 이는 단순 행정 업무의 자동화와 향후 공공 일자리 구조 변화에 대한 중요한 지표가 될 전망입니다.",
-        "importance": 4,
-        "aiImpact": 4,
-        "automationPotential": 5,
-        "investmentImpact": 2
-      },
-      {
-        "title": "구글, 인터넷 없이 작동하는 '제미나이 라이브' 개발 중 - AI타임스",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pS3pSS0VUdnlLRVRwX0ttQXhxMUxWOHdoa2k1ODdRdDhpa1JnR3doY1hmUkVXWXI2MU1JdG9XVGh3M1RTdDhqWElnd0tzZzVvXzZBQ0xWVGVaR0g2aTVuUEt4S0MzWWtUV1E?oc=5",
-        "pubDate": "Sat, 31 Oct 2026 23:13:28 GMT",
-        "summary": "구글이 인터넷 연결 없이도 구동 가능한 '제미나이 라이브'를 개발 중입니다. 이는 데이터 보안과 반응 속도를 향상시켜 모바일 기기에서의 AI 활용도를 비약적으로 높일 것으로 보입니다.",
-        "importance": 4,
-        "aiImpact": 5,
-        "automationPotential": 3,
-        "investmentImpact": 4
-      },
-      {
-        "title": "\"아래엔 푸른 구슬\"…구글 첫 우주데이터센터 AI 응답은 시 한편 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hNFhaRXNweG5IeldpZkRzZW9uUG1sdVZCV214MmxCQXZCLTlKZ2JLVWV1QjZIN0ZEUTVvV3B2SHZPOEJEdWpGcnZoTWJyWm9qNmV2ZXdLX3lvRjjSAWBBVV95cUxOUUhwYmJmV0dJa3ZlTENabTRYdndmMGFXWnY1R3hTNFRWT1p5bGt3ZDBQbVBFaEFGeHZzSDkwRWlDVzdGUnRXRFp5bi0tSk1sWXhVb3RNcFJwNEZOMlVuSUc?oc=5",
-        "pubDate": "Sat, 31 Oct 2026 00:38:02 GMT",
-        "summary": "구글이 우주 데이터센터 환경에서 AI가 생성한 시를 공개하며 궤도 연산 실험의 성공을 알렸습니다. 우주 공간에서의 AI 연산 가능성을 입증하여 향후 우주 산업과 AI의 결합이 가속화될 것입니다.",
-        "importance": 3,
-        "aiImpact": 4,
-        "automationPotential": 1,
-        "investmentImpact": 3
-      },
-      {
-        "title": "구글 TPU 우주서 첫 ‘시’ 썼다…궤도 AI 연산 실험 본궤도 - 매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xbXlYRFFNZE9vWGMteHN1VmhjaDNUM2EtVzlDektMZWlkb2VscFdHWkJXcnlNNUs4Ym9jZzhHdVBfX2pfbC1mX2p2cmhLdw?oc=5",
-        "pubDate": "Sat, 31 Oct 2026 20:35:07 GMT",
-        "summary": "구글 TPU를 활용한 우주 공간에서의 AI 연산 실험이 본궤도에 올랐습니다. 극한 환경에서의 AI 성능 검증은 향후 우주 개발 인프라 구축의 핵심적인 기술적 이정표가 될 것입니다.",
-        "importance": 3,
-        "aiImpact": 4,
-        "automationPotential": 1,
-        "investmentImpact": 3
-      },
-      {
-        "title": "코스피 절반 넘는 AI 공룡 앤스로픽 상장… 내 주식 괜찮을까 - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTk80Y2dQaXZ6bVhDTXRzNXp2RXdudFpSeTV2dDE4Q2FOM2pXU3RjMzZTeGNxYU9jUHlQWERpOTRJMDBoRjBmS3c0UWhGZ3E4eWZnVUFLSS1iMnVYU0s2VkNGS2dSSHI1ZDFRSEVlekFPQUZITnNvUzgxWlMwbXJtdVdkUlZveWdfNnZoLUJn?oc=5",
-        "pubDate": "Sat, 31 Oct 2026 23:37:00 GMT",
-        "summary": "AI 기업 앤스로픽의 상장 논의가 코스피 시장 전체에 큰 관심을 불러일으키고 있습니다. AI 산업의 성장과 기업 가치 평가에 대한 투자자들의 기대와 우려가 교차하고 있습니다.",
-        "importance": 5,
-        "aiImpact": 3,
-        "automationPotential": 2,
-        "investmentImpact": 5
-      }
-    ],
-    "id": "2026-11-01"
   }
 ]
