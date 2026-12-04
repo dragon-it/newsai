@@ -1,7 +1,42 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T17:12:06.206Z",
+  "updatedAt": "2026-12-04T10:53:48.112Z",
   "reports": [
+    {
+      "lastUpdated": "2026-12-04T10:53:47.953Z",
+      "reportDate": "2026. 12. 4.",
+      "summary": "- 인프라 투자 및 공급망 변동: 오픈AI 관련 이슈와 지정학적 규제가 겹치며 국내 증시 및 하드웨어 수급 전반에 큰 변동성이 유발됨.\n\n- 하드웨어 및 반도체 경쟁 심화: 탈엔비디아 기조 속에서 AWS, 구글, 오픈AI 등 빅테크 간의 AI 칩 경쟁과 우회 공급망 차단 조치가 본격화됨.\n\n- 에이전트 및 서비스 확장: 구글의 예약·구매 AI 비서 무료 확대 등 일상 영역으로 에이전트 서비스가 빠르게 침투하고 있음.",
+      "summaryScore": 88,
+      "dailyVelocity": 1.2,
+      "velocityReason": "오픈AI 관련 시장 충격과 빅테크 간 하드웨어 경쟁 심화로 AI 기술 확산 속도가 완만하게 가속됨.",
+      "cumulativeRiskScore": 56,
+      "jobRiskScore": 56,
+      "riskScoreBreakdown": [
+        {
+          "event": "오픈AI 관련 시장 충격 및 증시 변동",
+          "sign": "+",
+          "impact": 4,
+          "newsIndex": 1
+        },
+        {
+          "event": "빅테크 간 AI 칩 경쟁 및 공급망 재편",
+          "sign": "+",
+          "impact": 3,
+          "newsIndex": 4
+        }
+      ],
+      "occupationRisks": [],
+      "occupationAnalysis": {
+        "startDate": "2026-11-05",
+        "endDate": "2026-12-04",
+        "articleCount": 100,
+        "model": "gemini-3.5-flash-lite",
+        "proposedCount": 0,
+        "acceptedCount": 0
+      },
+      "id": "2026-12-04",
+      "fileName": "2026-12-04.json"
+    },
     {
       "lastUpdated": "2026-12-02T17:12:06.183Z",
       "reportDate": "2026. 12. 3.",

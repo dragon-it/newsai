@@ -1,5 +1,90 @@
 [
   {
+    "lastUpdated": "2026-12-04T10:53:47.953Z",
+    "reportDate": "2026. 12. 4.",
+    "summary": "- 인프라 투자 및 공급망 변동: 오픈AI 관련 이슈와 지정학적 규제가 겹치며 국내 증시 및 하드웨어 수급 전반에 큰 변동성이 유발됨.\n\n- 하드웨어 및 반도체 경쟁 심화: 탈엔비디아 기조 속에서 AWS, 구글, 오픈AI 등 빅테크 간의 AI 칩 경쟁과 우회 공급망 차단 조치가 본격화됨.\n\n- 에이전트 및 서비스 확장: 구글의 예약·구매 AI 비서 무료 확대 등 일상 영역으로 에이전트 서비스가 빠르게 침투하고 있음.",
+    "summaryScore": 88,
+    "dailyVelocity": 1.2,
+    "velocityReason": "오픈AI 관련 시장 충격과 빅테크 간 하드웨어 경쟁 심화로 AI 기술 확산 속도가 완만하게 가속됨.",
+    "cumulativeRiskScore": 56,
+    "jobRiskScore": 56,
+    "riskScoreBreakdown": [
+      {
+        "event": "오픈AI 관련 시장 충격 및 증시 변동",
+        "sign": "+",
+        "impact": 4,
+        "newsIndex": 1
+      },
+      {
+        "event": "빅테크 간 AI 칩 경쟁 및 공급망 재편",
+        "sign": "+",
+        "impact": 3,
+        "newsIndex": 4
+      }
+    ],
+    "news": [
+      {
+        "title": "오픈AI 악재에…3% 올랐다가 5% 빠졌다가 '롤러코스피' - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MM2VXU1Y1cmk3ZXNuWndFS21WYkxqRFY3a3VtVHMtTFRCZ0dxOUREdURUMmdZUHpKNlllRXpfMHZZaXNlcFlrT0dTZDllMlJkc01XWnpCRTJ4Zw?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 06:50:46 GMT",
+        "summary": "오픈AI 관련 악재가 부각되면서 국내 증시가 큰 폭의 롤러코스터 장세를 보였다. 글로벌 AI 생태계의 불확실성이 국내 금융 시장에 직접적인 충격을 주었다.",
+        "importance": 4,
+        "aiImpact": 3,
+        "automationPotential": 1,
+        "investmentImpact": 5
+      },
+      {
+        "title": "상승세 타던 코스피 '오픈AI 암초'에 급락마감…반등세 꺾이나(종합) - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IZHd1NjFaRG5XMm12dEp0Rmc2Q1hNQ1dWeGFiTmxldTdrTDdzX1RwcG5xdzlZY0x3YUVXcDMwMFlkeW1Sb2NKdEdTeWwyM3NuS29KekRPRzRyQknSAWBBVV95cUxOVW4wUnctRDMxUEdJWmNOR2duaHVRU1hvLXlkR0JRalYxQVhHTXRDbzNuSWFFWG01MzhUM1E0LV9jZ0NCamotY0VHeGRZd0d2S2NPbEdzNEI3bDBreDlVUTQ?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 07:30:36 GMT",
+        "summary": "상승세를 이어가던 코스피가 오픈AI 쇼크의 영향으로 급락 마감했다. AI 업계의 리스크가 자본 시장 전반의 반등세를 꺾는 주요 요인으로 작용했다.",
+        "importance": 4,
+        "aiImpact": 3,
+        "automationPotential": 1,
+        "investmentImpact": 5
+      },
+      {
+        "title": "[亞증시-종합] 오픈AI 쇼크에 일제히 급락 - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pVXZZTG1oZGlyYWI0RWtNUGtxalF1R2ZGZVk5M3F3RDdPTGVVWmFQM1A5RWhkeDlvUFJiMXJkY014aGhBMVdSdzhrZ05WMlZqeHo2S1Y4YzQzdlpkOTZKbnhWeWVPRGl2Qy1PMWt2X0E?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 10:16:26 GMT",
+        "summary": "오픈AI 쇼크의 여파로 아시아 증시가 일제히 급락세를 기록했다. 지역 경제와 증시가 글로벌 빅테크의 동향에 크게 의존하고 있음을 방증한다.",
+        "importance": 4,
+        "aiImpact": 3,
+        "automationPotential": 1,
+        "investmentImpact": 5
+      },
+      {
+        "title": "젠슨 황 리스크, '탈엔비디아' 부추기나…AWS·구글·오픈AI, AI칩 경쟁 본격화 - 지디넷코리아",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12Wkd6RjFvUGoxX196WkU5RUEzSXY5elVZQ3dUQmV4dUtTZVlPanV2R3Bnd3UzbGdjdkNmaEF1N1RVREphbzlCNzBWZW1vWWVWbUJqUDhR?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 01:01:53 GMT",
+        "summary": "젠슨 황 리스크 속에서 AWS, 구글, 오픈AI 등 빅테크 기업들이 AI 칩 개발과 확보 경쟁에 본격적으로 뛰어들었다. 탈엔비디아 움직임이 가속화되는 양상이다.",
+        "importance": 5,
+        "aiImpact": 5,
+        "automationPotential": 2,
+        "investmentImpact": 5
+      },
+      {
+        "title": "\"엔비디아 AI 칩 中 거쳐 이란 군사용 활용돼\" - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUUFWRWVoQk11NXNEVV9yVlFxVzJEYnN2UlpGcXV4a3lIQUFzNWhLaWx4NjBHbEtkbHFOOVp5VkhrT25lcGwtcVFnTG8xUXBMTWxmZXg1RV9pU3NYTmFSNVpOY0hia0FXbjZUNDh3cFJrdHlYUXNtT3VxZ3N5ZEFMQkFKWQ?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 05:04:00 GMT",
+        "summary": "엔비디아 AI 칩이 중국을 우회하여 이란의 군사적 목적으로 활용된 정황이 제기되었다. 미국의 대중국 반도체 수출 통제망과 하드웨어 유통 경로에 대한 엄격한 감시가 요구되고 있다.",
+        "importance": 4,
+        "aiImpact": 4,
+        "automationPotential": 1,
+        "investmentImpact": 4
+      }
+    ],
+    "occupationRisks": [],
+    "occupationAnalysis": {
+      "startDate": "2026-11-05",
+      "endDate": "2026-12-04",
+      "articleCount": 100,
+      "model": "gemini-3.5-flash-lite",
+      "proposedCount": 0,
+      "acceptedCount": 0
+    }
+  },
+  {
     "lastUpdated": "2026-12-02T17:12:06.183Z",
     "reportDate": "2026. 12. 3.",
     "summary": "- 일상 및 공공 영역의 AI 에이전트 확산: 전화, 카카오톡, TV 등을 통해 대국민 AI 서비스가 도입되고 기차표 예매나 식당 예약 등 일상 업무를 자동화하는 에이전트 서비스가 본격화됨.\n\n- 웨어러블 AI 기기와 보안 위협 대두: AI 안경 등을 활용한 부정행위 사례가 잇따라 적발되면서 공공 시험 제도의 보안 기준 강화와 당국의 규제가 시급한 현안으로 부상함.\n\n- 인프라 패권 경쟁과 공급망 재편: 대규모 AI 데이터센터 건립과 하드웨어 투자가 지속되는 한편, 반도체 수출 통제 및 지정학적 리스크를 둘러싼 글로벌 공급망의 불확실성이 커짐.",
@@ -82,7 +167,8 @@
       "model": "gemini-3.5-flash-lite",
       "proposedCount": 0,
       "acceptedCount": 0
-    }
+    },
+    "id": "2026-12-03"
   },
   {
     "lastUpdated": "2026-12-01T10:20:08.469Z",
@@ -3367,88 +3453,5 @@
       }
     ],
     "id": "2026-11-03"
-  },
-  {
-    "lastUpdated": "2026-11-02T01:10:29.518Z",
-    "reportDate": "2026. 11. 2.",
-    "summary": "- AI 모델의 신뢰성 및 한계 노출: AI가 인간의 실수를 학습하거나 모방하는 한계가 확인되며, 모델의 안정적인 활용에 대한 의문이 제기됨.\n\n- AI 시장 거품론 및 금융 우려: 앤트로픽의 상장과 관련하여 빅테크의 과도한 투자에 대한 경고와 금융권의 신용 등급 우려가 커지며 시장 변동성이 확대됨.\n\n- 산업 현장의 실질적 협력 가속: 지멘스와 네이버의 협력처럼 AI가 제조 및 물류 등 산업 현장에 직접 적용되는 구체적이고 생산적인 협력 사례가 늘고 있음.",
-    "summaryScore": 72,
-    "dailyVelocity": 0.2,
-    "velocityReason": "AI의 기술적 한계와 시장의 수익성 우려가 대두되면서 급격한 자동화보다는 내실을 다지는 흐름으로 전환되는 추세임.",
-    "cumulativeRiskScore": 55.2,
-    "jobRiskScore": 55.2,
-    "riskScoreBreakdown": [
-      {
-        "event": "AI 모델의 실적 부진 및 오류 노출",
-        "sign": "+",
-        "impact": 2,
-        "newsIndex": 1
-      },
-      {
-        "event": "AI 기업 상장 및 수익성 우려",
-        "sign": "+",
-        "impact": 4,
-        "newsIndex": 2
-      },
-      {
-        "event": "산업용 AI 협업 확대",
-        "sign": "+",
-        "impact": 3,
-        "newsIndex": 5
-      }
-    ],
-    "news": [
-      {
-        "title": "'밤샘 작업 시켰는데...일 안하고 잠든 AI'…\"인간 실수를 따라간다\" - 머니투데이 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tSWtDNW56bjdRQ3lkUHNPa3NKb1ZjUGR4YUw1YzAxXzNaTUU2UjFNRkVuVUZObURPaDhaTm9ZRTlZcjRWU21tTU1zM0Z3NHVUaUoyZElWRGYwdEN4ZHZYRHhZY3l1LXJQamxfUNIBckFVX3lxTE1NQ2Zkcm9PM3NoTGcxbkdyTXROM2dJc3RWSHBXOFNYX3R4VU5Vd1NzSHJyZ29UT1RTbTdxdzEyMnlHTWtCNUkxTXJLRWtmRC1hSTJlcl9EaE5oMS1kSzJEelExenh6SmFCZUJsRk05VmY0Zw?oc=5",
-        "pubDate": "Sun, 01 Nov 2026 20:30:00 GMT",
-        "summary": "AI가 장시간 작업 중 인간의 실수를 그대로 모방하거나 기능이 저하되는 현상이 발견됨. 이는 AI의 자율적 업무 수행 시 신뢰성 문제를 제기하며 인간 관리자의 필요성을 재확인함.",
-        "importance": 4,
-        "aiImpact": 4,
-        "automationPotential": 2,
-        "investmentImpact": 2
-      },
-      {
-        "title": "\"앤트로픽 IPO 험로…빅테크 AI 투자·현금흐름 우려\" - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rWUxySXdFSXNLLWNZdDVYSVFWM2UyMTR3Q0QzcUdOanh4RTJhNmlySHZHeXZOdFRSTlo2Z2VQNFRtTlJhcTdUZE9vYU1YR1E1OF9PWl92dTFVSURQd19ZaDlSUXdfeXpyNkZWOHBsLWI?oc=5",
-        "pubDate": "Sun, 01 Nov 2026 22:47:54 GMT",
-        "summary": "앤트로픽의 상장 계획이 빅테크의 과도한 투자와 불투명한 현금 흐름으로 인해 험로가 예상됨. AI 시장의 거품 논란이 투자자들 사이에서 본격화되는 모습임.",
-        "importance": 5,
-        "aiImpact": 3,
-        "automationPotential": 1,
-        "investmentImpact": 5
-      },
-      {
-        "title": "AI투자 공포 속 블랙스톤 \"앤트로픽 상장 후 정크등급 전망\" 왜 - 머니투데이 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WTkJ6X2NDWm01N2VpQzZtX3R4V3pZZmYzbzIxTGlPQ2p4dU1LRS0zczhJUnJNX3IxVFIwbF9DN3lSanBaU0c5OUFVd056RlJBSmVpby1TUEFJNTlMN1kxd1FqdU51ZHh60gFuQVVfeXFMTjQ5OTFVVVVUWmV5UXZ6R1NubHQ1QTREUmFsUHdLS3lIWFJXb2V0a0RPSVRNTW5jbTZteG9GSzZUdGtycGFaRHNBb19HU25FVWFPR3BtT0c5WUUyNnhBUUNscHFFdndjUFo2cFRMSnc?oc=5",
-        "pubDate": "Mon, 02 Nov 2026 00:46:59 GMT",
-        "summary": "블랙스톤 등 금융권에서 앤트로픽의 상장 후 신용 등급을 낮게 평가할 수 있다는 전망이 나옴. AI 기업들의 재무 건전성이 향후 시장 평가의 핵심 변수로 떠오름.",
-        "importance": 4,
-        "aiImpact": 2,
-        "automationPotential": 1,
-        "investmentImpact": 5
-      },
-      {
-        "title": "코스피 절반 넘는 AI 공룡 앤스로픽 상장… 내 주식 괜찮을까 - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTk80Y2dQaXZ6bVhDTXRzNXp2RXdudFpSeTV2dDE4Q2FOM2pXU3RjMzZTeGNxYU9jUHlQWERpOTRJMDBoRjBmS3c0UWhGZ3E4eWZnVUFLSS1iMnVYU0s2VkNGS2dSSHI1ZDFRSEVlekFPQUZITnNvUzgxWlMwbXJtdVdkUlZveWdfNnZoLUJn?oc=5",
-        "pubDate": "Sun, 01 Nov 2026 03:15:02 GMT",
-        "summary": "AI 관련주가 시장의 상당 비중을 차지하게 되면서 앤트로픽 상장이 주식 시장에 미칠 영향에 대한 우려가 확산됨. 시장 전체의 AI 의존도가 위험 요소로 작용할 가능성이 제기됨.",
-        "importance": 4,
-        "aiImpact": 2,
-        "automationPotential": 1,
-        "investmentImpact": 5
-      },
-      {
-        "title": "지멘스 회장, 네이버 1784 방문…산업용 AI·로봇 협력 논의 - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0ZzNKdW4wMURVV2YzSWVSZl85NE1TTllTMnk3Sld2ODU3U3JpeWR1MnhQblpjclBQVjR2cWxOMXg2VXBjRjcxV181ZmJjT2FHYzFjSE9ZRkRNbzRxcUYwVmZnN0thV0Z0TDFQNEwtSUE?oc=5",
-        "pubDate": "Mon, 02 Nov 2026 01:00:40 GMT",
-        "summary": "지멘스 회장이 네이버 1784를 방문하여 산업용 AI와 로봇 분야의 협력을 논의함. 기술적 거품론을 넘어 제조 현장에서의 실질적인 자동화 도입이 활발히 추진되고 있음.",
-        "importance": 4,
-        "aiImpact": 4,
-        "automationPotential": 5,
-        "investmentImpact": 3
-      }
-    ],
-    "id": "2026-11-02"
   }
 ]
