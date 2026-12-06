@@ -1,0 +1,139 @@
+{
+  "lastUpdated": "2026-12-06T02:55:27.931Z",
+  "reportDate": "2026. 12. 6.",
+  "summary": "- 인프라 및 기술 안정성 리스크: 오픈AI와 앤트로픽이 기존 암호 체계의 취약점을 공식 확인하고 내년 상반기까지 체계 전환을 추진함에 따라 보안 점검과 인프라 안정화가 시급한 과제로 부상함.\n\n- 초지능 및 고차원 연구 도약: AI 모델이 재귀적 자기개선을 시작하며 초지능 등장 가능성이 앞당겨지고 있으며 고난도 과학 이론 연구 영역으로 활용 범위를 확장함.\n\n- 공공 및 실무 영역 도입 확산: 비개발자가 오픈소스 AI 메인테이너로 선정되는 등 행정 및 실무 전반에서 AI 솔루션의 현장 적용이 가속화되고 있음.",
+  "summaryScore": 88,
+  "dailyVelocity": 1.8,
+  "velocityReason": "오픈AI와 앤트로픽의 암호 체계 취약점 발견 및 내년 전환 소식, 그리고 AI의 자기개선 가속화 발표가 전반적인 기술 고도화 속도를 끌어올림.",
+  "cumulativeRiskScore": 56.2,
+  "jobRiskScore": 56.2,
+  "riskScoreBreakdown": [
+    {
+      "event": "오픈AI·앤트로픽 암호체계 취약점 발견 및 전환",
+      "sign": "+",
+      "impact": 5,
+      "newsIndex": 1
+    },
+    {
+      "event": "AI 재귀적 자기개선 및 초지능 등장 가능성",
+      "sign": "+",
+      "impact": 4,
+      "newsIndex": 4
+    },
+    {
+      "event": "비개발자의 오픈소스 AI 메인테이너 선정",
+      "sign": "+",
+      "impact": 3,
+      "newsIndex": 5
+    }
+  ],
+  "news": [
+    {
+      "title": "오픈AI·앤트로픽 \"기존 암호체계 취약점 발견\" 공식 확인 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iNmtkaldtNmlQbGdWZ0ZFQWlQS295c29vVFN4OUpYX2NTNGlJMDB1X1ItZXFHZ25kdHNsNFN3bmptXy1IYi11OTM1U3FxbGVldlYyQjdueEZuV3RmaF9PSGRISFVrWDVr0gFuQVVfeXFMTVBBeUJIcGRqZ1YyX0JEems4VzRNVHIyUVJqeUh4QnJEN0huY2lUNGk3RzZhVHBaYkdoUGVORktxTTd2cG43TU1QRE9yaG1BTHp3VGk4LVFSTFk3WEJPUzg3a0FfQUVfU2xVOER0clE?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 23:42:32 GMT",
+      "summary": "오픈AI와 앤트로픽이 기존 인터넷 암호체계의 치명적인 취약점을 공동으로 발견했다고 공식 확인했다. 이에 따라 글로벌 보안 업계와 빅테크 기업들의 긴급한 인프라 점검과 체계 개편이 요구되고 있다.",
+      "importance": 5,
+      "aiImpact": 5,
+      "automationPotential": 2,
+      "investmentImpact": 4
+    },
+    {
+      "title": "오픈AI·앤트로픽 \"인터넷암호 약점발견…내년상반기 체계 전환\" - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DMmhhNlF1RDB4QlRnazc1TzNnZnlsN0hNZ3pvVGJIRm8yTUp5NjdVR2Q0ZWF0OEROQjdib2J6NnhpTC1nRFdrQ0lmZFQ1RVN5ZHFnWlBWOHE3UknSAWBBVV95cUxQM09XNHROZDlJTnJQakF2UWI2cGdwS2trZk0wMzg1eFJmaHJnWlJBX2hCbzJtbGd1MXU0NjJ5eVRQN1cwN2k4a2hucDRucTlzWGR4UDVmTWpRS0dfM0xIMkQ?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 21:56:09 GMT",
+      "summary": "양사는 발견된 암호 약점에 대응하기 위해 내년 상반기까지 인터넷 암호체계를 전면 전환하기로 결정했다. 급격한 AI 기술 발전이 기존 보안 인프라의 재구축을 강제하고 있다.",
+      "importance": 5,
+      "aiImpact": 4,
+      "automationPotential": 2,
+      "investmentImpact": 4
+    },
+    {
+      "title": "AI 암호 취약점 찾고 놀란 오픈AI·앤트로픽, “내년 초까지 암호체계 전환” - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxSlRqSHRvR1VQSnAwZkI4S0tfSENMcDlHSmVyeWJPb3ZMMW5oVWRJNG40WlQzOXlVald0VlpKazNpNG5sYjg1dVMwN3YxWExmUnZtbXVNVTFfQdIBX0FVX3lxTE1zX25IbTRiSTZ2ZGNSM2xUeDFCbnlPd2tFekxtVEYyOUpOVTBrNExMOS1yVDJrUm1yTVhfc0EwVVhTWEs3SjFwcVl4SVFKOEk2TjZ0M3dfT2RvalVVdnRZ?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 02:22:00 GMT",
+      "summary": "AI가 스스로 암호 취약점을 찾아내면서 관련 업계가 큰 충격을 받았으며, 내년 초까지의 신속한 암호체계 전환 작업이 본격화되었다. 디지털 인프라 전반의 선제적 방어 체계 마련이 시급해졌다.",
+      "importance": 5,
+      "aiImpact": 4,
+      "automationPotential": 2,
+      "investmentImpact": 4
+    },
+    {
+      "title": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성 - AI타임스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tX1cxNl9tNTRWQVRsZktvb1ZkSWhzeDBHWXBFdGtJenZrMHpId2R1VGx4Zmk5RXlFSTNrTVlFclhacUdMTjhNWWQyck1tYU02STA3NXhyNUlPNW1xUDdPdjJqRnVhLXp0U0E?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 01:01:36 GMT",
+      "summary": "AI의 재귀적 자기개선 프로세스가 이미 시작되었으며 향후 6~18개월 내에 초지능이 등장할 수 있다는 전망이 제기됐다. 기술 고도화 주기가 극단적으로 단축되면서 사회적 파급력이 커지고 있다.",
+      "importance": 5,
+      "aiImpact": 5,
+      "automationPotential": 4,
+      "investmentImpact": 4
+    },
+    {
+      "title": "비개발자 공무원, 오픈소스 AI 메인테이너 선정 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUSWFUdl9kcVV3TzJNVHZRLTdlTXRCZ3R1TE5jbXJDemdCMm9aUVFwb3VLU1VLeFNmejZULWFNMjNsMjhtaFY3eE5rZXlTOTFaV3o5elJB?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 02:41:32 GMT",
+      "summary": "전통적인 개발 배경이 없는 공무원이 오픈소스 AI 프로젝트의 메인테이너로 선정되는 사례가 발생했다. 비전문가도 AI를 활용해 복잡한 개발 및 유지보수 생태계에 깊숙이 참여하는 환경이 조성되고 있다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 4,
+      "investmentImpact": 3
+    }
+  ],
+  "occupationRisks": [
+    {
+      "occupation": "교사",
+      "tasks": [
+        "학습 평가 및 학생 지도",
+        "행정 및 반복 업무"
+      ],
+      "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되는 한편, 고도화된 AI가 교육 현장과 시험 평가 영역에 도전 과제를 던지고 있어 직무 환경의 변화가 확인됨.",
+      "stage": "현장 도입",
+      "evidence": [
+        {
+          "id": "article-26",
+          "title": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5",
+          "reportDate": "2026-11-29"
+        },
+        {
+          "id": "article-87",
+          "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+          "reportDate": "2026-11-16"
+        }
+      ]
+    },
+    {
+      "occupation": "개발자",
+      "tasks": [
+        "시스템 취약점 탐지",
+        "코드 생성 및 유지보수"
+      ],
+      "reason": "AI가 시스템 취약점을 탐지하고 공격 코드를 생성하거나 오픈소스 메인테이너 역할을 수행하는 등 개발 관련 업무의 자동화와 효율화가 빠르게 진행되고 있음.",
+      "stage": "기술 시연",
+      "evidence": [
+        {
+          "id": "article-5",
+          "title": "비개발자 공무원, 오픈소스 AI 메인테이너 선정 - 지디넷코리아",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUSWFUdl9kcVV3TzJNVHZRLTdlTXRCZ3R1TE5jbXJDemdCMm9aUVFwb3VLU1VLeFNmejZULWFNMjNsMjhtaFY3eE5rZXlTOTFaV3o5elJB?oc=5",
+          "reportDate": "2026-12-06"
+        },
+        {
+          "id": "article-56",
+          "title": "[AI위클리] AI가 취약점 찾고 공격 코드까지…해킹 속도 빨라진다 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YaEVzWWp3aThGYXh4WjVxWnMxZjg0Nmd0aDBPMVdGazhGSDVZRS1TYkVoWkVqX01DamliZkFHRjlWYkRFc0V1NkdyZXdYZy1MNG1ZQWVCMkpnM0HSAWBBVV95cUxQaC1xT0ppeUhzRjFjSVdYcVRHRjdFTGRPSUs3bUw1QkVHUG1faWtiaDdxc3lwekpuVUF1RzZOdnh3YlQ5LVZ6LVBhallEZFM5SXdSRl9hakhKOEtSdnFQR2Q?oc=5",
+          "reportDate": "2026-11-22"
+        }
+      ]
+    }
+  ],
+  "occupationAnalysis": {
+    "startDate": "2026-11-07",
+    "endDate": "2026-12-06",
+    "articleCount": 100,
+    "model": "gemini-3.5-flash-lite",
+    "proposedCount": 2,
+    "acceptedCount": 2
+  },
+  "id": "2026-12-06"
+}

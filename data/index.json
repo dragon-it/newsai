@@ -1,7 +1,95 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T10:53:48.112Z",
+  "updatedAt": "2026-12-06T02:55:27.953Z",
   "reports": [
+    {
+      "lastUpdated": "2026-12-06T02:55:27.931Z",
+      "reportDate": "2026. 12. 6.",
+      "summary": "- 인프라 및 기술 안정성 리스크: 오픈AI와 앤트로픽이 기존 암호 체계의 취약점을 공식 확인하고 내년 상반기까지 체계 전환을 추진함에 따라 보안 점검과 인프라 안정화가 시급한 과제로 부상함.\n\n- 초지능 및 고차원 연구 도약: AI 모델이 재귀적 자기개선을 시작하며 초지능 등장 가능성이 앞당겨지고 있으며 고난도 과학 이론 연구 영역으로 활용 범위를 확장함.\n\n- 공공 및 실무 영역 도입 확산: 비개발자가 오픈소스 AI 메인테이너로 선정되는 등 행정 및 실무 전반에서 AI 솔루션의 현장 적용이 가속화되고 있음.",
+      "summaryScore": 88,
+      "dailyVelocity": 1.8,
+      "velocityReason": "오픈AI와 앤트로픽의 암호 체계 취약점 발견 및 내년 전환 소식, 그리고 AI의 자기개선 가속화 발표가 전반적인 기술 고도화 속도를 끌어올림.",
+      "cumulativeRiskScore": 56.2,
+      "jobRiskScore": 56.2,
+      "riskScoreBreakdown": [
+        {
+          "event": "오픈AI·앤트로픽 암호체계 취약점 발견 및 전환",
+          "sign": "+",
+          "impact": 5,
+          "newsIndex": 1
+        },
+        {
+          "event": "AI 재귀적 자기개선 및 초지능 등장 가능성",
+          "sign": "+",
+          "impact": 4,
+          "newsIndex": 4
+        },
+        {
+          "event": "비개발자의 오픈소스 AI 메인테이너 선정",
+          "sign": "+",
+          "impact": 3,
+          "newsIndex": 5
+        }
+      ],
+      "occupationRisks": [
+        {
+          "occupation": "교사",
+          "tasks": [
+            "학습 평가 및 학생 지도",
+            "행정 및 반복 업무"
+          ],
+          "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되는 한편, 고도화된 AI가 교육 현장과 시험 평가 영역에 도전 과제를 던지고 있어 직무 환경의 변화가 확인됨.",
+          "stage": "현장 도입",
+          "evidence": [
+            {
+              "id": "article-26",
+              "title": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래 - 한겨레",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5",
+              "reportDate": "2026-11-29"
+            },
+            {
+              "id": "article-87",
+              "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+              "reportDate": "2026-11-16"
+            }
+          ]
+        },
+        {
+          "occupation": "개발자",
+          "tasks": [
+            "시스템 취약점 탐지",
+            "코드 생성 및 유지보수"
+          ],
+          "reason": "AI가 시스템 취약점을 탐지하고 공격 코드를 생성하거나 오픈소스 메인테이너 역할을 수행하는 등 개발 관련 업무의 자동화와 효율화가 빠르게 진행되고 있음.",
+          "stage": "기술 시연",
+          "evidence": [
+            {
+              "id": "article-5",
+              "title": "비개발자 공무원, 오픈소스 AI 메인테이너 선정 - 지디넷코리아",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUSWFUdl9kcVV3TzJNVHZRLTdlTXRCZ3R1TE5jbXJDemdCMm9aUVFwb3VLU1VLeFNmejZULWFNMjNsMjhtaFY3eE5rZXlTOTFaV3o5elJB?oc=5",
+              "reportDate": "2026-12-06"
+            },
+            {
+              "id": "article-56",
+              "title": "[AI위클리] AI가 취약점 찾고 공격 코드까지…해킹 속도 빨라진다 - 연합뉴스",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YaEVzWWp3aThGYXh4WjVxWnMxZjg0Nmd0aDBPMVdGazhGSDVZRS1TYkVoWkVqX01DamliZkFHRjlWYkRFc0V1NkdyZXdYZy1MNG1ZQWVCMkpnM0HSAWBBVV95cUxQaC1xT0ppeUhzRjFjSVdYcVRHRjdFTGRPSUs3bUw1QkVHUG1faWtiaDdxc3lwekpuVUF1RzZOdnh3YlQ5LVZ6LVBhallEZFM5SXdSRl9hakhKOEtSdnFQR2Q?oc=5",
+              "reportDate": "2026-11-22"
+            }
+          ]
+        }
+      ],
+      "occupationAnalysis": {
+        "startDate": "2026-11-07",
+        "endDate": "2026-12-06",
+        "articleCount": 100,
+        "model": "gemini-3.5-flash-lite",
+        "proposedCount": 2,
+        "acceptedCount": 2
+      },
+      "id": "2026-12-06",
+      "fileName": "2026-12-06.json"
+    },
     {
       "lastUpdated": "2026-12-04T10:53:47.953Z",
       "reportDate": "2026. 12. 4.",
@@ -3754,6 +3842,150 @@
   ],
   "occupationTracking": [
     {
+      "id": "개발자",
+      "occupation": "개발자",
+      "tasks": [
+        "코드 작성",
+        "시스템 취약점 탐지",
+        "코드 생성 및 유지보수"
+      ],
+      "reason": "AI가 시스템 취약점을 탐지하고 공격 코드를 생성하거나 오픈소스 메인테이너 역할을 수행하는 등 개발 관련 업무의 자동화와 효율화가 빠르게 진행되고 있음.",
+      "stage": "기술 시연",
+      "firstObserved": "2026-11-12",
+      "lastObserved": "2026-12-06",
+      "lastEvidenceDate": "2026-12-06",
+      "evidence": [
+        {
+          "id": "article-98",
+          "title": "“AI가 코드를 작성한다, 개발자는 무엇을 해야 할까?”…카네기멜런대·마이크로소프트, AI 시대 엔지니어 육성 나서 - 인공지능신문",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wTXNGdnFhWUFUMi1tVGVmN19Dd0V3aDBOUF9xTjZGRWJlbDYxcmM2b3VMOFR6WExpS2JTaVRuRFY5Wkp2Qm56TjRFbldjQmdqLXhSQl8za1dpUFRsdXJ1UnhjQk8xY00?oc=5",
+          "reportDate": "2026-10-20"
+        },
+        {
+          "id": "article-5",
+          "title": "비개발자 공무원, 오픈소스 AI 메인테이너 선정 - 지디넷코리아",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUSWFUdl9kcVV3TzJNVHZRLTdlTXRCZ3R1TE5jbXJDemdCMm9aUVFwb3VLU1VLeFNmejZULWFNMjNsMjhtaFY3eE5rZXlTOTFaV3o5elJB?oc=5",
+          "reportDate": "2026-12-06"
+        },
+        {
+          "id": "article-56",
+          "title": "[AI위클리] AI가 취약점 찾고 공격 코드까지…해킹 속도 빨라진다 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YaEVzWWp3aThGYXh4WjVxWnMxZjg0Nmd0aDBPMVdGazhGSDVZRS1TYkVoWkVqX01DamliZkFHRjlWYkRFc0V1NkdyZXdYZy1MNG1ZQWVCMkpnM0HSAWBBVV95cUxQaC1xT0ppeUhzRjFjSVdYcVRHRjdFTGRPSUs3bUw1QkVHUG1faWtiaDdxc3lwekpuVUF1RzZOdnh3YlQ5LVZ6LVBhallEZFM5SXdSRl9hakhKOEtSdnFQR2Q?oc=5",
+          "reportDate": "2026-11-22"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2026-11-12",
+          "stage": "고용 영향 확인",
+          "reason": "AI가 코드를 작성하는 능력이 보편화되면서 엔지니어의 역할이 코딩 단순 반복에서 문제 해결과 아키텍처 설계로 이동하고 있으며, 여전히 사람의 철저한 검토와 예외 처리가 필요함.",
+          "tasks": [
+            "코드 작성"
+          ],
+          "evidence": [
+            {
+              "id": "article-98",
+              "title": "“AI가 코드를 작성한다, 개발자는 무엇을 해야 할까?”…카네기멜런대·마이크로소프트, AI 시대 엔지니어 육성 나서 - 인공지능신문",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wTXNGdnFhWUFUMi1tVGVmN19Dd0V3aDBOUF9xTjZGRWJlbDYxcmM2b3VMOFR6WExpS2JTaVRuRFY5Wkp2Qm56TjRFbldjQmdqLXhSQl8za1dpUFRsdXJ1UnhjQk8xY00?oc=5",
+              "reportDate": "2026-10-20"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "stage": "기술 시연",
+          "reason": "AI가 시스템 취약점을 탐지하고 공격 코드를 생성하거나 오픈소스 메인테이너 역할을 수행하는 등 개발 관련 업무의 자동화와 효율화가 빠르게 진행되고 있음.",
+          "tasks": [
+            "시스템 취약점 탐지",
+            "코드 생성 및 유지보수"
+          ],
+          "evidence": [
+            {
+              "id": "article-5",
+              "title": "비개발자 공무원, 오픈소스 AI 메인테이너 선정 - 지디넷코리아",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUSWFUdl9kcVV3TzJNVHZRLTdlTXRCZ3R1TE5jbXJDemdCMm9aUVFwb3VLU1VLeFNmejZULWFNMjNsMjhtaFY3eE5rZXlTOTFaV3o5elJB?oc=5",
+              "reportDate": "2026-12-06"
+            },
+            {
+              "id": "article-56",
+              "title": "[AI위클리] AI가 취약점 찾고 공격 코드까지…해킹 속도 빨라진다 - 연합뉴스",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YaEVzWWp3aThGYXh4WjVxWnMxZjg0Nmd0aDBPMVdGazhGSDVZRS1TYkVoWkVqX01DamliZkFHRjlWYkRFc0V1NkdyZXdYZy1MNG1ZQWVCMkpnM0HSAWBBVV95cUxQaC1xT0ppeUhzRjFjSVdYcVRHRjdFTGRPSUs3bUw1QkVHUG1faWtiaDdxc3lwekpuVUF1RzZOdnh3YlQ5LVZ6LVBhallEZFM5SXdSRl9hakhKOEtSdnFQR2Q?oc=5",
+              "reportDate": "2026-11-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "교사",
+      "occupation": "교사",
+      "tasks": [
+        "특수교사 행정 및 반복 업무 처리",
+        "학습 평가 및 학생 지도",
+        "행정 및 반복 업무"
+      ],
+      "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되는 한편, 고도화된 AI가 교육 현장과 시험 평가 영역에 도전 과제를 던지고 있어 직무 환경의 변화가 확인됨.",
+      "stage": "현장 도입",
+      "firstObserved": "2026-11-28",
+      "lastObserved": "2026-12-06",
+      "lastEvidenceDate": "2026-11-29",
+      "evidence": [
+        {
+          "id": "article-57",
+          "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+          "reportDate": "2026-11-16"
+        },
+        {
+          "id": "article-26",
+          "title": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5",
+          "reportDate": "2026-11-29"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2026-11-28",
+          "stage": "현장 도입",
+          "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되어 업무 보조 효과가 확인됨.",
+          "tasks": [
+            "특수교사 행정 및 반복 업무 처리"
+          ],
+          "evidence": [
+            {
+              "id": "article-57",
+              "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+              "reportDate": "2026-11-16"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "stage": "현장 도입",
+          "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되는 한편, 고도화된 AI가 교육 현장과 시험 평가 영역에 도전 과제를 던지고 있어 직무 환경의 변화가 확인됨.",
+          "tasks": [
+            "학습 평가 및 학생 지도",
+            "행정 및 반복 업무"
+          ],
+          "evidence": [
+            {
+              "id": "article-26",
+              "title": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래 - 한겨레",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5",
+              "reportDate": "2026-11-29"
+            },
+            {
+              "id": "article-87",
+              "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+              "reportDate": "2026-11-16"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "수학자",
       "occupation": "수학자",
       "tasks": [
@@ -4402,44 +4634,6 @@
       ]
     },
     {
-      "id": "교사",
-      "occupation": "교사",
-      "tasks": [
-        "특수교사 행정 및 반복 업무 처리"
-      ],
-      "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되어 업무 보조 효과가 확인됨.",
-      "stage": "현장 도입",
-      "firstObserved": "2026-11-28",
-      "lastObserved": "2026-11-28",
-      "lastEvidenceDate": "2026-11-16",
-      "evidence": [
-        {
-          "id": "article-57",
-          "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
-          "reportDate": "2026-11-16"
-        }
-      ],
-      "observations": [
-        {
-          "date": "2026-11-28",
-          "stage": "현장 도입",
-          "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되어 업무 보조 효과가 확인됨.",
-          "tasks": [
-            "특수교사 행정 및 반복 업무 처리"
-          ],
-          "evidence": [
-            {
-              "id": "article-57",
-              "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
-              "reportDate": "2026-11-16"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "간병인",
       "occupation": "간병인",
       "tasks": [
@@ -5024,44 +5218,6 @@
               "title": "AI에 권한 줬더니…방송 직전 프로그램 통째 증발 ‘날벼락 - 지디넷코리아",
               "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95bWJhcUFTQlhQQWp1bF9wXzlUV1BLQVZROFlQUDVHWlNPWG9SamRKRTZOSFdHdHB4SHNyVk1TSU8yMTNaMzRGSFFHck5mY3Z4QVZmS2xR?oc=5",
               "reportDate": "2026-10-17"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "개발자",
-      "occupation": "개발자",
-      "tasks": [
-        "코드 작성"
-      ],
-      "reason": "AI가 코드를 작성하는 능력이 보편화되면서 엔지니어의 역할이 코딩 단순 반복에서 문제 해결과 아키텍처 설계로 이동하고 있으며, 여전히 사람의 철저한 검토와 예외 처리가 필요함.",
-      "stage": "고용 영향 확인",
-      "firstObserved": "2026-11-12",
-      "lastObserved": "2026-11-12",
-      "lastEvidenceDate": "2026-10-20",
-      "evidence": [
-        {
-          "id": "article-98",
-          "title": "“AI가 코드를 작성한다, 개발자는 무엇을 해야 할까?”…카네기멜런대·마이크로소프트, AI 시대 엔지니어 육성 나서 - 인공지능신문",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wTXNGdnFhWUFUMi1tVGVmN19Dd0V3aDBOUF9xTjZGRWJlbDYxcmM2b3VMOFR6WExpS2JTaVRuRFY5Wkp2Qm56TjRFbldjQmdqLXhSQl8za1dpUFRsdXJ1UnhjQk8xY00?oc=5",
-          "reportDate": "2026-10-20"
-        }
-      ],
-      "observations": [
-        {
-          "date": "2026-11-12",
-          "stage": "고용 영향 확인",
-          "reason": "AI가 코드를 작성하는 능력이 보편화되면서 엔지니어의 역할이 코딩 단순 반복에서 문제 해결과 아키텍처 설계로 이동하고 있으며, 여전히 사람의 철저한 검토와 예외 처리가 필요함.",
-          "tasks": [
-            "코드 작성"
-          ],
-          "evidence": [
-            {
-              "id": "article-98",
-              "title": "“AI가 코드를 작성한다, 개발자는 무엇을 해야 할까?”…카네기멜런대·마이크로소프트, AI 시대 엔지니어 육성 나서 - 인공지능신문",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wTXNGdnFhWUFUMi1tVGVmN19Dd0V3aDBOUF9xTjZGRWJlbDYxcmM2b3VMOFR6WExpS2JTaVRuRFY5Wkp2Qm56TjRFbldjQmdqLXhSQl8za1dpUFRsdXJ1UnhjQk8xY00?oc=5",
-              "reportDate": "2026-10-20"
             }
           ]
         }
