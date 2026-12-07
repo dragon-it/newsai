@@ -1,7 +1,106 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T02:55:27.953Z",
+  "updatedAt": "2026-12-07T02:58:05.946Z",
   "reports": [
+    {
+      "lastUpdated": "2026-12-07T02:58:05.924Z",
+      "reportDate": "2026. 12. 7.",
+      "summary": "- 인프라 및 보안 체계 개편: 오픈아이와 앤트로픽의 양자내성암호 전환 앞당기기 및 관련 암호학 연구 동향 발표\n\n- 공공 및 생활 에이전트 서비스: 교육부의 유료 AI 구독료 지원과 AI 비서 민원 서비스 도입 및 관련 사회적 갈등 발생\n\n- 하드웨어 및 지정학적 리스크: 미·중 반도체 통제 및 엔비디아 칩 유통 우회 차단 등 공급망 재편 이슈 지속",
+      "summaryScore": 84,
+      "dailyVelocity": 1.2,
+      "velocityReason": "엔터프라이즈 및 공공 영역에서의 AI 에이전트 서비스 도입 확대와 암호체계 전환 등 표준적인 신기술 적용 소식 발표.",
+      "cumulativeRiskScore": 56.3,
+      "jobRiskScore": 56.3,
+      "riskScoreBreakdown": [
+        {
+          "event": "오픈아이·앤트로픽 양자내성암호 전환",
+          "sign": "+",
+          "impact": 4,
+          "newsIndex": 2
+        },
+        {
+          "event": "교육부 대학생 유료 AI 구독료 지원",
+          "sign": "+",
+          "impact": 3,
+          "newsIndex": 4
+        },
+        {
+          "event": "AI비서 민원 상담원 스트레스 호소",
+          "sign": "+",
+          "impact": 3,
+          "newsIndex": 5
+        }
+      ],
+      "occupationRisks": [
+        {
+          "occupation": "고객 상담원",
+          "tasks": [
+            "전화 민원 응대",
+            "반복적인 고객 문의 처리"
+          ],
+          "reason": "AI 비서가 전화 민원 업무에 본격적으로 도입되면서 현장 상담원들의 업무 부담이 가중되고 자괴감을 호소하는 고용 영향 확인 단계의 변화가 관찰됨.",
+          "stage": "고용 영향 확인",
+          "evidence": [
+            {
+              "id": "article-5",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "occupation": "공무원",
+          "tasks": [
+            "오픈소스 AI 프로젝트 메인테이너 활동",
+            "행정 업무 보조 및 실무 처리"
+          ],
+          "reason": "전통적인 개발 배경이 없는 공무원이 오픈소스 AI 프로젝트의 메인테이너로 선정되거나 정부혁신 박람회에서 행정 보조 솔루션이 도입되는 현장 도입 단계의 변화가 확인됨.",
+          "stage": "현장 도입",
+          "evidence": [
+            {
+              "id": "article-10",
+              "title": "비개발자 공무원, 오픈소스 AI 메인테이너 선정 - 지디넷코리아",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUSWFUdl9kcVV3TzJNVHZRLTdlTXRCZ3R1TE5jbXJDemdCMm9aUVFwb3VLU1VLeFNmejZULWFNMjNsMjhtaFY3eE5rZXlTOTFaV3o5elJB?oc=5",
+              "reportDate": "2026-12-06"
+            },
+            {
+              "id": "article-47",
+              "title": "[르포] 공무원 옆자리에 AI가 앉는다…정부혁신 박람회 가보니 - 지디넷코리아",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04d002ak43MklPUmhNRTE4Y1N1TjZvb2t0dnFBNjJjN0ZwdWFBNXM0Z0d1ZmlWNnVVaXl6dHdmZHdFaGVzTUhEci1HaFRieTVwRVRTYlJR?oc=5",
+              "reportDate": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "occupation": "특수교사",
+          "tasks": [
+            "행정 업무",
+            "반복 업무 처리"
+          ],
+          "reason": "특수교사의 행정 및 반복 업무를 경감해주는 AI 솔루션이 도입되어 교육 현장에서의 실무 부담 완화 가능성이 확인됨.",
+          "stage": "현장 도입",
+          "evidence": [
+            {
+              "id": "article-92",
+              "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+              "reportDate": "2026-11-16"
+            }
+          ]
+        }
+      ],
+      "occupationAnalysis": {
+        "startDate": "2026-11-08",
+        "endDate": "2026-12-07",
+        "articleCount": 100,
+        "model": "gemini-3.5-flash-lite",
+        "proposedCount": 3,
+        "acceptedCount": 3
+      },
+      "id": "2026-12-07",
+      "fileName": "2026-12-07.json"
+    },
     {
       "lastUpdated": "2026-12-06T02:55:27.931Z",
       "reportDate": "2026. 12. 6.",
@@ -3842,196 +3941,40 @@
   ],
   "occupationTracking": [
     {
-      "id": "개발자",
-      "occupation": "개발자",
+      "id": "고객상담원",
+      "occupation": "고객 상담원",
       "tasks": [
-        "코드 작성",
-        "시스템 취약점 탐지",
-        "코드 생성 및 유지보수"
+        "전화 민원 응대",
+        "반복적인 고객 문의 처리"
       ],
-      "reason": "AI가 시스템 취약점을 탐지하고 공격 코드를 생성하거나 오픈소스 메인테이너 역할을 수행하는 등 개발 관련 업무의 자동화와 효율화가 빠르게 진행되고 있음.",
-      "stage": "기술 시연",
-      "firstObserved": "2026-11-12",
-      "lastObserved": "2026-12-06",
-      "lastEvidenceDate": "2026-12-06",
+      "reason": "AI 비서가 전화 민원 업무에 본격적으로 도입되면서 현장 상담원들의 업무 부담이 가중되고 자괴감을 호소하는 고용 영향 확인 단계의 변화가 관찰됨.",
+      "stage": "고용 영향 확인",
+      "firstObserved": "2026-12-07",
+      "lastObserved": "2026-12-07",
+      "lastEvidenceDate": "2026-12-07",
       "evidence": [
         {
-          "id": "article-98",
-          "title": "“AI가 코드를 작성한다, 개발자는 무엇을 해야 할까?”…카네기멜런대·마이크로소프트, AI 시대 엔지니어 육성 나서 - 인공지능신문",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wTXNGdnFhWUFUMi1tVGVmN19Dd0V3aDBOUF9xTjZGRWJlbDYxcmM2b3VMOFR6WExpS2JTaVRuRFY5Wkp2Qm56TjRFbldjQmdqLXhSQl8za1dpUFRsdXJ1UnhjQk8xY00?oc=5",
-          "reportDate": "2026-10-20"
-        },
-        {
           "id": "article-5",
-          "title": "비개발자 공무원, 오픈소스 AI 메인테이너 선정 - 지디넷코리아",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUSWFUdl9kcVV3TzJNVHZRLTdlTXRCZ3R1TE5jbXJDemdCMm9aUVFwb3VLU1VLeFNmejZULWFNMjNsMjhtaFY3eE5rZXlTOTFaV3o5elJB?oc=5",
-          "reportDate": "2026-12-06"
-        },
-        {
-          "id": "article-56",
-          "title": "[AI위클리] AI가 취약점 찾고 공격 코드까지…해킹 속도 빨라진다 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YaEVzWWp3aThGYXh4WjVxWnMxZjg0Nmd0aDBPMVdGazhGSDVZRS1TYkVoWkVqX01DamliZkFHRjlWYkRFc0V1NkdyZXdYZy1MNG1ZQWVCMkpnM0HSAWBBVV95cUxQaC1xT0ppeUhzRjFjSVdYcVRHRjdFTGRPSUs3bUw1QkVHUG1faWtiaDdxc3lwekpuVUF1RzZOdnh3YlQ5LVZ6LVBhallEZFM5SXdSRl9hakhKOEtSdnFQR2Q?oc=5",
-          "reportDate": "2026-11-22"
+          "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+          "reportDate": "2026-12-07"
         }
       ],
       "observations": [
         {
-          "date": "2026-11-12",
+          "date": "2026-12-07",
           "stage": "고용 영향 확인",
-          "reason": "AI가 코드를 작성하는 능력이 보편화되면서 엔지니어의 역할이 코딩 단순 반복에서 문제 해결과 아키텍처 설계로 이동하고 있으며, 여전히 사람의 철저한 검토와 예외 처리가 필요함.",
+          "reason": "AI 비서가 전화 민원 업무에 본격적으로 도입되면서 현장 상담원들의 업무 부담이 가중되고 자괴감을 호소하는 고용 영향 확인 단계의 변화가 관찰됨.",
           "tasks": [
-            "코드 작성"
-          ],
-          "evidence": [
-            {
-              "id": "article-98",
-              "title": "“AI가 코드를 작성한다, 개발자는 무엇을 해야 할까?”…카네기멜런대·마이크로소프트, AI 시대 엔지니어 육성 나서 - 인공지능신문",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wTXNGdnFhWUFUMi1tVGVmN19Dd0V3aDBOUF9xTjZGRWJlbDYxcmM2b3VMOFR6WExpS2JTaVRuRFY5Wkp2Qm56TjRFbldjQmdqLXhSQl8za1dpUFRsdXJ1UnhjQk8xY00?oc=5",
-              "reportDate": "2026-10-20"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-06",
-          "stage": "기술 시연",
-          "reason": "AI가 시스템 취약점을 탐지하고 공격 코드를 생성하거나 오픈소스 메인테이너 역할을 수행하는 등 개발 관련 업무의 자동화와 효율화가 빠르게 진행되고 있음.",
-          "tasks": [
-            "시스템 취약점 탐지",
-            "코드 생성 및 유지보수"
+            "전화 민원 응대",
+            "반복적인 고객 문의 처리"
           ],
           "evidence": [
             {
               "id": "article-5",
-              "title": "비개발자 공무원, 오픈소스 AI 메인테이너 선정 - 지디넷코리아",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUSWFUdl9kcVV3TzJNVHZRLTdlTXRCZ3R1TE5jbXJDemdCMm9aUVFwb3VLU1VLeFNmejZULWFNMjNsMjhtaFY3eE5rZXlTOTFaV3o5elJB?oc=5",
-              "reportDate": "2026-12-06"
-            },
-            {
-              "id": "article-56",
-              "title": "[AI위클리] AI가 취약점 찾고 공격 코드까지…해킹 속도 빨라진다 - 연합뉴스",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YaEVzWWp3aThGYXh4WjVxWnMxZjg0Nmd0aDBPMVdGazhGSDVZRS1TYkVoWkVqX01DamliZkFHRjlWYkRFc0V1NkdyZXdYZy1MNG1ZQWVCMkpnM0HSAWBBVV95cUxQaC1xT0ppeUhzRjFjSVdYcVRHRjdFTGRPSUs3bUw1QkVHUG1faWtiaDdxc3lwekpuVUF1RzZOdnh3YlQ5LVZ6LVBhallEZFM5SXdSRl9hakhKOEtSdnFQR2Q?oc=5",
-              "reportDate": "2026-11-22"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "교사",
-      "occupation": "교사",
-      "tasks": [
-        "특수교사 행정 및 반복 업무 처리",
-        "학습 평가 및 학생 지도",
-        "행정 및 반복 업무"
-      ],
-      "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되는 한편, 고도화된 AI가 교육 현장과 시험 평가 영역에 도전 과제를 던지고 있어 직무 환경의 변화가 확인됨.",
-      "stage": "현장 도입",
-      "firstObserved": "2026-11-28",
-      "lastObserved": "2026-12-06",
-      "lastEvidenceDate": "2026-11-29",
-      "evidence": [
-        {
-          "id": "article-57",
-          "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
-          "reportDate": "2026-11-16"
-        },
-        {
-          "id": "article-26",
-          "title": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5",
-          "reportDate": "2026-11-29"
-        }
-      ],
-      "observations": [
-        {
-          "date": "2026-11-28",
-          "stage": "현장 도입",
-          "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되어 업무 보조 효과가 확인됨.",
-          "tasks": [
-            "특수교사 행정 및 반복 업무 처리"
-          ],
-          "evidence": [
-            {
-              "id": "article-57",
-              "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
-              "reportDate": "2026-11-16"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-06",
-          "stage": "현장 도입",
-          "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되는 한편, 고도화된 AI가 교육 현장과 시험 평가 영역에 도전 과제를 던지고 있어 직무 환경의 변화가 확인됨.",
-          "tasks": [
-            "학습 평가 및 학생 지도",
-            "행정 및 반복 업무"
-          ],
-          "evidence": [
-            {
-              "id": "article-26",
-              "title": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래 - 한겨레",
-              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5",
-              "reportDate": "2026-11-29"
-            },
-            {
-              "id": "article-87",
-              "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
-              "reportDate": "2026-11-16"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "수학자",
-      "occupation": "수학자",
-      "tasks": [
-        "복잡한 계산 수행",
-        "학술적 난제 증명 분석"
-      ],
-      "reason": "AI가 리만 가설 증명 등 고난도 수학적 추론 능력을 보이고 있으나, 결과의 불확실성과 인간 수학자의 검토 및 해석이 필수적이므로 전면 대체에는 한계가 존재합니다.",
-      "stage": "기술 시연",
-      "firstObserved": "2026-11-27",
-      "lastObserved": "2026-11-27",
-      "lastEvidenceDate": "2026-11-27",
-      "evidence": [
-        {
-          "id": "article-1",
-          "title": "AI에 무너지는 난제들…“수학 계속 해도 될까” 수학자들도 계산이 안 선다 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pOVQzUFdac21iek9ZMHpScVBnOGM5cWdPN1Vqc0s3ZXNuTWoxLS1NNXh4TEx2MjFiU2xtMmxsMHNlMXpwRWVfaFdnNEhJWEJGVUZ2UzVSZFhFOVQxXzR1VDZFVXB0b21CLUQ5Y1FDUGRoZw?oc=5",
-          "reportDate": "2026-11-27"
-        },
-        {
-          "id": "article-21",
-          "title": "167년 안 풀린 수학 최대 난제 ‘리만 가설’, AI가 증명 주장 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaFpvdDh3TmRDbFRLTk5kU3NZamtDeDBIUzM2UWZaTDc5M0lUSElHemlxREFIQlp2eS1USXRGN01SeDRWSzlwbnM5Q0M5QUhUMDhrUUYwZW5xUmt5aV9DUllqcVQ0NnJVZjhudHhXN2NJMDhEV0VEUUJDTy1LdXQ5X0x1UQ?oc=5",
-          "reportDate": "2026-11-22"
-        }
-      ],
-      "observations": [
-        {
-          "date": "2026-11-27",
-          "stage": "기술 시연",
-          "reason": "AI가 리만 가설 증명 등 고난도 수학적 추론 능력을 보이고 있으나, 결과의 불확실성과 인간 수학자의 검토 및 해석이 필수적이므로 전면 대체에는 한계가 존재합니다.",
-          "tasks": [
-            "복잡한 계산 수행",
-            "학술적 난제 증명 분석"
-          ],
-          "evidence": [
-            {
-              "id": "article-1",
-              "title": "AI에 무너지는 난제들…“수학 계속 해도 될까” 수학자들도 계산이 안 선다 - 한겨레",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pOVQzUFdac21iek9ZMHpScVBnOGM5cWdPN1Vqc0s3ZXNuTWoxLS1NNXh4TEx2MjFiU2xtMmxsMHNlMXpwRWVfaFdnNEhJWEJGVUZ2UzVSZFhFOVQxXzR1VDZFVXB0b21CLUQ5Y1FDUGRoZw?oc=5",
-              "reportDate": "2026-11-27"
-            },
-            {
-              "id": "article-21",
-              "title": "167년 안 풀린 수학 최대 난제 ‘리만 가설’, AI가 증명 주장 - 조선일보",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaFpvdDh3TmRDbFRLTk5kU3NZamtDeDBIUzM2UWZaTDc5M0lUSElHemlxREFIQlp2eS1USXRGN01SeDRWSzlwbnM5Q0M5QUhUMDhrUUYwZW5xUmt5aV9DUllqcVQ0NnJVZjhudHhXN2NJMDhEV0VEUUJDTy1LdXQ5X0x1UQ?oc=5",
-              "reportDate": "2026-11-22"
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
             }
           ]
         }
@@ -4056,13 +3999,15 @@
         "행정 업무 보조",
         "실무 지원 처리",
         "행정 업무 보조 및 실무 지원",
-        "실무 지원"
+        "실무 지원",
+        "오픈소스 AI 프로젝트 메인테이너 활동",
+        "행정 업무 보조 및 실무 처리"
       ],
-      "reason": "정부혁신 박람회 등에서 공무원 업무를 보조하는 AI 솔루션이 선보이며 실무 보조 단계의 도입이 확인됨.",
+      "reason": "전통적인 개발 배경이 없는 공무원이 오픈소스 AI 프로젝트의 메인테이너로 선정되거나 정부혁신 박람회에서 행정 보조 솔루션이 도입되는 현장 도입 단계의 변화가 확인됨.",
       "stage": "현장 도입",
       "firstObserved": "2026-11-09",
-      "lastObserved": "2026-12-01",
-      "lastEvidenceDate": "2026-11-26",
+      "lastObserved": "2026-12-07",
+      "lastEvidenceDate": "2026-12-06",
       "evidence": [
         {
           "id": "article-40",
@@ -4087,6 +4032,12 @@
           "title": "[르포] 공무원 옆자리에 AI가 앉는다…정부혁신 박람회 가보니 - 지디넷코리아",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04d002ak43MklPUmhNRTE4Y1N1TjZvb2t0dnFBNjJjN0ZwdWFBNXM0Z0d1ZmlWNnVVaXl6dHdmZHdFaGVzTUhEci1HaFRieTVwRVRTYlJR?oc=5",
           "reportDate": "2026-11-26"
+        },
+        {
+          "id": "article-10",
+          "title": "비개발자 공무원, 오픈소스 AI 메인테이너 선정 - 지디넷코리아",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUSWFUdl9kcVV3TzJNVHZRLTdlTXRCZ3R1TE5jbXJDemdCMm9aUVFwb3VLU1VLeFNmejZULWFNMjNsMjhtaFY3eE5rZXlTOTFaV3o5elJB?oc=5",
+          "reportDate": "2026-12-06"
         }
       ],
       "observations": [
@@ -4333,6 +4284,225 @@
               "reportDate": "2026-11-26"
             }
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "stage": "현장 도입",
+          "reason": "전통적인 개발 배경이 없는 공무원이 오픈소스 AI 프로젝트의 메인테이너로 선정되거나 정부혁신 박람회에서 행정 보조 솔루션이 도입되는 현장 도입 단계의 변화가 확인됨.",
+          "tasks": [
+            "오픈소스 AI 프로젝트 메인테이너 활동",
+            "행정 업무 보조 및 실무 처리"
+          ],
+          "evidence": [
+            {
+              "id": "article-10",
+              "title": "비개발자 공무원, 오픈소스 AI 메인테이너 선정 - 지디넷코리아",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUSWFUdl9kcVV3TzJNVHZRLTdlTXRCZ3R1TE5jbXJDemdCMm9aUVFwb3VLU1VLeFNmejZULWFNMjNsMjhtaFY3eE5rZXlTOTFaV3o5elJB?oc=5",
+              "reportDate": "2026-12-06"
+            },
+            {
+              "id": "article-47",
+              "title": "[르포] 공무원 옆자리에 AI가 앉는다…정부혁신 박람회 가보니 - 지디넷코리아",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04d002ak43MklPUmhNRTE4Y1N1TjZvb2t0dnFBNjJjN0ZwdWFBNXM0Z0d1ZmlWNnVVaXl6dHdmZHdFaGVzTUhEci1HaFRieTVwRVRTYlJR?oc=5",
+              "reportDate": "2026-11-26"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "개발자",
+      "occupation": "개발자",
+      "tasks": [
+        "코드 작성",
+        "시스템 취약점 탐지",
+        "코드 생성 및 유지보수"
+      ],
+      "reason": "AI가 시스템 취약점을 탐지하고 공격 코드를 생성하거나 오픈소스 메인테이너 역할을 수행하는 등 개발 관련 업무의 자동화와 효율화가 빠르게 진행되고 있음.",
+      "stage": "기술 시연",
+      "firstObserved": "2026-11-12",
+      "lastObserved": "2026-12-06",
+      "lastEvidenceDate": "2026-12-06",
+      "evidence": [
+        {
+          "id": "article-98",
+          "title": "“AI가 코드를 작성한다, 개발자는 무엇을 해야 할까?”…카네기멜런대·마이크로소프트, AI 시대 엔지니어 육성 나서 - 인공지능신문",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wTXNGdnFhWUFUMi1tVGVmN19Dd0V3aDBOUF9xTjZGRWJlbDYxcmM2b3VMOFR6WExpS2JTaVRuRFY5Wkp2Qm56TjRFbldjQmdqLXhSQl8za1dpUFRsdXJ1UnhjQk8xY00?oc=5",
+          "reportDate": "2026-10-20"
+        },
+        {
+          "id": "article-5",
+          "title": "비개발자 공무원, 오픈소스 AI 메인테이너 선정 - 지디넷코리아",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUSWFUdl9kcVV3TzJNVHZRLTdlTXRCZ3R1TE5jbXJDemdCMm9aUVFwb3VLU1VLeFNmejZULWFNMjNsMjhtaFY3eE5rZXlTOTFaV3o5elJB?oc=5",
+          "reportDate": "2026-12-06"
+        },
+        {
+          "id": "article-56",
+          "title": "[AI위클리] AI가 취약점 찾고 공격 코드까지…해킹 속도 빨라진다 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YaEVzWWp3aThGYXh4WjVxWnMxZjg0Nmd0aDBPMVdGazhGSDVZRS1TYkVoWkVqX01DamliZkFHRjlWYkRFc0V1NkdyZXdYZy1MNG1ZQWVCMkpnM0HSAWBBVV95cUxQaC1xT0ppeUhzRjFjSVdYcVRHRjdFTGRPSUs3bUw1QkVHUG1faWtiaDdxc3lwekpuVUF1RzZOdnh3YlQ5LVZ6LVBhallEZFM5SXdSRl9hakhKOEtSdnFQR2Q?oc=5",
+          "reportDate": "2026-11-22"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2026-11-12",
+          "stage": "고용 영향 확인",
+          "reason": "AI가 코드를 작성하는 능력이 보편화되면서 엔지니어의 역할이 코딩 단순 반복에서 문제 해결과 아키텍처 설계로 이동하고 있으며, 여전히 사람의 철저한 검토와 예외 처리가 필요함.",
+          "tasks": [
+            "코드 작성"
+          ],
+          "evidence": [
+            {
+              "id": "article-98",
+              "title": "“AI가 코드를 작성한다, 개발자는 무엇을 해야 할까?”…카네기멜런대·마이크로소프트, AI 시대 엔지니어 육성 나서 - 인공지능신문",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wTXNGdnFhWUFUMi1tVGVmN19Dd0V3aDBOUF9xTjZGRWJlbDYxcmM2b3VMOFR6WExpS2JTaVRuRFY5Wkp2Qm56TjRFbldjQmdqLXhSQl8za1dpUFRsdXJ1UnhjQk8xY00?oc=5",
+              "reportDate": "2026-10-20"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "stage": "기술 시연",
+          "reason": "AI가 시스템 취약점을 탐지하고 공격 코드를 생성하거나 오픈소스 메인테이너 역할을 수행하는 등 개발 관련 업무의 자동화와 효율화가 빠르게 진행되고 있음.",
+          "tasks": [
+            "시스템 취약점 탐지",
+            "코드 생성 및 유지보수"
+          ],
+          "evidence": [
+            {
+              "id": "article-5",
+              "title": "비개발자 공무원, 오픈소스 AI 메인테이너 선정 - 지디넷코리아",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUSWFUdl9kcVV3TzJNVHZRLTdlTXRCZ3R1TE5jbXJDemdCMm9aUVFwb3VLU1VLeFNmejZULWFNMjNsMjhtaFY3eE5rZXlTOTFaV3o5elJB?oc=5",
+              "reportDate": "2026-12-06"
+            },
+            {
+              "id": "article-56",
+              "title": "[AI위클리] AI가 취약점 찾고 공격 코드까지…해킹 속도 빨라진다 - 연합뉴스",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YaEVzWWp3aThGYXh4WjVxWnMxZjg0Nmd0aDBPMVdGazhGSDVZRS1TYkVoWkVqX01DamliZkFHRjlWYkRFc0V1NkdyZXdYZy1MNG1ZQWVCMkpnM0HSAWBBVV95cUxQaC1xT0ppeUhzRjFjSVdYcVRHRjdFTGRPSUs3bUw1QkVHUG1faWtiaDdxc3lwekpuVUF1RzZOdnh3YlQ5LVZ6LVBhallEZFM5SXdSRl9hakhKOEtSdnFQR2Q?oc=5",
+              "reportDate": "2026-11-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "교사",
+      "occupation": "교사",
+      "tasks": [
+        "특수교사 행정 및 반복 업무 처리",
+        "학습 평가 및 학생 지도",
+        "행정 및 반복 업무"
+      ],
+      "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되는 한편, 고도화된 AI가 교육 현장과 시험 평가 영역에 도전 과제를 던지고 있어 직무 환경의 변화가 확인됨.",
+      "stage": "현장 도입",
+      "firstObserved": "2026-11-28",
+      "lastObserved": "2026-12-06",
+      "lastEvidenceDate": "2026-11-29",
+      "evidence": [
+        {
+          "id": "article-57",
+          "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+          "reportDate": "2026-11-16"
+        },
+        {
+          "id": "article-26",
+          "title": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5",
+          "reportDate": "2026-11-29"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2026-11-28",
+          "stage": "현장 도입",
+          "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되어 업무 보조 효과가 확인됨.",
+          "tasks": [
+            "특수교사 행정 및 반복 업무 처리"
+          ],
+          "evidence": [
+            {
+              "id": "article-57",
+              "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+              "reportDate": "2026-11-16"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "stage": "현장 도입",
+          "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되는 한편, 고도화된 AI가 교육 현장과 시험 평가 영역에 도전 과제를 던지고 있어 직무 환경의 변화가 확인됨.",
+          "tasks": [
+            "학습 평가 및 학생 지도",
+            "행정 및 반복 업무"
+          ],
+          "evidence": [
+            {
+              "id": "article-26",
+              "title": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래 - 한겨레",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5",
+              "reportDate": "2026-11-29"
+            },
+            {
+              "id": "article-87",
+              "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+              "reportDate": "2026-11-16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "수학자",
+      "occupation": "수학자",
+      "tasks": [
+        "복잡한 계산 수행",
+        "학술적 난제 증명 분석"
+      ],
+      "reason": "AI가 리만 가설 증명 등 고난도 수학적 추론 능력을 보이고 있으나, 결과의 불확실성과 인간 수학자의 검토 및 해석이 필수적이므로 전면 대체에는 한계가 존재합니다.",
+      "stage": "기술 시연",
+      "firstObserved": "2026-11-27",
+      "lastObserved": "2026-11-27",
+      "lastEvidenceDate": "2026-11-27",
+      "evidence": [
+        {
+          "id": "article-1",
+          "title": "AI에 무너지는 난제들…“수학 계속 해도 될까” 수학자들도 계산이 안 선다 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pOVQzUFdac21iek9ZMHpScVBnOGM5cWdPN1Vqc0s3ZXNuTWoxLS1NNXh4TEx2MjFiU2xtMmxsMHNlMXpwRWVfaFdnNEhJWEJGVUZ2UzVSZFhFOVQxXzR1VDZFVXB0b21CLUQ5Y1FDUGRoZw?oc=5",
+          "reportDate": "2026-11-27"
+        },
+        {
+          "id": "article-21",
+          "title": "167년 안 풀린 수학 최대 난제 ‘리만 가설’, AI가 증명 주장 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaFpvdDh3TmRDbFRLTk5kU3NZamtDeDBIUzM2UWZaTDc5M0lUSElHemlxREFIQlp2eS1USXRGN01SeDRWSzlwbnM5Q0M5QUhUMDhrUUYwZW5xUmt5aV9DUllqcVQ0NnJVZjhudHhXN2NJMDhEV0VEUUJDTy1LdXQ5X0x1UQ?oc=5",
+          "reportDate": "2026-11-22"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2026-11-27",
+          "stage": "기술 시연",
+          "reason": "AI가 리만 가설 증명 등 고난도 수학적 추론 능력을 보이고 있으나, 결과의 불확실성과 인간 수학자의 검토 및 해석이 필수적이므로 전면 대체에는 한계가 존재합니다.",
+          "tasks": [
+            "복잡한 계산 수행",
+            "학술적 난제 증명 분석"
+          ],
+          "evidence": [
+            {
+              "id": "article-1",
+              "title": "AI에 무너지는 난제들…“수학 계속 해도 될까” 수학자들도 계산이 안 선다 - 한겨레",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pOVQzUFdac21iek9ZMHpScVBnOGM5cWdPN1Vqc0s3ZXNuTWoxLS1NNXh4TEx2MjFiU2xtMmxsMHNlMXpwRWVfaFdnNEhJWEJGVUZ2UzVSZFhFOVQxXzR1VDZFVXB0b21CLUQ5Y1FDUGRoZw?oc=5",
+              "reportDate": "2026-11-27"
+            },
+            {
+              "id": "article-21",
+              "title": "167년 안 풀린 수학 최대 난제 ‘리만 가설’, AI가 증명 주장 - 조선일보",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaFpvdDh3TmRDbFRLTk5kU3NZamtDeDBIUzM2UWZaTDc5M0lUSElHemlxREFIQlp2eS1USXRGN01SeDRWSzlwbnM5Q0M5QUhUMDhrUUYwZW5xUmt5aV9DUllqcVQ0NnJVZjhudHhXN2NJMDhEV0VEUUJDTy1LdXQ5X0x1UQ?oc=5",
+              "reportDate": "2026-11-22"
+            }
+          ]
         }
       ]
     },
@@ -4466,10 +4636,10 @@
         "반복적 업무 처리",
         "반복 업무 처리"
       ],
-      "reason": "특수교사의 행정 및 반복 업무를 경감하는 AI 솔루션이 도입되어 업무 부담이 줄어드는 효과가 확인됨.",
+      "reason": "특수교사의 행정 및 반복 업무를 경감해주는 AI 솔루션이 도입되어 교육 현장에서의 실무 부담 완화 가능성이 확인됨.",
       "stage": "현장 도입",
       "firstObserved": "2026-11-16",
-      "lastObserved": "2026-12-01",
+      "lastObserved": "2026-12-07",
       "lastEvidenceDate": "2026-11-16",
       "evidence": [
         {
@@ -4625,6 +4795,23 @@
           "evidence": [
             {
               "id": "article-72",
+              "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+              "reportDate": "2026-11-16"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "stage": "현장 도입",
+          "reason": "특수교사의 행정 및 반복 업무를 경감해주는 AI 솔루션이 도입되어 교육 현장에서의 실무 부담 완화 가능성이 확인됨.",
+          "tasks": [
+            "행정 업무",
+            "반복 업무 처리"
+          ],
+          "evidence": [
+            {
+              "id": "article-92",
               "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
               "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
               "reportDate": "2026-11-16"
