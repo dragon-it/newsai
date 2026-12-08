@@ -1,5 +1,123 @@
 [
   {
+    "lastUpdated": "2026-12-08T07:22:40.392Z",
+    "reportDate": "2026. 12. 8.",
+    "summary": "- 인프라 및 생태계 확장: 국내외 대규모 AI 데이터센터 건립과 고성능 인프라 투자가 가속화되며 국가 및 기업 간 경쟁이 치열해지고 있음.\n\n- 보안 및 인프라 리스크: AI 발전으로 인해 기존 암호체계의 취약점이 발견되고 해킹 시도가 고도화되면서 디지털 보안 체계의 전면 전환이 요구되고 있음.\n\n- 공공 및 실무 적용: AI 에이전트와 로봇 기술이 일상 서비스와 산업 현장에 빠르게 도입되는 한편, 웨어러블 기기를 악용한 부정행위 등 부작용에 대응한 제도적 규제도 강화되고 있음.",
+    "summaryScore": 88,
+    "dailyVelocity": 1.2,
+    "velocityReason": "AI 기술의 급격한 실무 적용과 에이전트 서비스 확산으로 업무 자동화 가속화 소식이 이어지고 있음.",
+    "cumulativeRiskScore": 56.4,
+    "jobRiskScore": 56.4,
+    "riskScoreBreakdown": [
+      {
+        "event": "AI 해킹 도구 및 암호 취약점 부각",
+        "sign": "+",
+        "impact": 4,
+        "newsIndex": 3
+      },
+      {
+        "event": "군 및 공공 영역의 AI 참모 도입 및 오류 가능성",
+        "sign": "+",
+        "impact": 3,
+        "newsIndex": 4
+      }
+    ],
+    "news": [
+      {
+        "title": "AI 신인류 등장… 19세 고졸, 세계적 AI 학회서 논문 채택 - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbjc4X0V4YTdTUGhVQi1NdW9hanZxSVJwcVpPSkUxWTRjWVp3cjRyRWhHQW9XV0J2a2t6TGg4QzB0Nzg1RDlDdHpEOURTWVQ5N0EzeHBmWGctLUQ0ZXVweEd2c29fSWl1UjRfVktWSDJmb0hqeDRIV1RZZ0diV0xZREpVYw?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 15:52:00 GMT",
+        "summary": "19세 고졸 인재가 세계적 AI 학회에서 논문이 채택되며 학계의 주목을 받았다. 젊은 세대의 AI 활용 역량이 고도화되고 있음을 보여준다.",
+        "importance": 4,
+        "aiImpact": 4,
+        "automationPotential": 2,
+        "investmentImpact": 3
+      },
+      {
+        "title": "AI 경쟁을 멈추지 못하는 이유...'재귀적 자기개선'의 승자독식 - AI타임스",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tYURoOFluSVhLOTJSTHRMMmlZVU9DTmlhcDZFSmZuUThpR09FTVpMQTZFSktrc2FaVzBwNmFJYWdxZXBjT1AxVVdsY1VDQmRNV0Z4U3h5LTl1cWJmb3h4MU5wQTR4VXliWnc?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 08:50:00 GMT",
+        "summary": "AI의 '재귀적 자기개선' 프로세스가 승자독식 구조를 심화시키는 요인으로 분석되었다. 기술 고도화 주기가 극단적으로 빨라지고 있다.",
+        "importance": 5,
+        "aiImpact": 5,
+        "automationPotential": 4,
+        "investmentImpact": 4
+      },
+      {
+        "title": "페이코 해킹에 AI 도구 '아르텍스' 사용 정황…IP서 관측 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMd19GbG9CdTFRVzRrWG9kcUNjTllSWlRWb04zbDFIcHBPOTVsa1J5WnhrRmtNTVBhV0NYeHhnR2JZaGEtVmRSYlBCZTFBeTh1T0VRMFU1QmtYcWfSAWBBVV95cUxQa0xyVHlLeUJaZDNwRnloeXpZUEZJS3lzQmp6cnlfVHZrYjdDa0NlMEVPeHJ3ek9sQVEtbnJ5bWNkTDFMdjR1RFcyWndQcTlfOEpFU3Z2V0xXYjFCZDl2OEw?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 06:31:14 GMT",
+        "summary": "페이코 해킹 사건에 AI 도구인 '아르텍스'가 사용된 정황이 IP에서 관측되었다. AI 기술이 사이버 공격에 악용될 수 있다는 우려가 현실화되고 있다.",
+        "importance": 5,
+        "aiImpact": 4,
+        "automationPotential": 3,
+        "investmentImpact": 3
+      },
+      {
+        "title": "軍 AI 참모의 그럴듯한 답…“지휘관이 확신으로 오인할 수도” - 동아일보",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KQU81bkpEWlQ4bDFNUEZER2FZcDhiOThOVW1wVGtuLW5idUs4R1gzTjQtcUN5a3NabDJ2M0dOc2g1Zlp0N2VLM0x0c2pLeHB5a3pJNUNNTGhHTVhLcEV3akU3SE1ncGdwRXFtelZUTDVmQUxNdENmN0xZSV9jUdIBZkFVX3lxTE5WWHBMWE9xTUk1eE5vS2oxeGtNQzhlZ2hMeUVxLUlOTFV5TkdEM19DajZfNkRvd1BaMUZiamJKdHZaWkpFbFVkSXMzckJ1U2F0VEJOaEhSQjNnLUlJSzNGSzBTbjh6QQ?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 06:38:57 GMT",
+        "summary": "군 AI 참모가 그럴듯한 답변을 내놓지만 지휘관이 이를 확신으로 오인할 위험성이 지적되었다. 군사적 의사결정에서 AI의 한계와 신중한 접근이 강조된다.",
+        "importance": 4,
+        "aiImpact": 4,
+        "automationPotential": 2,
+        "investmentImpact": 3
+      },
+      {
+        "title": "우송대, 'SW중심대 산학협력 기업포럼'…AI 인재 키운다 - 뉴시스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CVUw1TldxcEdIakZjV0lDbThlbHgxOF92d3Q3UzI5RTlMdjB6Z1FxVmFPMzJGMkhiNUZyOUhRV0ZnU1pucUZ6S0xObGo5UzN4VmUyNWlpcXRkR2dwNlhfNNIBeEFVX3lxTE4tSFRTbVViTW1qT2dGcmFSa2pTS285MEotMFB4M3QzS1NwNndYbW9ZV193TC15VjFmTXBoSjVxN0xRY1NDUUI4eVhZQ3JxVHNuNzc2bVBKYmozSkZCbjI3OFd6Wnl1b0E5aGFSb0tvNzF3WllsRWM0Ng?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 07:06:57 GMT",
+        "summary": "우송대가 'SW중심대 산학협력 기업포럼'을 개최하고 AI 인재 양성에 나섰다. 지역 대학과 기업 간 협력을 통한 실무형 인재 육성이 추진되고 있다.",
+        "importance": 3,
+        "aiImpact": 3,
+        "automationPotential": 2,
+        "investmentImpact": 3
+      }
+    ],
+    "occupationRisks": [
+      {
+        "occupation": "상담원",
+        "tasks": [
+          "전화 민원 응대 및 고객 상담"
+        ],
+        "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 부작용과 고용 환경 변화가 확인됨.",
+        "stage": "현장 도입",
+        "evidence": [
+          {
+            "id": "article-10",
+            "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+            "reportDate": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "occupation": "특수교사",
+        "tasks": [
+          "행정 업무 및 반복 실무 처리"
+        ],
+        "reason": "특수교사의 행정 및 반복 업무를 경감해주는 AI 솔루션이 도입되어 업무 수행 방식의 변화가 확인됨.",
+        "stage": "현장 도입",
+        "evidence": [
+          {
+            "id": "article-97",
+            "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
+            "reportDate": "2026-11-16"
+          }
+        ]
+      }
+    ],
+    "occupationAnalysis": {
+      "startDate": "2026-11-09",
+      "endDate": "2026-12-08",
+      "articleCount": 100,
+      "model": "gemini-3.5-flash-lite",
+      "proposedCount": 2,
+      "acceptedCount": 2
+    }
+  },
+  {
     "lastUpdated": "2026-12-07T02:58:05.924Z",
     "reportDate": "2026. 12. 7.",
     "summary": "- 인프라 및 보안 체계 개편: 오픈아이와 앤트로픽의 양자내성암호 전환 앞당기기 및 관련 암호학 연구 동향 발표\n\n- 공공 및 생활 에이전트 서비스: 교육부의 유료 AI 구독료 지원과 AI 비서 민원 서비스 도입 및 관련 사회적 갈등 발생\n\n- 하드웨어 및 지정학적 리스크: 미·중 반도체 통제 및 엔비디아 칩 유통 우회 차단 등 공급망 재편 이슈 지속",
@@ -146,7 +264,8 @@
       "model": "gemini-3.5-flash-lite",
       "proposedCount": 3,
       "acceptedCount": 3
-    }
+    },
+    "id": "2026-12-07"
   },
   {
     "lastUpdated": "2026-12-06T02:55:27.931Z",
@@ -3498,82 +3617,5 @@
       "acceptedCount": 0
     },
     "id": "2026-11-06"
-  },
-  {
-    "lastUpdated": "2026-11-05T01:57:00.701Z",
-    "reportDate": "2026. 11. 5.",
-    "summary": "- AI 서비스 시장 확장: 뤼튼과 스캐터랩이 선점한 캐릭터 챗봇 시장에 게임사들이 진입하며 서비스 경쟁과 사용자 경험 고도화가 본격화됨. - 산업 현장 AI 도입 가속: LG그룹을 중심으로 AI 기반의 실시간 안전 관리 및 설비 제어 기술이 도입되어 산업 현장의 재해 예방 체계가 고도화됨. - AI 인프라 시장 확대: 퀄컴이 스마트폰 중심의 사업 영역을 넘어 데이터센터용 AI 인프라 시장 공략을 본격화하며 시장 점유율 확대 전략을 가속함.",
-    "summaryScore": 78,
-    "dailyVelocity": 0.3,
-    "velocityReason": "산업 현장의 AI 안전 제어 솔루션 도입과 인프라 확장 등 업무 보조 및 효율화에 집중된 기술 트렌드가 주를 이루어 일자리 위험도 변동은 완만함.",
-    "cumulativeRiskScore": 55.3,
-    "jobRiskScore": 55.3,
-    "riskScoreBreakdown": [
-      {
-        "event": "AI 기반 산업 안전 자동화",
-        "sign": "+",
-        "impact": 2,
-        "newsIndex": 3
-      },
-      {
-        "event": "AI 데이터센터 인프라 확장",
-        "sign": "+",
-        "impact": 1,
-        "newsIndex": 5
-      }
-    ],
-    "news": [
-      {
-        "title": "뤼튼·스캐터랩 양분한 AI 캐릭터챗 시장에 게임사 가세…경쟁 본격화 - AI타임스",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVQjJadFpoUVRyLS1iWkVHQVFYSXUxa3ZqQnhhRklUYTFCdUxrMnJCRkE4VFU4Q3V4emVaRnVYR2d6TkpTMmlSS2xBQnc5ZE5xc1B4MDhLeDFNMXpqMURDSnRQaTlGaklST1E?oc=5",
-        "pubDate": "Tue, 03 Nov 2026 08:59:14 GMT",
-        "summary": "AI 캐릭터 챗봇 시장이 대중화되면서 게임사들이 기존 강자인 뤼튼 및 스캐터랩과 본격적인 경쟁을 시작함. 차별화된 캐릭터 IP와 게임 엔진 연동이 시장 선점의 핵심 요소가 될 것으로 보임.",
-        "importance": 3,
-        "aiImpact": 3,
-        "automationPotential": 2,
-        "investmentImpact": 4
-      },
-      {
-        "title": "LG, 그룹·협력사와 ’AI 안전관리’ 사례 공유 - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqeThfMERBUWl6YjFTSFhYaUlxX3RfTzdoTDZpMjVlV2t3bXVZbTd1ckFzQlh0VlhEVU1jM3p6NV9yWVVGUWY2TjRudGQ5YmRFbS1ILVRDbFhUbU5ERVZkdHh3dU5yZW8?oc=5",
-        "pubDate": "Thu, 05 Nov 2026 01:00:00 GMT",
-        "summary": "LG그룹이 계열사 및 협력사와 함께 AI 안전관리 모범 사례를 공유하며 안전 체계를 강화함. 단순 감시를 넘어 데이터 기반의 사고 예방형 시스템으로 전환하는 것이 골자임.",
-        "importance": 4,
-        "aiImpact": 3,
-        "automationPotential": 4,
-        "investmentImpact": 2
-      },
-      {
-        "title": "위험 감지하면 AI가 설비 멈춘다…LG 안전관리, '감시'에서 '제어'로 - 전자신문",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40bUR2MzdwaHF6RzdBV2JPQnNQN0dfZzI0MTliaVJma05ZSDV1Nkd0SWFaSUlzNEhjUHV3THpIcWRyV09xRS1VaDZIRlZVZw?oc=5",
-        "pubDate": "Thu, 05 Nov 2026 01:17:07 GMT",
-        "summary": "AI가 현장의 위험을 감지하고 설비를 즉각 정지시키는 안전 제어 시스템이 도입됨. 인적 오류를 최소화하고 공정 안전성을 높이는 효과가 기대됨.",
-        "importance": 4,
-        "aiImpact": 3,
-        "automationPotential": 5,
-        "investmentImpact": 3
-      },
-      {
-        "title": "LG, AI로 사업장 위험 잡는다…16개 계열사 안전혁신 공유 - 마켓인",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uMXpqVHBOWG9TNXZDYW1UbnJCMTRCWlYwd2sxLXBidGpONmt4Rmp6Wm9oLXR5TmJJeWpiWU94ZklEVUszQUkzZlBoT3B3T09GUVR1TFRuQzRnSzhUMjY3ZmtWNHFwbWVQNGcybE5LaFRFcVE?oc=5",
-        "pubDate": "Thu, 05 Nov 2026 01:00:02 GMT",
-        "summary": "LG가 16개 계열사의 안전 혁신 데이터를 공유하며 범그룹적 AI 안전 관리 체계를 구축함. 데이터 통합을 통해 산업 현장의 안전 표준을 수립하려는 시도로 평가됨.",
-        "importance": 3,
-        "aiImpact": 3,
-        "automationPotential": 4,
-        "investmentImpact": 2
-      },
-      {
-        "title": "퀄컴, 스마트폰 넘어 AI 인프라 시장 본격 공략...AI 데이터센터 매출 50억달러 정조준 - 인공지능신문",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiRDFPSkQ0Z2V3bFpydEN5R1MzNjRoaUtfQnduVS1MMk9OOS1hZ3VLb2pzT1B1MEZqMjJ2RHpEWkswUm1ySkxrR21JQUROak5ESGM3NGhkMXhjeWRLZ2NNaG5jTlBWTEk?oc=5",
-        "pubDate": "Thu, 05 Nov 2026 01:41:27 GMT",
-        "summary": "퀄컴이 스마트폰용 프로세서에서 벗어나 데이터센터용 AI 칩셋 시장 진출을 공식화함. 2027년까지 50억 달러 매출을 목표로 인프라 시장 점유율을 확대할 계획임.",
-        "importance": 5,
-        "aiImpact": 5,
-        "automationPotential": 2,
-        "investmentImpact": 5
-      }
-    ],
-    "id": "2026-11-05"
   }
 ]
