@@ -1,5 +1,137 @@
 [
   {
+    "lastUpdated": "2026-12-09T06:19:53.999Z",
+    "reportDate": "2026. 12. 9.",
+    "summary": "- 번역 및 콘텐츠 생태계: AI 기술을 활용한 무단 번역 도서 판매 및 가짜 번역가 논란이 불거지면서 출판업계의 신뢰 저하와 책임 공방이 심화됨.\n\n- AI 에이전트 및 서비스 다각화: 네이버, 구글 등 빅테크 기업들이 창작자와 일상 예매 기능을 지원하는 AI 에이전트 서비스를 확대하며 경쟁에 나서고 있음.\n\n- 인프라 및 전사 확산 과제: 기업들이 AI 도입에 나서고 있으나 명확한 성과 측정과 전사적 확산 과정에서 여전히 실무적 한계와 과제를 겪고 있음.",
+    "summaryScore": 82,
+    "dailyVelocity": 1.2,
+    "velocityReason": "AI 번역을 활용한 허위 저작물 유통 및 출판사 판매 중단 등 에이전트 기술의 부작용이 수면 위로 드러난 것이 주요 원인임.",
+    "cumulativeRiskScore": 56.5,
+    "jobRiskScore": 56.5,
+    "riskScoreBreakdown": [
+      {
+        "event": "AI 가짜 번역가 및 도서 판매 중단",
+        "sign": "+",
+        "impact": 4,
+        "newsIndex": 3
+      },
+      {
+        "event": "AI 에이전트 서비스 일상화 및 경쟁",
+        "sign": "+",
+        "impact": 3,
+        "newsIndex": 4
+      }
+    ],
+    "news": [
+      {
+        "title": "[단독] AI 클릭 몇번에 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 - 한겨레",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdWlOZlRac1pmdjZGUlg1VERxSVE4TUlxQ1dqempqV0Ixdkd4Q3F3MjJkSDdlNElWb2dWTld3QW12cnp0d0ZBUm8xV1JWTGFNZWRPVkN2a1hpVGxOUDRCblFPU2I?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 02:53:00 GMT",
+        "summary": "출판사 글항아리가 AI로 번역한 도서를 '가짜 번역가' 이름으로 출간해 판매하다 적발되어 저자와 독자들의 큰 반발을 샀다. AI 기술을 무단으로 활용한 저작물 유통의 윤리적 문제가 수면 위로 떠올랐다.",
+        "importance": 5,
+        "aiImpact": 4,
+        "automationPotential": 5,
+        "investmentImpact": 3
+      },
+      {
+        "title": "‘가짜 번역가’ 글항아리 “AI 번역 안 밝혀 책임 통감…전액 환불” - 한겨레",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5TWdZc2xiLVZjaFlpSXViUDB6NEpaeFMtb1pJZGdsM1o1Nm5VbWcwVkRjYlZTeHpYWnF5YzZZcTBfNkNsSW1LMUZUVEM5SEptNllIR2llNkdwdHd4V09RcjNRaw?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 05:57:00 GMT",
+        "summary": "출판사 글항아리가 AI 번역 사실을 고지하지 않은 책임을 통감하고 판매 중단과 전액 환불 조치를 발표했다. 콘텐츠 시장에서 AI 활용에 대한 투명성과 검증 체계의 필요성이 강조되고 있다.",
+        "importance": 4,
+        "aiImpact": 3,
+        "automationPotential": 4,
+        "investmentImpact": 3
+      },
+      {
+        "title": "AI로 책 번역하고 가짜 번역가까지 내세웠다…출판사 글항아리, 판매 중단·환불 - 중앙일보",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tTThoMkMyNmlqUV8wSkxZNklicnZwT0pNOURqUm1ZTHU2NkhFTVY1VldxM3pDeVFpVzhHRGxPMkZhRUJvdTNsZW9paTZreXFLVGlLY293?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 02:12:16 GMT",
+        "summary": "AI로 책을 번역하고 존재하지 않는 가짜 번역가를 내세운 출판사의 행태가 사회적 공분을 사며 즉각적인 판매 중단과 환불로 이어졌다. 출판 업계 전반에 AI 저작물 표기 기준 마련이 시급해졌다.",
+        "importance": 5,
+        "aiImpact": 4,
+        "automationPotential": 5,
+        "investmentImpact": 4
+      },
+      {
+        "title": "네이버가 구글·오픈AI와의 AI 경쟁서 '창작자'에 주목한 이유 - 지디넷코리아",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CUTNCTmtyOHJLSE9MZ1JIaWphLWlIVTBxWVF5U2dnTE5TUWhmUjQ4YlZTRHRTaGRST3FHQW5jbTRNT0xXMGNHS1JMTGNrNENRemRMaXNR?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 01:00:03 GMT",
+        "summary": "네이버가 구글과 오픈AI와의 치열한 AI 경쟁 속에서 차별화 전략으로 '창작자' 생태계에 주목하고 있다. 기술 중심의 경쟁을 넘어 콘텐츠 생산자와의 상생 모델을 모색하는 행보로 풀이된다.",
+        "importance": 4,
+        "aiImpact": 4,
+        "automationPotential": 2,
+        "investmentImpact": 4
+      },
+      {
+        "title": "AI 도입해도 전사 확산은 어렵다…기업들이 성과 측정서 놓친 ‘이것’ - 동아일보",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02M1pUUDl2QVRfc01NajlOaTNqWGhuVlZndHhQd3RpbjNvNFljYnN5dGtUbFdQQ2tGUFE2Y19tUHJlTzIxR0JHX0RPNmJqQzZBTUh1Q1NqaVRtVGpPc2c2OE9zdV9zWEk1X2dJYmxnTkZuN1lleGNFcERRa9IBZkFVX3lxTE0xR1hjNzBjZ1NMMWZmdjVJQWtlUmM1UDJuN2FxMkZUQndxcHJoeFlxd3dPMjh5S19oU1paZEVjeVpPLUlwVmVfaEF5cWJ3S1NKeXZnQVJ6aUk4elE3MGxqU1gtdGd0dw?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 05:37:07 GMT",
+        "summary": "기업들이 실제 AI를 도입하고 있음에도 성과 측정 지표의 부재로 인해 전사적 확산에 어려움을 겪고 있다는 분석이 제기됐다. 기술 도입을 넘어 실질적인 비즈니스 가치 창출을 위한 명확한 기준 설정이 요구된다.",
+        "importance": 4,
+        "aiImpact": 3,
+        "automationPotential": 3,
+        "investmentImpact": 4
+      }
+    ],
+    "occupationRisks": [
+      {
+        "occupation": "번역가",
+        "tasks": [
+          "도서 및 문서 번역",
+          "번역 원고 검수 및 교정"
+        ],
+        "reason": "AI 번역 기술을 활용해 사람의 번역인 것처럼 속여 도서를 출간하는 사례가 발생하며 번역 업무의 자동화와 이에 따른 윤리적·법적 문제가 대두됨.",
+        "stage": "현장 도입",
+        "evidence": [
+          {
+            "id": "article-1",
+            "title": "[단독] AI 클릭 몇번에 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdWlOZlRac1pmdjZGUlg1VERxSVE4TUlxQ1dqempqV0Ixdkd4Q3F3MjJkSDdlNElWb2dWTld3QW12cnp0d0ZBUm8xV1JWTGFNZWRPVkN2a1hpVGxOUDRCblFPU2I?oc=5",
+            "reportDate": "2026-12-09"
+          },
+          {
+            "id": "article-2",
+            "title": "‘가짜 번역가’ 글항아리 “AI 번역 안 밝혀 책임 통감…전액 환불” - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5TWdZc2xiLVZjaFlpSXViUDB6NEpaeFMtb1pJZGdsM1o1Nm5VbWcwVkRjYlZTeHpYWnF5YzZZcTBfNkNsSW1LMUZUVEM5SEptNllIR2llNkdwdHd4V09RcjNRaw?oc=5",
+            "reportDate": "2026-12-09"
+          },
+          {
+            "id": "article-3",
+            "title": "AI로 책 번역하고 가짜 번역가까지 내세웠다…출판사 글항아리, 판매 중단·환불 - 중앙일보",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tTThoMkMyNmlqUV8wSkxZNklicnZwT0pNOURqUm1ZTHU2NkhFTVY1VldxM3pDeVFpVzhHRGxPMkZhRUJvdTNsZW9paTZreXFLVGlLY293?oc=5",
+            "reportDate": "2026-12-09"
+          }
+        ]
+      },
+      {
+        "occupation": "콜센터 상담원",
+        "tasks": [
+          "전화 민원 응대",
+          "고객 문의 처리"
+        ],
+        "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 업무 환경 변화와 부작용이 노출됨.",
+        "stage": "현장 도입",
+        "evidence": [
+          {
+            "id": "article-15",
+            "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+            "reportDate": "2026-12-07"
+          }
+        ]
+      }
+    ],
+    "occupationAnalysis": {
+      "startDate": "2026-11-10",
+      "endDate": "2026-12-09",
+      "articleCount": 100,
+      "model": "gemini-3.5-flash-lite",
+      "proposedCount": 2,
+      "acceptedCount": 2
+    }
+  },
+  {
     "lastUpdated": "2026-12-08T07:22:40.392Z",
     "reportDate": "2026. 12. 8.",
     "summary": "- 인프라 및 생태계 확장: 국내외 대규모 AI 데이터센터 건립과 고성능 인프라 투자가 가속화되며 국가 및 기업 간 경쟁이 치열해지고 있음.\n\n- 보안 및 인프라 리스크: AI 발전으로 인해 기존 암호체계의 취약점이 발견되고 해킹 시도가 고도화되면서 디지털 보안 체계의 전면 전환이 요구되고 있음.\n\n- 공공 및 실무 적용: AI 에이전트와 로봇 기술이 일상 서비스와 산업 현장에 빠르게 도입되는 한편, 웨어러블 기기를 악용한 부정행위 등 부작용에 대응한 제도적 규제도 강화되고 있음.",
@@ -115,7 +247,8 @@
       "model": "gemini-3.5-flash-lite",
       "proposedCount": 2,
       "acceptedCount": 2
-    }
+    },
+    "id": "2026-12-08"
   },
   {
     "lastUpdated": "2026-12-07T02:58:05.924Z",
@@ -3526,96 +3659,5 @@
       "acceptedCount": 0
     },
     "id": "2026-11-07"
-  },
-  {
-    "lastUpdated": "2026-11-06T01:57:09.262Z",
-    "reportDate": "2026. 11. 6.",
-    "summary": "- 시장 변동성과 AI 공포: AI 관련 시장 우려와 투자 심리 위축으로 뉴욕증시에서 대규모 자본 유출 및 증시 하락세가 발생함.\n\n- 로봇 상용화 및 모빌리티: 카카오모빌리티가 플랫폼 기반의 통합 운영을 강조하며 로봇 상용화와 물류 자동화의 기반을 다지고 있음.\n\n- 공공 및 산업 현장 AI 도입: 인텔리빅스의 수소충전소 실시간 집계 시스템과 보험사의 비즈니스 맥락 학습형 AI 전환 등 현장 적용이 확대됨.",
-    "summaryScore": 82,
-    "dailyVelocity": 1.2,
-    "velocityReason": "AI 기술의 산업 현장 도입 및 로봇 상용화 소식이 이어지며 자동화 가속도가 완만하게 증가함.",
-    "cumulativeRiskScore": 52.6,
-    "jobRiskScore": 52.6,
-    "riskScoreBreakdown": [
-      {
-        "event": "금융 시장의 AI 관련 공포 및 증시 변동",
-        "sign": "+",
-        "impact": 5,
-        "newsIndex": 2
-      },
-      {
-        "event": "물류 및 모빌리티 로봇 플랫폼 통합",
-        "sign": "+",
-        "impact": 4,
-        "newsIndex": 3
-      },
-      {
-        "event": "보험사 및 공공 인프라 AI 도입",
-        "sign": "+",
-        "impact": 3,
-        "newsIndex": 5
-      }
-    ],
-    "news": [
-      {
-        "title": "직장 다니고 요리하는 고양이…’AI 반려동물’ 중국서 유행 - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QVHJSZ3AtQmVfRk5HSkJVZEFPRkRCeHcydWlVdzI3em1yUXFUaEYwc3BKWlVPaDF6VEE5dFMzbEQ1ODV2N3FKWFJuZUF0ZjNyN0NoQXNvT1hCcGM2MUhnYkRHdllkaUU?oc=5",
-        "pubDate": "Wed, 04 Nov 2026 20:01:00 GMT",
-        "summary": "중국에서 직장을 다니고 요리를 하는 등 다양한 기능을 수행하는 AI 반려동물이 인기를 끌고 있다. 이는 일상 생활 영역까지 AI와 로봇 기술이 파고들고 있음을 보여준다.",
-        "importance": 3,
-        "aiImpact": 3,
-        "automationPotential": 2,
-        "investmentImpact": 3
-      },
-      {
-        "title": "\"하루 만에 4300조 증발\"…AI 공포에 뉴욕증시 무너졌다 [종합] - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PYWJscXh5NTNTcWp4djA2RElQYlJUVmdiMERRb2RQc1g3dHpYWkRDM2xjemRLUnp3RmZ2QUh6YzU4TGxhZkFOOFdLSEZpVVdaYWhYOThiOUFxQQ?oc=5",
-        "pubDate": "Thu, 05 Nov 2026 21:46:44 GMT",
-        "summary": "AI에 대한 시장의 과도한 공포와 불확실성으로 인해 뉴욕증시에서 엄청난 규모의 시가총액이 증발하는 혼란이 발생했다. 기술 발전 속도와 대비되는 시장의 경제적 타격과 투자 심리 위축을 드러낸다.",
-        "importance": 5,
-        "aiImpact": 4,
-        "automationPotential": 1,
-        "investmentImpact": 5
-      },
-      {
-        "title": "[AI픽] 카카오모빌리티 \"로봇 상용화 핵심은 플랫폼 기반 통합 운영\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11a3JwSW9HZ1FTb2dSZmRURTBfQ1B3SnprY0xKZ05EUmtxczViVlhWRmxzM3h0ZXdMeVEtN3ZNaUZkQWxjQjI5X1ZLM0YwNU5WZTN6SVdELXp2UHfSAWBBVV95cUxQc2VJTGwwSkF1bzhINXpUUG9HNmtkTE1RYlc0ZkhVZ0lHQTJTb0NOLVZwXzNyM0tsLUY0QWpxMlpTSnZHbUtJZjNrSndkeWpGNHdyWTVkc01FWWRrSkpaWnU?oc=5",
-        "pubDate": "Fri, 06 Nov 2026 01:35:32 GMT",
-        "summary": "카카오모빌리티가 로봇 상용화의 핵심으로 플랫폼 기반 통합 운영의 중요성을 강조했다. 향후 물류와 이동 서비스 전반에서 로봇 및 자동화 기술의 현장 도입이 촉진될 것으로 전망된다.",
-        "importance": 4,
-        "aiImpact": 4,
-        "automationPotential": 4,
-        "investmentImpact": 4
-      },
-      {
-        "title": "인텔리빅스, 전국 수소충전소 대기차량 실시간 집계 시스템 구축... AI 영상 분석 기반 - 보안뉴스",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMmJEUjNZeUV0QjJyWEdvZzZlMFRIWDE5N0VCRUhodXRVV092d0VqRFpVSlRmdWtEUlFrdzJxN3VFWUgwMl9LeE9ibjBVSXo4WWRPbDlMekk0R1FFQmt2MEVBa3lpLXJfMXJZ?oc=5",
-        "pubDate": "Fri, 06 Nov 2026 01:40:29 GMT",
-        "summary": "인텔리빅스가 AI 영상 분석 기술을 활용하여 전국 수소충전소의 대기 차량을 실시간으로 집계하는 시스템을 구축했다. 공공 인프라 관리 영역에서 수동 모니터링을 대체하는 자동화가 진행 중이다.",
-        "importance": 3,
-        "aiImpact": 3,
-        "automationPotential": 4,
-        "investmentImpact": 3
-      },
-      {
-        "title": "단순자동화 너머 ’비즈니스 맥락’ 학습…韓 보험사 AI 전환 과제 By EBN - Investing.com 한국어",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4dkh5R2JYTGVkQ1hIREhyRHVZR1JqMGtHNUxJenNFVDFicG1GTzlkdmhpNThFZEdlaWc1MzBoUjdjUWNkR24yYmNVTm5LU0g1US1xMzNpYWYxVHMtU2pyb0NPakJIbW1JcTJFZGwyY3A?oc=5",
-        "pubDate": "Fri, 06 Nov 2026 01:39:00 GMT",
-        "summary": "국내 보험사들이 단순 자동화를 넘어 복잡한 비즈니스 맥락을 학습하는 AI로 전환하기 위한 과제를 마주하고 있다. 전통적인 사무 및 심사 업무의 프로세스 재설계가 요구되고 있다.",
-        "importance": 4,
-        "aiImpact": 4,
-        "automationPotential": 4,
-        "investmentImpact": 4
-      }
-    ],
-    "occupationRisks": [],
-    "occupationAnalysis": {
-      "startDate": "2026-10-08",
-      "endDate": "2026-11-06",
-      "articleCount": 5,
-      "model": "gemini-3.5-flash-lite",
-      "acceptedCount": 0
-    },
-    "id": "2026-11-06"
   }
 ]
