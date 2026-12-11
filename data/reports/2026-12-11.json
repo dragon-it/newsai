@@ -1,0 +1,137 @@
+{
+  "lastUpdated": "2026-12-11T11:20:49.327Z",
+  "reportDate": "2026. 12. 11.",
+  "summary": "- 인프라 및 생태계 확장: 공공 및 지자체 중심의 고성능 AI 모델 도입과 데이터센터 건설 투자가 본격화되며 인프라 확장이 가속화되고 있음.\n\n- 보안 및 윤리 리스크 대두: AI를 악용한 불법 합성물 제작, 해킹 도구 활용, 암호체계 취약점 발견 등 보안 위협과 역기능에 대한 우려가 커짐.\n\n- 공공 및 산업 현장 적용: 소방, 행정, 금융 등 다양한 현장에서 AI와 첨단 장비의 융합을 통한 효율성 제고 및 실증 작업이 추진됨.",
+  "summaryScore": 82,
+  "dailyVelocity": 1.2,
+  "velocityReason": "정부 및 지자체의 공공 AI 서비스 도입과 인프라 투자 확대로 AI 기술의 사회적 확산이 가속화됨.",
+  "cumulativeRiskScore": 56.6,
+  "jobRiskScore": 56.6,
+  "riskScoreBreakdown": [
+    {
+      "event": "광명시 공공 AI 서비스 도입 논란",
+      "sign": "+",
+      "impact": 3,
+      "newsIndex": 1
+    },
+    {
+      "event": "울산소방 AI 인명구조 드론 배치",
+      "sign": "+",
+      "impact": 4,
+      "newsIndex": 4
+    },
+    {
+      "event": "트럼프 행정부 AI 안전평가 도입 추진",
+      "sign": "_",
+      "impact": 2,
+      "newsIndex": 5
+    }
+  ],
+  "news": [
+    {
+      "title": "[단독] 광명시 홈페이지 가면 고가 AI 모델이 공짜?…‘광쫀쿠’ 논란 - 바이라인네트워크",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBpUWpXczRoQ0QyUE5xWW1SRG1WOFNnM1pxR0daaUhqSldpU0JDZ3I0LTNzc0xmUnZBUWMyR2V2VXhzUkhJOTJGVkt3?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 07:29:46 GMT",
+      "summary": "광명시 홈페이지에 고가 AI 모델이 무료로 제공되면서 관련 도입 및 운영을 둘러싼 논란이 제기되었다. 공공 부문의 AI 서비스 개방에 따른 효용과 적절성 검토가 요구되고 있다.",
+      "importance": 3,
+      "aiImpact": 3,
+      "automationPotential": 3,
+      "investmentImpact": 2
+    },
+    {
+      "title": "AI 열풍 뒤에 쌓인 빚…청구일이 다가오고 있다 - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lT05iVXd0TF9HUkt3THEzQmhxbkZlbTVqWVlidXZDYW1BMmVsQzA3Mk1IS0JURjBSVU1LcXdqWkFaeW1sNmRIaFhiUnIzamhaX1ZuYUFxM2l3RWlHcHdBN09kaWlGQQ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 02:00:00 GMT",
+      "summary": "AI 열풍에 따른 막대한 인프라 투자와 비용 부담이 본격적인 청구일로 다가오고 있다는 지적이 제기되었다. 자본 투입 대비 실질적인 수익 창출과 지속 가능성에 대한 업계의 고민이 깊어지고 있다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 2,
+      "investmentImpact": 5
+    },
+    {
+      "title": "여수서 AI로 불법 합성물 제작한 중학생 입건 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zdmN6bkJpMzRnT2tKSGsyQ2hkWGtLYUtrZFVIOHR1MTg3WmRJN3RDRENBcm1OOFR1cWlqSnFDMWUwYWpjZE1ESmVlelhWWkMxY2hMZU5WSkdHZW_SAWBBVV95cUxOYUZnVndOZWNLZkZNLUtnSzlhM25HaEdFZ0wxYTBkWWlPemhwd1BnWWRVS3B1ejdsVENHcC1RNUlVNkNjQ1poekQ1Rk1yU25hczhHdXUyQm9fbEZsMU1rT1M?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 10:19:56 GMT",
+      "summary": "전남 여수에서 중학생이 AI 기술을 악용하여 불법 합성물을 제작한 혐의로 입건되었다. 청소년 층의 무분별한 AI 기술 악용과 이에 대한 법적·교육적 대책 마련의 시급성이 강조되었다.",
+      "importance": 4,
+      "aiImpact": 3,
+      "automationPotential": 1,
+      "investmentImpact": 1
+    },
+    {
+      "title": "울산소방, 전국 최초 AI 인명구조 드론 배치…실종자 수색 첨단화 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjZ2Y0dF84V0NTaHZhem5CTUdMR21lVFA5SklJTkxfTnF5TWdTLUNlTFU4UFN6WkdWSllmWkkyQ3BVZEdxNHFQcWRMdGZ3NGhmUzZqMmJkVFJrei1kamNsedIBeEFVX3lxTE11akd5Vm4zc1NmRkNhaWVCcDBnbGFSa0E2U3I4Y0tRdVRJNGs2cG5JV3pSMG5WUmdEVmthQ2kydGd2cWFsc3RlNEhTZUlGbUJWTGg1QXVCcEU0X1ZmTlBzaHNkLWp2Qnp3dGIwdUNZTnU0VnBudERsXw?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 10:21:27 GMT",
+      "summary": "울산소방이 전국 최초로 AI 기반 인명구조 드론을 현장에 배치하여 실종자 수색 작업을 첨단화했다. 재난 및 구조 현장에서의 AI 기술 실무 도입이 가시적인 성과를 내고 있다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 4,
+      "investmentImpact": 3
+    },
+    {
+      "title": "\"버넘, 'AI 연구소에 외부 안전평가자 배치' 트럼프 설득 나서\" - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9paW04QTRkb25zSXpNYUgxUi0wRS1pa3o3bGhSNEN5S1ZYZEtTbFYtc1Z1MUhQTUlrSVZtcXhRU0R0MTlwUnVMbWFkcW1ZaDZ0cXc?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 09:59:08 GMT",
+      "summary": "미국 정계에서 AI 연구소에 외부 안전 평가자를 배치하는 방안을 트럼프 행정부에 설득하는 움직임이 포착되었다. AI 기술 고도화에 따른 규제와 안전성 확보의 균형을 맞추려는 노력이 이어지고 있다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 1,
+      "investmentImpact": 3
+    }
+  ],
+  "occupationRisks": [
+    {
+      "occupation": "번역가",
+      "tasks": [
+        "도서 번역 및 텍스트 현지화"
+      ],
+      "reason": "출판사에서 AI 번역을 활용하여 번역 작업을 대체하고 가짜 번역가 명의로 유통한 사례가 적발되어 고용 영향이 확인됨.",
+      "stage": "고용 영향 확인",
+      "evidence": [
+        {
+          "id": "article-6",
+          "title": "[단독] AI 클릭 몇번에 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdWlOZlRac1pmdjZGUlg1VERxSVE4TUlxQ1dqempqV0Ixdkd4Q3F3MjJkSDdlNElWb2dWTld3QW12cnp0d0ZBUm8xV1JWTGFNZWRPVkN2a1hpVGxOUDRCblFPU2I?oc=5",
+          "reportDate": "2026-12-09"
+        },
+        {
+          "id": "article-7",
+          "title": "‘가짜 번역가’ 글항아리 “AI 번역 안 밝혀 책임 통감…전액 환불” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5TWdZc2xiLVZjaFlpSXViUDB6NEpaeFMtb1pJZGdsM1o1Nm5VbWcwVkRjYlZTeHpYWnF5YzZZcTBfNkNsSW1LMUZUVEM5SEptNllIR2llNkdwdHd4V09RcjNRaw?oc=5",
+          "reportDate": "2026-12-09"
+        },
+        {
+          "id": "article-8",
+          "title": "AI로 책 번역하고 가짜 번역가까지 내세웠다…출판사 글항아리, 판매 중단·환불 - 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tTThoMkMyNmlqUV8wSkxZNklicnZwT0pNOURqUm1ZTHU2NkhFTVY1VldxM3pDeVFpVzhHRGxPMkZhRUJvdTNsZW9paTZreXFLVGlLY293?oc=5",
+          "reportDate": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "occupation": "콜센터 상담원",
+      "tasks": [
+        "전화 민원 응대 및 고객 상담"
+      ],
+      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 스트레스와 자괴감을 호소하는 등 현장 업무 환경 변화가 확인됨.",
+      "stage": "현장 도입",
+      "evidence": [
+        {
+          "id": "article-20",
+          "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+          "reportDate": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "occupationAnalysis": {
+    "startDate": "2026-11-12",
+    "endDate": "2026-12-11",
+    "articleCount": 100,
+    "model": "gemini-3.5-flash-lite",
+    "proposedCount": 2,
+    "acceptedCount": 2
+  },
+  "id": "2026-12-11"
+}
