@@ -1,0 +1,110 @@
+{
+  "lastUpdated": "2026-12-12T11:39:42.860Z",
+  "reportDate": "2026. 12. 12.",
+  "summary": "- 인프라 및 생태계 확장: 미국 정부의 첨단 AI 소프트 국유화 논의와 대규모 데이터센터 건설 등 글로벌 인프라 패권 경쟁이 가속화되고 있음.\n\n- 공공 및 대중적 적용: 정부 주도의 대국민 AI 서비스 '모두의 AI' 출시와 에이전트 기반 서비스의 일상 확산이 진행 중임.\n\n- 보안 및 윤리적 과제: AI 기술을 악용한 보안 취약점 발견, 가짜 전문가 광고 금지, 시험 부정행위 방지 등 제도적 규제와 대책이 강화되고 있음.",
+  "summaryScore": 88,
+  "dailyVelocity": 1.2,
+  "velocityReason": "정부 주도의 대국민 AI 서비스 확산 및 인프라 구축 소식이 이어지며 AI 기술의 실무 도입 가속화가 진행 중임.",
+  "cumulativeRiskScore": 56.7,
+  "jobRiskScore": 56.7,
+  "riskScoreBreakdown": [
+    {
+      "event": "정부 '모두의 AI' 서비스 대국민 출시",
+      "sign": "+",
+      "impact": 4,
+      "newsIndex": 3
+    },
+    {
+      "event": "미국 첨단 AI 소프트 국유화 논의",
+      "sign": "+",
+      "impact": 3,
+      "newsIndex": 1
+    },
+    {
+      "event": "AI 가짜 전문가 광고 법적 금지",
+      "sign": "_",
+      "impact": 2,
+      "newsIndex": null
+    }
+  ],
+  "news": [
+    {
+      "title": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론 - AI타임스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBObEt2UTlCREhDa2g3MDg4c0pKdjFuQVNzSWRpYkl4T3NhaWhzWTdBQ19hV0JsdDYtN1JqQlNtaWREd0lNY3VqRjZvcTlIbF9iT1ZkZ3ZZbGQ0SUlENWJRdkNLMzU2LWUybHc?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 00:47:59 GMT",
+      "summary": "미국 정부가 첨단 AI의 '소프트 국유화'를 논의하며 정부 승인과 연구 기밀화 방안을 거론하고 있다. 글로벌 AI 패권을 선점하기 위한 국가 차원의 통제와 개입이 강화되는 추세다.",
+      "importance": 5,
+      "aiImpact": 4,
+      "automationPotential": 2,
+      "investmentImpact": 4
+    },
+    {
+      "title": "AI 네이티브 기업에 ‘괴짜 발명가’가 필요한 이유 - GeekNews",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5bkVWSGUxTEctajhGMjBvcVZJbEZFT1Q5UGZEYlZKZU9JOFpNdWxBajlXb0JWYzFSaTJtS2ZrNDhBaDlyblh0dkZ5NA?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 01:20:02 GMT",
+      "summary": "AI 네이티브 기업 환경에서 독창적인 문제 해결 능력을 갖춘 '괴짜 발명가'의 중요성이 대두되고 있다. 기술 발전 속도가 빨라짐에 따라 기존의 틀을 깨는 인재의 가치가 커지고 있다.",
+      "importance": 3,
+      "aiImpact": 3,
+      "automationPotential": 2,
+      "investmentImpact": 3
+    },
+    {
+      "title": "\"빅테크 버티는데 왜 세금 쓰나\"...'모두의 AI'가 필요한 이유 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KeWFjMmxtNWphMVZ5TVltN0xGQlNvTkdSV3dXcldxSXZBNTNtRlRmZnB1a3pzbHRFdUF3MXdIbjlCY0x6dElPeGV6TFZGQ1V6NWo5QmFn?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 08:21:30 GMT",
+      "summary": "빅테크 주도의 시장에 맞서 세금을 투입해서라도 '모두의 AI'를 구축해야 한다는 주장이 제기되고 있다. 공공 주도의 인프라 확충을 통해 고성능 AI의 접근성을 높이려는 시도다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 3,
+      "investmentImpact": 4
+    },
+    {
+      "title": "李 “AI, 많이 사용할수록 똑똑해져…모두의 아이 함께 키우자” - 동아일보",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EWDVQRkppLThjaEpaQlJUeFZhV3Q2emRtOHdjMUZhdVl4S1d2M0V0Rzd3X3RCWERZc3piaWJXekZmcWF2OFYxYVJOQWZuZ01KSXVpX1JXRmFQVGRkbmh3QUlUbnBnd2RXTU9zeV93V3J1bHMzOG9F0gFmQVVfeXFMTUlpS2VCRHZRMFNoRUhCYjBuV0d5Z1RGVzFwb3kteXI1bHV5SF9ZUVJHTUROZXgzLUxjYUhSWWRVMGNsdmo4UWVSRVh5WGQ2WFhPOTN5bTJuQTZaZEdkXzBONmg2WG5B?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 10:07:00 GMT",
+      "summary": "정치권에서 AI를 많이 사용할수록 똑똑해진다는 점을 강조하며 국산 AI 생태계를 함께 키우자는 제안이 나왔다. 대중적인 활용을 독려하여 국내 기술 경쟁력을 강화하려는 취지다.",
+      "importance": 3,
+      "aiImpact": 3,
+      "automationPotential": 2,
+      "investmentImpact": 3
+    },
+    {
+      "title": "李대통령 \"다른 나라에 의존 않는 '모두의 AI', 함께 잘 키워가자\" - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zXzFVZERkOWIzazl2RlRxSURSR2czZVRaQ05TU2gwT09UYzJ3YnltWGMyeVlJOG1pUXNiQlZYTk45aVRuVnc3UVFnTnBWZU5QbnJwejl4NWF4OVJ0NXcxbg?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 10:42:27 GMT",
+      "summary": "정부가 다른 나라에 의존하지 않는 '모두의 AI'를 함께 잘 키워가자며 자립형 AI 생태계 구축의 필요성을 강조했다. 해외 기술 종속을 탈피하기 위한 국가적 역량 집중이 요구된다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 2,
+      "investmentImpact": 4
+    }
+  ],
+  "occupationRisks": [
+    {
+      "occupation": "콜센터 상담원",
+      "tasks": [
+        "전화 민원 응대",
+        "고객 문의 처리"
+      ],
+      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 업무 부담과 역할 변화가 확인됨.",
+      "stage": "현장 도입",
+      "evidence": [
+        {
+          "id": "article-25",
+          "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+          "reportDate": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "occupationAnalysis": {
+    "startDate": "2026-11-13",
+    "endDate": "2026-12-12",
+    "articleCount": 100,
+    "model": "gemini-3.5-flash-lite",
+    "proposedCount": 1,
+    "acceptedCount": 1
+  },
+  "id": "2026-12-12"
+}

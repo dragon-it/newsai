@@ -1,7 +1,66 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T11:20:49.351Z",
+  "updatedAt": "2026-12-12T11:39:42.884Z",
   "reports": [
+    {
+      "lastUpdated": "2026-12-12T11:39:42.860Z",
+      "reportDate": "2026. 12. 12.",
+      "summary": "- 인프라 및 생태계 확장: 미국 정부의 첨단 AI 소프트 국유화 논의와 대규모 데이터센터 건설 등 글로벌 인프라 패권 경쟁이 가속화되고 있음.\n\n- 공공 및 대중적 적용: 정부 주도의 대국민 AI 서비스 '모두의 AI' 출시와 에이전트 기반 서비스의 일상 확산이 진행 중임.\n\n- 보안 및 윤리적 과제: AI 기술을 악용한 보안 취약점 발견, 가짜 전문가 광고 금지, 시험 부정행위 방지 등 제도적 규제와 대책이 강화되고 있음.",
+      "summaryScore": 88,
+      "dailyVelocity": 1.2,
+      "velocityReason": "정부 주도의 대국민 AI 서비스 확산 및 인프라 구축 소식이 이어지며 AI 기술의 실무 도입 가속화가 진행 중임.",
+      "cumulativeRiskScore": 56.7,
+      "jobRiskScore": 56.7,
+      "riskScoreBreakdown": [
+        {
+          "event": "정부 '모두의 AI' 서비스 대국민 출시",
+          "sign": "+",
+          "impact": 4,
+          "newsIndex": 3
+        },
+        {
+          "event": "미국 첨단 AI 소프트 국유화 논의",
+          "sign": "+",
+          "impact": 3,
+          "newsIndex": 1
+        },
+        {
+          "event": "AI 가짜 전문가 광고 법적 금지",
+          "sign": "_",
+          "impact": 2,
+          "newsIndex": null
+        }
+      ],
+      "occupationRisks": [
+        {
+          "occupation": "콜센터 상담원",
+          "tasks": [
+            "전화 민원 응대",
+            "고객 문의 처리"
+          ],
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 업무 부담과 역할 변화가 확인됨.",
+          "stage": "현장 도입",
+          "evidence": [
+            {
+              "id": "article-25",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        }
+      ],
+      "occupationAnalysis": {
+        "startDate": "2026-11-13",
+        "endDate": "2026-12-12",
+        "articleCount": 100,
+        "model": "gemini-3.5-flash-lite",
+        "proposedCount": 1,
+        "acceptedCount": 1
+      },
+      "id": "2026-12-12",
+      "fileName": "2026-12-12.json"
+    },
     {
       "lastUpdated": "2026-12-11T11:20:49.327Z",
       "reportDate": "2026. 12. 11.",
@@ -4277,10 +4336,10 @@
         "고객 문의 처리",
         "전화 민원 응대 및 고객 상담"
       ],
-      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 스트레스와 자괴감을 호소하는 등 현장 업무 환경 변화가 확인됨.",
+      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 업무 부담과 역할 변화가 확인됨.",
       "stage": "현장 도입",
       "firstObserved": "2026-12-09",
-      "lastObserved": "2026-12-11",
+      "lastObserved": "2026-12-12",
       "lastEvidenceDate": "2026-12-07",
       "evidence": [
         {
@@ -4318,6 +4377,23 @@
           "evidence": [
             {
               "id": "article-20",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "stage": "현장 도입",
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 업무 부담과 역할 변화가 확인됨.",
+          "tasks": [
+            "전화 민원 응대",
+            "고객 문의 처리"
+          ],
+          "evidence": [
+            {
+              "id": "article-25",
               "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
               "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
               "reportDate": "2026-12-07"
