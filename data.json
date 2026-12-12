@@ -1,5 +1,114 @@
 [
   {
+    "lastUpdated": "2026-12-12T11:39:42.860Z",
+    "reportDate": "2026. 12. 12.",
+    "summary": "- 인프라 및 생태계 확장: 미국 정부의 첨단 AI 소프트 국유화 논의와 대규모 데이터센터 건설 등 글로벌 인프라 패권 경쟁이 가속화되고 있음.\n\n- 공공 및 대중적 적용: 정부 주도의 대국민 AI 서비스 '모두의 AI' 출시와 에이전트 기반 서비스의 일상 확산이 진행 중임.\n\n- 보안 및 윤리적 과제: AI 기술을 악용한 보안 취약점 발견, 가짜 전문가 광고 금지, 시험 부정행위 방지 등 제도적 규제와 대책이 강화되고 있음.",
+    "summaryScore": 88,
+    "dailyVelocity": 1.2,
+    "velocityReason": "정부 주도의 대국민 AI 서비스 확산 및 인프라 구축 소식이 이어지며 AI 기술의 실무 도입 가속화가 진행 중임.",
+    "cumulativeRiskScore": 56.7,
+    "jobRiskScore": 56.7,
+    "riskScoreBreakdown": [
+      {
+        "event": "정부 '모두의 AI' 서비스 대국민 출시",
+        "sign": "+",
+        "impact": 4,
+        "newsIndex": 3
+      },
+      {
+        "event": "미국 첨단 AI 소프트 국유화 논의",
+        "sign": "+",
+        "impact": 3,
+        "newsIndex": 1
+      },
+      {
+        "event": "AI 가짜 전문가 광고 법적 금지",
+        "sign": "_",
+        "impact": 2,
+        "newsIndex": null
+      }
+    ],
+    "news": [
+      {
+        "title": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론 - AI타임스",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBObEt2UTlCREhDa2g3MDg4c0pKdjFuQVNzSWRpYkl4T3NhaWhzWTdBQ19hV0JsdDYtN1JqQlNtaWREd0lNY3VqRjZvcTlIbF9iT1ZkZ3ZZbGQ0SUlENWJRdkNLMzU2LWUybHc?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 00:47:59 GMT",
+        "summary": "미국 정부가 첨단 AI의 '소프트 국유화'를 논의하며 정부 승인과 연구 기밀화 방안을 거론하고 있다. 글로벌 AI 패권을 선점하기 위한 국가 차원의 통제와 개입이 강화되는 추세다.",
+        "importance": 5,
+        "aiImpact": 4,
+        "automationPotential": 2,
+        "investmentImpact": 4
+      },
+      {
+        "title": "AI 네이티브 기업에 ‘괴짜 발명가’가 필요한 이유 - GeekNews",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5bkVWSGUxTEctajhGMjBvcVZJbEZFT1Q5UGZEYlZKZU9JOFpNdWxBajlXb0JWYzFSaTJtS2ZrNDhBaDlyblh0dkZ5NA?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 01:20:02 GMT",
+        "summary": "AI 네이티브 기업 환경에서 독창적인 문제 해결 능력을 갖춘 '괴짜 발명가'의 중요성이 대두되고 있다. 기술 발전 속도가 빨라짐에 따라 기존의 틀을 깨는 인재의 가치가 커지고 있다.",
+        "importance": 3,
+        "aiImpact": 3,
+        "automationPotential": 2,
+        "investmentImpact": 3
+      },
+      {
+        "title": "\"빅테크 버티는데 왜 세금 쓰나\"...'모두의 AI'가 필요한 이유 - 지디넷코리아",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KeWFjMmxtNWphMVZ5TVltN0xGQlNvTkdSV3dXcldxSXZBNTNtRlRmZnB1a3pzbHRFdUF3MXdIbjlCY0x6dElPeGV6TFZGQ1V6NWo5QmFn?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 08:21:30 GMT",
+        "summary": "빅테크 주도의 시장에 맞서 세금을 투입해서라도 '모두의 AI'를 구축해야 한다는 주장이 제기되고 있다. 공공 주도의 인프라 확충을 통해 고성능 AI의 접근성을 높이려는 시도다.",
+        "importance": 4,
+        "aiImpact": 4,
+        "automationPotential": 3,
+        "investmentImpact": 4
+      },
+      {
+        "title": "李 “AI, 많이 사용할수록 똑똑해져…모두의 아이 함께 키우자” - 동아일보",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EWDVQRkppLThjaEpaQlJUeFZhV3Q2emRtOHdjMUZhdVl4S1d2M0V0Rzd3X3RCWERZc3piaWJXekZmcWF2OFYxYVJOQWZuZ01KSXVpX1JXRmFQVGRkbmh3QUlUbnBnd2RXTU9zeV93V3J1bHMzOG9F0gFmQVVfeXFMTUlpS2VCRHZRMFNoRUhCYjBuV0d5Z1RGVzFwb3kteXI1bHV5SF9ZUVJHTUROZXgzLUxjYUhSWWRVMGNsdmo4UWVSRVh5WGQ2WFhPOTN5bTJuQTZaZEdkXzBONmg2WG5B?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 10:07:00 GMT",
+        "summary": "정치권에서 AI를 많이 사용할수록 똑똑해진다는 점을 강조하며 국산 AI 생태계를 함께 키우자는 제안이 나왔다. 대중적인 활용을 독려하여 국내 기술 경쟁력을 강화하려는 취지다.",
+        "importance": 3,
+        "aiImpact": 3,
+        "automationPotential": 2,
+        "investmentImpact": 3
+      },
+      {
+        "title": "李대통령 \"다른 나라에 의존 않는 '모두의 AI', 함께 잘 키워가자\" - 뉴시스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zXzFVZERkOWIzazl2RlRxSURSR2czZVRaQ05TU2gwT09UYzJ3YnltWGMyeVlJOG1pUXNiQlZYTk45aVRuVnc3UVFnTnBWZU5QbnJwejl4NWF4OVJ0NXcxbg?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 10:42:27 GMT",
+        "summary": "정부가 다른 나라에 의존하지 않는 '모두의 AI'를 함께 잘 키워가자며 자립형 AI 생태계 구축의 필요성을 강조했다. 해외 기술 종속을 탈피하기 위한 국가적 역량 집중이 요구된다.",
+        "importance": 4,
+        "aiImpact": 4,
+        "automationPotential": 2,
+        "investmentImpact": 4
+      }
+    ],
+    "occupationRisks": [
+      {
+        "occupation": "콜센터 상담원",
+        "tasks": [
+          "전화 민원 응대",
+          "고객 문의 처리"
+        ],
+        "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 업무 부담과 역할 변화가 확인됨.",
+        "stage": "현장 도입",
+        "evidence": [
+          {
+            "id": "article-25",
+            "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+            "reportDate": "2026-12-07"
+          }
+        ]
+      }
+    ],
+    "occupationAnalysis": {
+      "startDate": "2026-11-13",
+      "endDate": "2026-12-12",
+      "articleCount": 100,
+      "model": "gemini-3.5-flash-lite",
+      "proposedCount": 1,
+      "acceptedCount": 1
+    }
+  },
+  {
     "lastUpdated": "2026-12-11T11:20:49.327Z",
     "reportDate": "2026. 12. 11.",
     "summary": "- 인프라 및 생태계 확장: 공공 및 지자체 중심의 고성능 AI 모델 도입과 데이터센터 건설 투자가 본격화되며 인프라 확장이 가속화되고 있음.\n\n- 보안 및 윤리 리스크 대두: AI를 악용한 불법 합성물 제작, 해킹 도구 활용, 암호체계 취약점 발견 등 보안 위협과 역기능에 대한 우려가 커짐.\n\n- 공공 및 산업 현장 적용: 소방, 행정, 금융 등 다양한 현장에서 AI와 첨단 장비의 융합을 통한 효율성 제고 및 실증 작업이 추진됨.",
@@ -133,7 +242,8 @@
       "model": "gemini-3.5-flash-lite",
       "proposedCount": 2,
       "acceptedCount": 2
-    }
+    },
+    "id": "2026-12-11"
   },
   {
     "lastUpdated": "2026-12-09T06:19:53.999Z",
@@ -3620,96 +3730,5 @@
       "acceptedCount": 4
     },
     "id": "2026-11-09"
-  },
-  {
-    "lastUpdated": "2026-11-08T01:00:16.633Z",
-    "reportDate": "2026. 11. 8.",
-    "summary": "- 증시 및 규제 동향: 뉴욕증시가 AI 기술주 폭락 이후 저가 매수세 유입으로 반등세를 보인 가운데 국내 증시에서는 미 대선과 연계된 AI 규제 논란과 코스피 반등 여부가 주목받고 있음.\n\n- 기술 활용 및 보안: AI 안경을 활용한 수능 수학 문제 풀이 시연에서 고난도 문항을 맞혔으나 전체 3등급 수준의 성능 한계를 보였으며, AI 모의해킹 테스트에서는 PHP 서버가 17분 만에 뚫리며 보안 취약점 점검의 필요성이 제기됨.",
-    "summaryScore": 75,
-    "dailyVelocity": 1.2,
-    "velocityReason": "AI 안경의 고난도 문제 풀이 시연과 AI 모의해킹을 통한 보안 취약점 점검 등 표준적인 AI 신기술 활용 사례가 발표됨.",
-    "cumulativeRiskScore": 52.8,
-    "jobRiskScore": 52.8,
-    "riskScoreBreakdown": [
-      {
-        "event": "AI 안경 수능 문제 풀이 시연",
-        "sign": "+",
-        "impact": 3,
-        "newsIndex": 4
-      },
-      {
-        "event": "AI 모의해킹 서버 취약점 분석",
-        "sign": "+",
-        "impact": 3,
-        "newsIndex": 5
-      },
-      {
-        "event": "AI 규제 논란 및 증시 안정화",
-        "sign": "_",
-        "impact": 2,
-        "newsIndex": 3
-      }
-    ],
-    "news": [
-      {
-        "title": "미 증시 급락세는 진정…트럼프 “나는 AI 지지” - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xYmxyMmRqREdfRnhqdlZQaVFxUVlLVUVsSHFUY2VERmVQVy0zOHVlUWJtRWlaZWlEelA0SkVGU19qQV9vSU1JQ3pKV3RxYVV6Q3A2b0VISV9PMkE?oc=5",
-        "pubDate": "Sat, 07 Nov 2026 12:07:00 GMT",
-        "summary": "미 증시의 급락세가 진정되는 양상을 보였으며 트럼프 당선인은 AI 산업에 대한 지지 입장을 표명했다. 정치적 변화와 증시 안정화가 맞물려 관련 업계의 투자 심리에 영향을 미치고 있다.",
-        "importance": 4,
-        "aiImpact": 3,
-        "automationPotential": 2,
-        "investmentImpact": 4
-      },
-      {
-        "title": "뉴욕증시 반등, AI 기술주 폭락 후 저가 매수세…나스닥 1.1% 상승 - JTBC",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUSG9JS3JVZ1MtWlBlb0dHdHdrMDVQak1GOGZhS0VnN2hvNDZ1aV9FX0p5R2U3NDkxemJJZjR2RlIxNllpZE92NXotVGYtcnktMEdYMQ?oc=5",
-        "pubDate": "Sat, 07 Nov 2026 07:23:00 GMT",
-        "summary": "뉴욕증시가 최근 AI 기술주 폭락에 따른 저가 매수세 유입으로 반등하며 나스닥 지수가 1.1% 상승했다. 시장 전반의 과도한 공포 심리가 다소 진정되는 국면을 맞이했다.",
-        "importance": 4,
-        "aiImpact": 3,
-        "automationPotential": 1,
-        "investmentImpact": 4
-      },
-      {
-        "title": "美 선거로 AI 규제 논란… 코스피, 반등 여부 주목 [주간증시전망] - IT조선",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QQ2xRZ1FwWVR2S0g5ei1WVDJnMjNIM3dhcjZHS202TllhaE5mSjBvWDdNa3VpZW9HYXFfVzlNeE8wbGpyRTNpMzVaSVEtYzFyWnJYSnNFeU9PN3QxUE5Xb2YyaW1WZmpBdHBxQnYtYjXSAXRBVV95cUxQWTZpLUpUNndfZjlneHRSVlJWM0E3SkZnWTl3cG9Jakx0aXZLUG04MVJuQlVsU2NVRjV0MUx6YVNXLUJJZ0NEOExOdWJNWEtnWlVWdU5oRWFqUGoxX0NKZDVJa1REUk9CZUxHcmlYSkpDLUt6TQ?oc=5",
-        "pubDate": "Sat, 07 Nov 2026 21:10:00 GMT",
-        "summary": "미국 선거 결과에 따른 AI 규제 방향성이 주목받는 가운데 국내 증시에서 코스피의 반등 여부가 주요 관심사로 떠올랐다. 규제 환경 변화가 관련 기술 투자와 시장 흐름에 변수로 작용하고 있다.",
-        "importance": 3,
-        "aiImpact": 3,
-        "automationPotential": 1,
-        "investmentImpact": 3
-      },
-      {
-        "title": "AI 안경 기자가 써보니… 수능 수학 고난도 문제 맞혔지만 3등급 받아 - 동아일보",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWWXlkZVdfQzFuRVJ2TGNETzNjY3NoUURabjNKYmdQbmFNay1aQVh2ZFdyOEJ4b1paWmlYTmFtbGFiMFlzVWIzQTVOcWgyMl9sQzJ4dmhQYURfVUFTTlZtbzlxVHJpZkRwSUFDNG5rZ9IBZkFVX3lxTE1jRGQ2ZWg2bkJ0OVB5TXJ1MkkwbnprbUM0bklteEIyOWlMcXU1MU5FSnczUEttRTZzSGpYYzhiVmtXU21MOHhrRjhrLWotd3lsUktLb01tSmFtamVRMWU4MHhFdjl3Zw?oc=5",
-        "pubDate": "Fri, 06 Nov 2026 23:10:00 GMT",
-        "summary": "언론인이 직접 AI 안경을 착용하고 수능 수학 고난도 문제를 풀이한 결과 일부 문항을 맞혔으나 전체 3등급 수준의 성적을 기록했다. 웨어러블 AI 기기의 정보 처리 및 문제 해결 능력이 실제 테스트를 통해 확인되었다.",
-        "importance": 4,
-        "aiImpact": 4,
-        "automationPotential": 3,
-        "investmentImpact": 3
-      },
-      {
-        "title": "17분 만에 해골문양 등장‥PHP 서버, AI 모의해킹에 속수무책으로 뚫려 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvMzFCSTJPT1dIR3JmYlRBTmktcFQzLVFvMEpsOW5zN1o1c0VibkpxMzFsY19yMGMzZnFMYVRUN0NMeTVuZ2kwdEVrbkkwaHhqTUx2RGRZVjVzRTI0YmVfWndNTGRZOGFFMFB3emhsMF9EdHE5ZU9wTtIBeEFVX3lxTE5XRnRrdGRlczhiUDVabjBsSElvVDhIVGQ4QVMzemh3dEVJaDI2Z3NVeVpHckd5cWd6Ul9iWWJoTkItenlydUJPTE9NMkxOMDBfNnoxVHVKLVJGMUk5MmxYaGFJS3ZMWjRPY3FpVWIxTGZKc01BNlRxRA?oc=5",
-        "pubDate": "Sat, 07 Nov 2026 11:10:47 GMT",
-        "summary": "AI를 활용한 모의해킹 테스트에서 PHP 서버가 17분 만에 해골 문장이 등장하며 속수무책으로 뚫렸다. 고도화된 AI 공격 도구가 시스템 보안의 취약점을 빠르게 파악할 수 있음이 드러났다.",
-        "importance": 5,
-        "aiImpact": 5,
-        "automationPotential": 4,
-        "investmentImpact": 3
-      }
-    ],
-    "occupationRisks": [],
-    "occupationAnalysis": {
-      "startDate": "2026-10-10",
-      "endDate": "2026-11-08",
-      "articleCount": 14,
-      "model": "gemini-3.5-flash-lite",
-      "acceptedCount": 0
-    },
-    "id": "2026-11-08"
   }
 ]
