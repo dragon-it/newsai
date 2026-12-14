@@ -1,5 +1,108 @@
 [
   {
+    "lastUpdated": "2026-12-14T09:48:07.330Z",
+    "reportDate": "2026. 12. 14.",
+    "summary": "- 인프라 및 생태계 확장: SKT의 '모두의 AI' 에이전트 출시 및 정부 공공 서비스 연계, 크라우드웍스의 피지컬 AI 데이터 플라이휠 시연 등 생태계 다변화가 진행 중임.\n\n- 보안 및 해킹 리스크 대두: AI 기술을 악용한 해킹 및 보안 위협 우려가 커지며 관련 보안주가 강세를 보이는 등 시장의 경계감이 높아짐.\n\n- 일상 및 사회적 수용: AI 비서의 실생활 예매 및 서비스 활용이 늘어나는 한편, '동료보다 AI와 일하고 싶다'는 인식이 확산되는 등 사회적 수용성과 변화가 동시에 관측됨.",
+    "summaryScore": 84,
+    "dailyVelocity": 1.2,
+    "velocityReason": "모두의 AI 에이전트 서비스 및 피지컬 AI 데이터 플라이휠 시연 등 표준적인 신기술 에이전트 출시와 생태계 확장 소식이 발표됨.",
+    "cumulativeRiskScore": 56.8,
+    "jobRiskScore": 56.8,
+    "riskScoreBreakdown": [
+      {
+        "event": "SKT 모두의 AI 에이전트 서비스 출시",
+        "sign": "+",
+        "impact": 3,
+        "newsIndex": 1
+      },
+      {
+        "event": "AI 해킹 위협 및 보안주 강세",
+        "sign": "+",
+        "impact": 2,
+        "newsIndex": 4
+      }
+    ],
+    "news": [
+      {
+        "title": "SKT' 모두의 AI' 에이전트, 사용자 010 번호 쓴다 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fWjc0NG1Hd2dWYWdSVUNFT2JVSkVUZUM0V2c4d19Gd243UUV0OF9SUllwZkFRRjI1Zkt4OEk3WmpPTVloUUZWSGpMamJsQQ?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 05:00:00 GMT",
+        "summary": "SK텔레콤이 자체 AI 에이전트 서비스 '모두의 AI'에 사용자의 010 전화번호를 연동하여 제공하기로 했다. 일상적인 통신 서비스와 결합된 에이전트 모델로 대중적 접근성을 높이고 있다.",
+        "importance": 4,
+        "aiImpact": 4,
+        "automationPotential": 3,
+        "investmentImpact": 4
+      },
+      {
+        "title": "“동료보다 AI와 일하고 싶다” - 서울신문",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DYnk0RTBHYk5vbDhROFJFTmhrbWRLRTNRd0tnSjhQSHNhTXM3cjRqWHd5eUpLcV9taXdKdEVLVExLOTNPcTN1REljZjRxMVdReXZ6UWVMWTIybXlZLTVHMjIyUWEtNnBiUDhHNHVZNHl2MXJnU2pRYWpKYw?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 09:14:22 GMT",
+        "summary": "인간 동료보다 AI와 함께 일하고 싶다는 선호도가 커지고 있다는 조사 결과가 보도되었다. 직장 내 업무 환경에서 AI 협업에 대한 인식이 빠르게 변화하고 있음을 보여준다.",
+        "importance": 3,
+        "aiImpact": 3,
+        "automationPotential": 3,
+        "investmentImpact": 3
+      },
+      {
+        "title": "크라우드웍스, 전주서 피지컬 AI 특화 데이터 플라이휠 시연 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTLWdCeUJRNm95cFZlOTZ2QnM2c0I0NXZoc2laM2Qxczg5Zk0ySmZNUkU4VDRtOGQ3bERiNDV2cFFQQkxjd1ZHdnJreVJiQQ?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 09:24:44 GMT",
+        "summary": "크라우드웍스가 전주에서 피지컬 AI에 특화된 데이터 플라이휠을 시연했다. 물리적 공간과 상호작용하는 로보틱스 및 AI 기술 고도화를 위한 데이터 기반을 제시하고 있다.",
+        "importance": 4,
+        "aiImpact": 4,
+        "automationPotential": 4,
+        "investmentImpact": 4
+      },
+      {
+        "title": "AI보안위협에 한 달새 2배 오른 보안주…신기루일까 신대륙일까 - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0bEQtOWttUDk3RWxYc2N2Z3NHUXdnYUhfeGE0U19QZkllenA5WDc2Q3F2Z0lzOWE2WDVZQzhudEI1THFwZk1EcldtR3FaWVVBMXdzVGJBMXlXdw?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 07:58:45 GMT",
+        "summary": "AI 기반 보안 위협이 대두되면서 관련 보안주가 한 달 새 2배 가량 급등했다. 기술 발전 이면에 잠재된 보안 리스크가 시장의 핵심 투자 관심사로 부상했다.",
+        "importance": 4,
+        "aiImpact": 3,
+        "automationPotential": 2,
+        "investmentImpact": 5
+      },
+      {
+        "title": "[특징주] AI 해킹 우려에 보안주 강세 마감…일부 상한가(종합) - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91TkxkT042Tm1TTFVuMTdzN1RqZjdGT2RJWVM3c2hIa18zdjBQMUVrZThXYlJwSU9RSTBoQ1ZWRW1RdjBJLU5RZ0s1aGg1YWhKSDNlZHVXdDQ5Yzg?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 06:50:13 GMT",
+        "summary": "AI 해킹 우려와 보안 위협이 부각됨에 따라 관련 보안주들이 강세로 마감했다. 일부 종목은 상한가를 기록하는 등 사이버 보안 부문의 시장 반응이 거세다.",
+        "importance": 4,
+        "aiImpact": 3,
+        "automationPotential": 2,
+        "investmentImpact": 5
+      }
+    ],
+    "occupationRisks": [
+      {
+        "occupation": "고객 상담원",
+        "tasks": [
+          "전화 민원 응대",
+          "고객 문의 대응"
+        ],
+        "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 부작용이 노출되고 있으나, 상담 업무 전반의 완전한 대체나 대규모 고용 감원으로 이어졌다는 확인은 아직 없음.",
+        "stage": "현장 도입",
+        "evidence": [
+          {
+            "id": "article-30",
+            "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+            "reportDate": "2026-12-07"
+          }
+        ]
+      }
+    ],
+    "occupationAnalysis": {
+      "startDate": "2026-11-15",
+      "endDate": "2026-12-14",
+      "articleCount": 100,
+      "model": "gemini-3.5-flash-lite",
+      "proposedCount": 1,
+      "acceptedCount": 1
+    }
+  },
+  {
     "lastUpdated": "2026-12-12T11:39:42.860Z",
     "reportDate": "2026. 12. 12.",
     "summary": "- 인프라 및 생태계 확장: 미국 정부의 첨단 AI 소프트 국유화 논의와 대규모 데이터센터 건설 등 글로벌 인프라 패권 경쟁이 가속화되고 있음.\n\n- 공공 및 대중적 적용: 정부 주도의 대국민 AI 서비스 '모두의 AI' 출시와 에이전트 기반 서비스의 일상 확산이 진행 중임.\n\n- 보안 및 윤리적 과제: AI 기술을 악용한 보안 취약점 발견, 가짜 전문가 광고 금지, 시험 부정행위 방지 등 제도적 규제와 대책이 강화되고 있음.",
@@ -106,7 +209,8 @@
       "model": "gemini-3.5-flash-lite",
       "proposedCount": 1,
       "acceptedCount": 1
-    }
+    },
+    "id": "2026-12-12"
   },
   {
     "lastUpdated": "2026-12-11T11:20:49.327Z",
@@ -3545,190 +3649,5 @@
       "acceptedCount": 4
     },
     "id": "2026-11-10"
-  },
-  {
-    "lastUpdated": "2026-11-09T01:21:21.973Z",
-    "reportDate": "2026. 11. 9.",
-    "summary": "- 인프라 및 생태계 확장: 국내외 AI 반도체 및 인프라 협력이 강화되는 동시에 주요 기업들의 생태계 진입이 가속화됨.\n\n- 보안 및 안전 기술 적용: AI 해킹 방어 기술 및 철강 공장 특화 안전 솔루션 등 산업 현장 맞춤형 AI 도입이 확산됨.\n\n- 창작 및 활용 환경 변화: AI 도구 활용 능력이 강조되는 한편 디지털 기기 없이 스스로 글쓰기를 체험하는 활동 등 인간 역량에 대한 재조명도 이뤄짐.",
-    "summaryScore": 82,
-    "dailyVelocity": 1.2,
-    "velocityReason": "AI 안전 솔루션 및 이미지 프롬프트 가이드 등 표준적인 기술 적용 소식이 발표되며 완만한 가속을 보임.",
-    "cumulativeRiskScore": 52.9,
-    "jobRiskScore": 52.9,
-    "riskScoreBreakdown": [
-      {
-        "event": "철강공장 특화 AI 안전 솔루션 개발",
-        "sign": "+",
-        "impact": 4,
-        "newsIndex": 5
-      },
-      {
-        "event": "AI 해킹 방어 신기술 개발",
-        "sign": "+",
-        "impact": 3,
-        "newsIndex": 4
-      },
-      {
-        "event": "오픈AI 프롬프트 가이드 공개",
-        "sign": "+",
-        "impact": 2,
-        "newsIndex": 2
-      }
-    ],
-    "news": [
-      {
-        "title": "AI·인터넷 없이 3시간 글쓰기… \"내 힘으로 완성하니 짜릿\" - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZWs5VnhmVTFNWU1LT3dYeVN4bXUtMzVST1p4dTFqNHNCVjNaNFRBcVVIUGJqcnMxeHU5R2lCVWc0b0pZVDlSUVUzSGNJS3BWUTdvMGMwWFhPeGpQUVBSa3kwRlhQa000M0NrOUlKc1AwQUpzNUpGdnBvVW9Uc2NxWjFULVM5Rk0?oc=5",
-        "pubDate": "Sun, 08 Nov 2026 15:44:00 GMT",
-        "summary": "AI와 인터넷 없이 3시간 동안 온전히 자신의 힘으로 글쓰기를 완성하는 활동이 조명되었다. 기술 의존에서 벗어나 인간 주도적인 사고와 창작 과정의 가치가 강조되고 있다.",
-        "importance": 3,
-        "aiImpact": 2,
-        "automationPotential": 1,
-        "investmentImpact": 2
-      },
-      {
-        "title": "오픈AI, '이미지 2.6' 프롬프트 가이드 공개…\"바꿀 것과 유지할 것 구분하라\" - AI타임스",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9za0ZhRHB3VTdDLV9WbFBvbVJySW5YSXFWUWdTb2ZVdk04czZSNHN4SWpleFl3YzFYVi10OVJRMDIyemZKTXRsN3JhSkFGcExZdWl3MXJaTUxvX3BZeUJiVUN6RlMyTkdiTkE?oc=5",
-        "pubDate": "Sun, 08 Nov 2026 00:51:29 GMT",
-        "summary": "오픈웨이브 및 이미지 생성 관련 프롬프트 가이드가 공개되어 생성형 AI 활용 시 바꿀 것과 유지할 것을 구분하는 기준이 제시되었다. 사용자의 세밀한 지시 제어 능력이 중요해지고 있다.",
-        "importance": 4,
-        "aiImpact": 4,
-        "automationPotential": 3,
-        "investmentImpact": 3
-      },
-      {
-        "title": "‘엔비디아 AI 데이 서울’ 개막…삼성·LG·SK도 총출동한다는데 - 매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzS0V3QlRxazdjSXJnaXB3b2FuR0l1ejZTdHBkSmM1ekNWQTNHRHJlMFZ3UHMtQWktUE14U2tEdnlic19IaTUzSElta0ZleEVfUW5HUU5B?oc=5",
-        "pubDate": "Mon, 09 Nov 2026 00:27:41 GMT",
-        "summary": "서울에서 엔비디아 AI 데이가 개막하며 국내 주요 대기업인 삼성, LG, SK가 총출동하여 협력 방안을 모색하고 있다. AI 반도체 및 인프라 생태계 확장이 본격화되는 모습이다.",
-        "importance": 5,
-        "aiImpact": 5,
-        "automationPotential": 2,
-        "investmentImpact": 5
-      },
-      {
-        "title": "\"AI해커 속여 해킹 방어\"...숭실대 AI안전성연구센터, 새 기술 개발 - 지디넷코리아",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Kdl9rTHAwOEU2cF9wRE1HM0t0a3JTdndsUFVXQy01cS1NWXhPRzlocUdfQzZxMHBBVmdTMXFkSVc2ODBTejZ6VkNiZ1JhdXpIZ2VWb09n?oc=5",
-        "pubDate": "Mon, 09 Nov 2026 00:45:05 GMT",
-        "summary": "숭실대 AI안전성연구센터가 AI 해커를 속여 해킹을 방어하는 새로운 보안 기술을 개발했다. AI를 활용한 공격에 대응하기 위한 보안 방어 체계가 고도화되고 있다.",
-        "importance": 4,
-        "aiImpact": 4,
-        "automationPotential": 2,
-        "investmentImpact": 4
-      },
-      {
-        "title": "세아베스틸, 철강공장 특화 AI 안전 솔루션 개발 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByYll3YUhiU0VqVDl4WDltaFgyNlh6WU1JNUNYZG42UG5vQnBWY2NUaGRxd0x2dUh6VmpQQ3BNUTQ0V0o3ZTBsMmZaY1VGemNOU0lYV3FXTjJmZzjSAWBBVV95cUxPS19lbU1ValhYc2Z6NFIwZk05Y1JXalJRRlloQnZNQ1VyM0dlUVgxekRZdkxmS1NpQnpOWW1ydkl6Tm1vRGVRQklZSC05U3RKVzFEVjVVSy0xSmtTWDY5R3U?oc=5",
-        "pubDate": "Mon, 09 Nov 2026 00:55:41 GMT",
-        "summary": "세아베스틸이 철강 공장 환경에 특화된 AI 안전 솔루션을 자체 개발하여 현장 적용을 추진한다. 위험한 산업 현장에서의 모니터링 및 안전 관리 자동화가 진전되고 있다.",
-        "importance": 4,
-        "aiImpact": 4,
-        "automationPotential": 4,
-        "investmentImpact": 4
-      }
-    ],
-    "occupationRisks": [
-      {
-        "occupation": "공무원",
-        "tasks": [
-          "행정 업무 처리",
-          "민원 응대 및 관리"
-        ],
-        "reason": "네덜란드 등에서 공무원 업무에 AI를 도입하여 행정 효율성을 검증하는 실험을 진행 중이나, 단순 행정 업무의 자동화 단계이며 직업 전체의 소멸이나 대체가 확정된 것은 아님.",
-        "stage": "현장 도입",
-        "evidence": [
-          {
-            "id": "article-40",
-            "title": "AI가 공무원을 대체한다면…네덜란드의 실험[딥다이브] - 동아일보",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56RnVJLXNjWVJRbVpULWtuY0R2ZnU0TnI2NFZVVzk3NWdrOEZEMjlpOHpDR3BCWXJLQVBDNVp0VHl6amZyODVMSXkyZzNvX1hYNXFrXzBGT3ZQbkhYOUIwbC1EUHktbE9pTWxWX3ZBRXVSNVR6WUHSAWZBVV95cUxOektsald5VkkxbGpyaVpwMXZXT0N4TFE0SE5ya2txRmNVNjUya0hUWGRXT1FQR0VvRDFlNUZLN1B3ODdNc2dmRmdpOXVLM0ZjMFI4N2xWUzJIc3NGbloxZHlFQ1NPdnc?oc=5",
-            "reportDate": "2026-11-01"
-          }
-        ]
-      },
-      {
-        "occupation": "소프트웨어 개발자",
-        "tasks": [
-          "코드 작성 및 프로그래밍",
-          "서버 보안 취약점 점검"
-        ],
-        "reason": "AI가 코드 작성 및 모의해킹 등을 수행하는 기술과 에이전트 병렬 실행 기능이 고도화되고 있으나, 엔지니어의 역할이 문제 해결과 아키텍처 설계 중심으로 변화하는 단계임.",
-        "stage": "기술 시연",
-        "evidence": [
-          {
-            "id": "article-10",
-            "title": "17분 만에 해골문양 등장‥PHP 서버, AI 모의해킹에 속수무책으로 뚫려 - MBC 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvMzFCSTJPT1dIR3JmYlRBTmktcFQzLVFvMEpsOW5zN1o1c0VibkpxMzFsY19yMGMzZnFMYVRUN0NMeTVuZ2kwdEVrbkkwaHhqTUx2RGRZVjVzRTI0YmVfWndNTGRZOGFFMFB3emhsMF9EdHE5ZU9wTtIBeEFVX3lxTE5XRnRrdGRlczhiUDVabjBsSElvVDhIVGQ4QVMzemh3dEVJaDI2Z3NVeVpHckd5cWd6Ul9iWWJoTkItenlydUJPTE9NMkxOMDBfNnoxVHVKLVJGMUk5MmxYaGFJS3ZMWjRPY3FpVWIxTGZKc01BNlRxRA?oc=5",
-            "reportDate": "2026-11-08"
-          },
-          {
-            "id": "article-83",
-            "title": "“AI가 코드를 작성한다, 개발자는 무엇을 해야 할까?”…카네기멜런대·마이크로소프트, AI 시대 엔지니어 육성 나서 - 인공지능신문",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wTXNGdnFhWUFUMi1tVGVmN19Dd0V3aDBOUF9xTjZGRWJlbDYxcmM2b3VMOFR6WExpS2JTaVRuRFY5Wkp2Qm56TjRFbldjQmdqLXhSQl8za1dpUFRsdXJ1UnhjQk8xY00?oc=5",
-            "reportDate": "2026-10-20"
-          },
-          {
-            "id": "article-88",
-            "title": "오픈AI, ‘GPT-6 아스트라 프로’ 업그레이드...에이전트 병렬 실행 지원 - AI타임스",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fRjMyNFJlSnd5LTRkeElJUVEwVUJrZUtlVjlWdEdxSVV3RW4wc2NDQ0dmYllpMHVfNzdldjBtX0pKdUVHWm83dk9samtKRFhMekUxRDdBUXR4UXcyUE1rMEFZaG5aMV9uREE?oc=5",
-            "reportDate": "2026-10-19"
-          }
-        ]
-      },
-      {
-        "occupation": "방송 제작 스태프",
-        "tasks": [
-          "프로그램 매칭 및 추적 촬영",
-          "영상 콘텐츠 편집"
-        ],
-        "reason": "방송 제작 현장에서 AI 매칭 및 추적 촬영 기술이 도입되어 제작 효율성이 높아지고 있으나, 자동화 도구 사용 시 권한 관리와 인간의 검토 필요성이 함께 대두됨.",
-        "stage": "현장 도입",
-        "evidence": [
-          {
-            "id": "article-54",
-            "title": "KT HCN, '홀로탈출' 시즌4…AI 매칭·추적 촬영 도입 - 전자신문",
-            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE80MVh6NmNnQ0dRa1dYOEVzVVUxRGpsbmIzSFhPMTdHVmJtT1BYZXJmZUlaQzRjVWVUT2VZTXRZX0JGNk1tX094Q1ZWOHZUQQ?oc=5",
-            "reportDate": "2026-10-29"
-          },
-          {
-            "id": "article-100",
-            "title": "AI에 권한 줬더니…방송 직전 프로그램 통째 증발 ‘날벼락 - 지디넷코리아",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95bWJhcUFTQlhQQWp1bF9wXzlUV1BLQVZROFlQUDVHWlNPWG9SamRKRTZOSFdHdHB4SHNyVk1TSU8yMTNaMzRGSFFHck5mY3Z4QVZmS2xR?oc=5",
-            "reportDate": "2026-10-17"
-          }
-        ]
-      },
-      {
-        "occupation": "사무직 근로자",
-        "tasks": [
-          "보고서 및 PPT 작성",
-          "사내 행정 및 데이터 정리"
-        ],
-        "reason": "AI 도구를 활용한 문서 및 발표 자료 작성 자동화가 확산되고 있으나, 후속 업무의 복잡성으로 인해 인간의 회의 및 검토 시간이 오히려 길어지는 등 보완적 협업 형태가 유지됨.",
-        "stage": "현장 도입",
-        "evidence": [
-          {
-            "id": "article-19",
-            "title": "단순자동화 너머 ’비즈니스 맥락’ 학습…韓 보험사 AI 전환 과제 By EBN - Investing.com 한국어",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4dkh5R2JYTGVkQ1hIREhyRHVZR1JqMGtHNUxJenNFVDFicG1GTzlkdmhpNThFZEdlaWc1MzBoUjdjUWNkR24yYmNVTm5LU0g1US1xMzNpYWYxVHMtU2pyb0NPakJIbW1JcTJFZGwyY3A?oc=5",
-            "reportDate": "2026-11-06"
-          },
-          {
-            "id": "article-82",
-            "title": "AI로 보고서·PPT 딸깍했더니…사람들 회의시간 20% 길어졌다는데 - 매일경제",
-            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yR01ia1JGOEJyektOelNIdGZmU3Mxd0F3MXZNNzdSNTZUYkR3a2NRWE9MY1JVcUNJZkZJeTZaSVdxT283Skt4OUh0VWFIdw?oc=5",
-            "reportDate": "2026-10-20"
-          }
-        ]
-      }
-    ],
-    "occupationAnalysis": {
-      "startDate": "2026-10-11",
-      "endDate": "2026-11-09",
-      "articleCount": 100,
-      "model": "gemini-3.5-flash-lite",
-      "proposedCount": 5,
-      "acceptedCount": 4
-    },
-    "id": "2026-11-09"
   }
 ]
