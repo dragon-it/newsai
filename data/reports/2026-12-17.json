@@ -1,0 +1,131 @@
+{
+  "lastUpdated": "2026-12-17T02:00:10.703Z",
+  "reportDate": "2026. 12. 17.",
+  "summary": "- 인프라 및 대국민 서비스 확장: 정부 주도의 '모두의 AI' 서비스가 전화, 카톡, TV 등 다양한 채널을 통해 본격적으로 출시되면서 고성능 AI의 공공 접근성이 크게 확대됨.\n\n- 보안 및 시스템 인프라 점검: AI 모델이 스스로 암호 체계의 취약점을 발견하거나 해킹 도구로 악용될 위험이 대두됨에 따라 양자내성암호 전환 및 방어용 솔루션 도입이 시급한 과제로 부상함.\n\n- 규제 및 오남용 방지 강화: AI를 활용한 가짜 전문가 광고 전면 금지 및 시험 부정행위 방지를 위한 국가시험 제도 개편 등 기술 오남용을 막기 위한 규제와 제도가 정비되고 있음.",
+  "summaryScore": 84,
+  "dailyVelocity": 1.2,
+  "velocityReason": "정부 주도의 대국민 AI 서비스 출시와 에이전트 서비스 확산에 따른 표준적인 기술 보급 및 인프라 변화가 이어짐.",
+  "cumulativeRiskScore": 57,
+  "jobRiskScore": 57,
+  "riskScoreBreakdown": [
+    {
+      "event": "모두의 AI 서비스 출시 및 대국민 확대",
+      "sign": "+",
+      "impact": 3,
+      "newsIndex": 4
+    },
+    {
+      "event": "구글 방어용 AI '티타늄' 및 보안 솔루션 도입",
+      "sign": "+",
+      "impact": 2,
+      "newsIndex": 5
+    }
+  ],
+  "news": [
+    {
+      "title": "[단독] “한쪽만 택하라” 묻자…모두의 AI 87%가 진보답변 - 중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyNnR3ZzVKU1hOWGxPTENCN0MzanAwZUgwRmhaeGdOUVZKcW9OVWloY1Z6eUMtb3VXWmpOMTNIY1p3b20zMkdldEFNWllHVFJVMGd5cXRn?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 20:00:01 GMT",
+      "summary": "'모두의 AI' 서비스 대상 설문 및 성능 평가 과정에서 진보적인 답변 경향이 높게 나타나는 현상이 확인되었다. AI 모델의 정치·사회적 응답 성향과 공정성에 대한 논의가 제기되고 있다.",
+      "importance": 3,
+      "aiImpact": 3,
+      "automationPotential": 2,
+      "investmentImpact": 3
+    },
+    {
+      "title": "'모두의 AI' 첫날부터 일부 차질…KT·카카오 서비스 한때 문제 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVY0M5d1BBQkZYMG5oWTNFc3I1UG9qblV5MTlQYk9lVjJpZlVzNUQ5dmJhTlN0Qjh1T3NpX1pKcmJWVXNZVGN4UDlCWUgtZjZJdTRpNkJaUVVHdknSAWBBVV95cUxQUm5vbGpoUzdBeTNmOGR0VXZUSmRwLWdrMERlMXE4b1pHaDdFTlhiT2d6QWk4LS1DT1cxd0F3cE9mbDFPVk1JYTZIaGU5TlFKaVlUcUF2eV9GdUFuTlljcWs?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 01:39:59 GMT",
+      "summary": "'모두의 AI' 서비스 출시 첫날 KT와 카카오 등 일부 통신 및 플랫폼 서비스에서 일시적인 접속 차질과 기술적 문제가 발생했다. 대규모 트래픽 분산과 안정성 확보의 중요성이 강조되었다.",
+      "importance": 4,
+      "aiImpact": 3,
+      "automationPotential": 2,
+      "investmentImpact": 3
+    },
+    {
+      "title": "이 대통령, ‘모두의 AI’ 성능 논란에 “우리 아이 바보라 흉보면 진짜 바보 돼” - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VNTZZb0UxaGFKNVFMUHRIZjdKb214SkZmcGlvaFI5d1E5X0JhLUYzSndnanJPeUE5LWZzVXFVYzRXZTJidEFOU1hETERSR1NCYzFWNXBkMmlaUdIBX0FVX3lxTE1ORHd6cG93NjdwUEJFdVR3VURGSnFpU2dpaFlWZkJob3dWWDFKWW1UU1Q1VTdNNkp2QklGaFpyWkdiMFRCWi1tRmxKeWZEZ0psaGYwZl9ZbUsxRHFPWjRB?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 17:31:00 GMT",
+      "summary": "대통령이 '모두의 AI' 성능 논란에 대해 긍정적인 육성 의지를 표명하며 국내 AI 생태계 발전의 필요성을 강조했다. 초기 성능 논란을 넘어 지속적인 활용과 개선을 독려하는 행보이다.",
+      "importance": 4,
+      "aiImpact": 3,
+      "automationPotential": 2,
+      "investmentImpact": 4
+    },
+    {
+      "title": "전화·문자·메신저·TV로 AI 쓴다…'모두의 AI' 15일 첫 선 - 대한민국 정책브리핑",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyRUpJaEFwQ3V1a0pFWmxQU0MyMzNPRVc5bTQ0djZsVUhPTVFWSmZySlZhLVdqMFV4bGJuVU5aa3plcVJBQV9FOFhoYWZhdkVpb2ktUmRSRDNpeWhGM3NmZE05anVES3RtdmFBMQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 09:16:53 GMT",
+      "summary": "정부 주도의 대국민 AI 서비스 '모두의 AI'가 전화, 문자, 메신저, TV 등 다양한 채널을 통해 본격적으로 첫선을 보였다. 대중의 접근성을 대폭 높여 일상 전반의 AI 활용을 가속화하고 있다.",
+      "importance": 5,
+      "aiImpact": 4,
+      "automationPotential": 4,
+      "investmentImpact": 4
+    },
+    {
+      "title": "15분 만에 허점 뚫고 클라우드 접근... 구글, 방어용 AI ‘티타늄’ 제한적 공개 - 보안뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WUFVYRUxPQmpGcmZhYlhsQXUyWHdBaTNXeGRSVnRTM1RHbXhURjlFWFZNb3k5QjhWdHJraEwyQ1ROdVBQUExqbWZ1R2NDdS1wemxab21NWlBUSzZHLXJMZ0dOZXVTeHJPQ1pB?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 00:36:20 GMT",
+      "summary": "구글이 15분 만에 허점을 뚫고 클라우드 접근을 허용하는 등 보안 위협에 대응하기 위한 방어용 AI '티타늄'을 제한적으로 공개했다. 고도화되는 사이버 공격 속에서 실시간 보안 방어 체계의 중요성이 커지고 있다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 3,
+      "investmentImpact": 4
+    }
+  ],
+  "occupationRisks": [
+    {
+      "occupation": "콜센터 상담원",
+      "tasks": [
+        "전화 민원 응대 및 안내"
+      ],
+      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 현장의 부작용이 노출되어 업무 환경에 직접적인 영향을 미치고 있음.",
+      "stage": "현장 도입",
+      "evidence": [
+        {
+          "id": "article-39",
+          "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+          "reportDate": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "occupation": "번역가",
+      "tasks": [
+        "도서 번역 및 콘텐츠 현지화"
+      ],
+      "reason": "출판사가 AI로 번역한 도서를 가짜 번역가 이름으로 유통하다 적발되는 등 출판 영역에서 AI 번역 기술이 실무에 광범위하게 활용되고 있으나 투명성 논란이 제기됨.",
+      "stage": "현장 도입",
+      "evidence": [
+        {
+          "id": "article-25",
+          "title": "[단독] AI 클릭 몇번에 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdWlOZlRac1pmdjZGUlg1VERxSVE4TUlxQ1dqempqV0Ixdkd4Q3F3MjJkSDdlNElWb2dWTld3QW12cnp0d0ZBUm8xV1JWTGFNZWRPVkN2a1hpVGxOUDRCblFPU2I?oc=5",
+          "reportDate": "2026-12-09"
+        },
+        {
+          "id": "article-26",
+          "title": "‘가짜 번역가’ 글항아리 “AI 번역 안 밝혀 책임 통감…전액 환불” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5TWdZc2xiLVZjaFlpSXViUDB6NEpaeFMtb1pJZGdsM1o1Nm5VbWcwVkRjYlZTeHpYWnF5YzZZcTBfNkNsSW1LMUZUVEM5SEptNllIR2llNkdwdHd4V09RcjNRaw?oc=5",
+          "reportDate": "2026-12-09"
+        },
+        {
+          "id": "article-27",
+          "title": "AI로 책 번역하고 가짜 번역가까지 내세웠다…출판사 글항아리, 판매 중단·환불 - 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tTThoMkMyNmlqUV8wSkxZNklicnZwT0pNOURqUm1ZTHU2NkhFTVY1VldxM3pDeVFpVzhHRGxPMkZhRUJvdTNsZW9paTZreXFLVGlLY293?oc=5",
+          "reportDate": "2026-12-09"
+        }
+      ]
+    }
+  ],
+  "occupationAnalysis": {
+    "startDate": "2026-11-18",
+    "endDate": "2026-12-17",
+    "articleCount": 100,
+    "model": "gemini-3.5-flash-lite",
+    "proposedCount": 2,
+    "acceptedCount": 2
+  },
+  "id": "2026-12-17"
+}
