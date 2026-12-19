@@ -1,0 +1,127 @@
+{
+  "lastUpdated": "2026-12-19T00:59:05.246Z",
+  "reportDate": "2026. 12. 19.",
+  "summary": "- 에이전틱 AI 생태계 확장: 정부와 산업계가 협력하여 내년 1,000개 유통을 목표로 에이전틱 AI 시장을 적극적으로 키우고 있으며, 민간 기업들도 일상과 연동되는 다양한 에이전트 서비스를 도입하고 있습니다.\n\n- 피지컬 AI 및 인프라 투자: 현대차그룹이 피지컬 AI 기지 구축에 대규모 투자를 단행하고, 충남과 동해 등 각지에서 대규모 AI 데이터센터 건립이 첫 삽을 뜨며 인프라 고도화가 가속화되고 있습니다.\n\n- 보안 및 법적 규제 강화: AI 비서의 무단 접속 차단, 가짜 의사 광고 금지 법안 시행, 그리고 오픈AI와 앤트로픽의 인터넷 암호체계 긴급 전환 등 기술 악용 방지와 보안 리스크 대응이 핵심 화두로 부상했습니다.",
+  "summaryScore": 88,
+  "dailyVelocity": 1.2,
+  "velocityReason": "정부와 민간의 에이전틱 AI 유통 목표 및 피지컬 AI 인프라 구축 가속화로 관련 업무 자동화 가능성이 높아짐.",
+  "cumulativeRiskScore": 57.2,
+  "jobRiskScore": 57.2,
+  "riskScoreBreakdown": [
+    {
+      "event": "정부·산업계 에이전틱 AI 시장 확대",
+      "sign": "+",
+      "impact": 4,
+      "newsIndex": 1
+    },
+    {
+      "event": "AI 비서 서비스의 무단 접속 및 예매 싹쓸이",
+      "sign": "+",
+      "impact": 3,
+      "newsIndex": 2
+    },
+    {
+      "event": "현대차 피지컬 AI 기지 구축",
+      "sign": "+",
+      "impact": 4,
+      "newsIndex": 4
+    }
+  ],
+  "news": [
+    {
+      "title": "정부·산업계, 에이전틱 AI 시장 키운다…내년 1000개 유통 목표 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsNGcteTFKT2VxSjBiSC1xem0xeVRjZm9EMjVpbGN1WjVKZVpnWkQwMnpiX0JHUmVMYXNJSFU4RGkyNjR4NG5BRGtseTlLcE5QQTNVam1R?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 05:26:27 GMT",
+      "summary": "정부와 산업계가 내년 1,000개 유통을 목표로 에이전틱 AI 시장 육성에 본격적으로 나섰다. 일상 및 산업 전반의 AI 서비스 도입이 한층 가속화될 전망이다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 4,
+      "investmentImpact": 4
+    },
+    {
+      "title": "[단독] “AI비서로 맛집예약 싹쓸이”…캐치테이블도 무단접속 막았다 - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YdmRyZmFxc3JaR1cyb3dYU3VBbi0wUEZlUXdZOFRFb3hEX3p1T29RTmttZ0RIT2FsbndjdEtRVFc5M3c4WEdFbS0xUXlfekdLQllJaGJB?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 02:20:35 GMT",
+      "summary": "AI 비서를 활용한 맛집 예약 싹쓸이 등 무단 접속 사례가 빈발하면서 기업들이 차단 조치에 나섰다. 에이전트 기술의 급격한 확산이 기존 서비스 운영 방식에 과제를 던지고 있다.",
+      "importance": 4,
+      "aiImpact": 3,
+      "automationPotential": 4,
+      "investmentImpact": 3
+    },
+    {
+      "title": "로보틱스 프리미엄 사라진 현대차그룹… \"상반기 방어, 하반기 피지컬 AI 공략\" - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVZ3FNMm8yYS1lWXRhaFJ6aFhnejlRZi1kOWpXaTU4WXpwWUJGMzJaZmQ4ZFRMSnN2SHFvNnI2WEpmN2VvOGtLZzQ4eVZ0YW1RWmtOZkcxdXhKUQ?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 23:00:04 GMT",
+      "summary": "현대차그룹이 로보틱스 프리미엄을 넘어 상반기 방어와 하반기 피지컬 AI 공략을 선언했다. 모빌리티와 로보틱스 결합을 통한 기술 고도화가 추진되고 있다.",
+      "importance": 5,
+      "aiImpact": 5,
+      "automationPotential": 4,
+      "investmentImpact": 5
+    },
+    {
+      "title": "현대차그룹, 13조 ‘피지컬 AI 기지’ 구축 본궤도…모빌리티·로보틱스 고도화 속도 [biz-플러스] - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNdXdMNGFwbkZKbDA3elpnenU3WE5qSml5RWs5dC1kRDhlb1NhTU1jT0Y1NWx6Z011Sk5nVi0zYnkxaDNVOTlBXzVQbjNWMjRMVFHSAVNBVV95cUxOdFBpbW5Xa0xnVVBkeFFVV241dllFcGxiYWZWNTZJZVdYTFUxV1Y3dW54TDFjdTZZR3Y4SkRfNmlRYjhnNDRYUzRyZ09LR3hsSlNyWQ?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 23:00:00 GMT",
+      "summary": "현대차그룹이 13조 원 규모의 피지컬 AI 기지 구축에 본격 착수했다. 모빌리티와 로보틱스 고도화를 위한 대규모 인프라 투자가 본궤도에 올랐다.",
+      "importance": 5,
+      "aiImpact": 5,
+      "automationPotential": 4,
+      "investmentImpact": 5
+    },
+    {
+      "title": "충남 첫 AI 데이터센터 당진서 첫 삽…‘AI수도충남’ 시동 - 아시아뉴스통신",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZODd6TmJZMm1pR3FEdl9abXR0V3lyeXhjdHl5b2NlWUtwNk9vaHJCb1FzdjhvQy1yRXhEemV3bnlSVTFIM2h2VTdreU1FWkRabzlPWWZxbVlkU2po?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 00:15:57 GMT",
+      "summary": "충남 당진에서 충남 첫 AI 데이터센터가 첫 삽을 뜨며 'AI수도충남' 시동을 걸었다. 지역 거점 중심의 대규모 AI 인프라 확충이 가속화되고 있다.",
+      "importance": 4,
+      "aiImpact": 3,
+      "automationPotential": 2,
+      "investmentImpact": 4
+    }
+  ],
+  "occupationRisks": [
+    {
+      "occupation": "상담원",
+      "tasks": [
+        "전화 민원 응대",
+        "고객 문의 처리"
+      ],
+      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 현장 부작용이 노출되어 고용 안정성과 직무 환경에 영향이 확인됨.",
+      "stage": "현장 도입",
+      "evidence": [
+        {
+          "id": "article-48",
+          "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+          "reportDate": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "occupation": "변호사",
+      "tasks": [
+        "소송 준비",
+        "법률 문서 검토"
+      ],
+      "reason": "일반 개인이 변호사의 조력 없이 AI를 활용해 소송을 준비하여 대형 보험사를 상대로 1심 승소한 사례가 확인됨에 따라 법률 실무 업무의 대체 가능성이 시사됨.",
+      "stage": "현장 도입",
+      "evidence": [
+        {
+          "id": "article-18",
+          "title": "변호사 없이 AI로 소송 준비…대형 보험사 상대 1심 승소 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FSTZpWjRoLU04UnJXUFkzR2RjTUNUdEQxQlY4eDVrSU12eHJkcVdCWVhxal9sSENQUmdCRW52MGxNdjYzOTBsU19uYzJ4UDNWdEhsdjExSEFDZVHSAWBBVV95cUxOUEJOcGt0QjVMdERjVmpRVzNxY1ljZDF5NVpkcng5em94ajl0UmFvUExhQlB2NTQ1ZndXTW56a0FXRUpyUmtWSVlDQ1ZZNnVsZ00tNHpTYXZkTDdMcmNWUlA?oc=5",
+          "reportDate": "2026-12-16"
+        }
+      ]
+    }
+  ],
+  "occupationAnalysis": {
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-19",
+    "articleCount": 100,
+    "model": "gemini-3.5-flash-lite",
+    "proposedCount": 2,
+    "acceptedCount": 2
+  },
+  "id": "2026-12-19"
+}
