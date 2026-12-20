@@ -1,7 +1,65 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T00:59:05.320Z",
+  "updatedAt": "2026-12-20T00:21:31.916Z",
   "reports": [
+    {
+      "lastUpdated": "2026-12-20T00:21:31.902Z",
+      "reportDate": "2026. 12. 20.",
+      "summary": "- 인프라 및 생태계 확장: 구글과 국내 지자체 등이 대규모 AI 데이터센터와 비용 효율적인 경량 모델을 공개하며 고성능 AI 인프라 확충에 주력하고 있음.\n\n- 산업 현장 및 공공 적용: 에이전트 기술이 확산되면서 공공 서비스 및 일상 영역에서의 도입이 빨라지는 한편, 무단 접속과 보안 위협에 대한 대응도 강화되고 있음.\n\n- 문화 및 창작계 영향: AI가 예술과 번역 등 인간의 고유한 창작 과정까지 깊숙이 파고들면서 저작권 및 윤리적 논란과 함께 관련 규제가 본격화되고 있음.",
+      "summaryScore": 84,
+      "dailyVelocity": 1.2,
+      "velocityReason": "구글의 미세조정 에이전트 및 경량 코딩 모델 공개로 개발 및 기술 업무 자동화 가속화 소식이 주요 원인임.",
+      "cumulativeRiskScore": 57.3,
+      "jobRiskScore": 57.3,
+      "riskScoreBreakdown": [
+        {
+          "event": "구글 AI 미세조정 에이전트 공개",
+          "sign": "+",
+          "impact": 3,
+          "newsIndex": 1
+        },
+        {
+          "event": "제미나이 헬륨 출시를 통한 코딩 비용 절감",
+          "sign": "+",
+          "impact": 3,
+          "newsIndex": 2
+        },
+        {
+          "event": "문화예술계 AI 창작물 확산 및 비상",
+          "sign": "+",
+          "impact": 2,
+          "newsIndex": 4
+        }
+      ],
+      "occupationRisks": [
+        {
+          "occupation": "상담원",
+          "tasks": [
+            "전화 민원 응대"
+          ],
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 대체 압박과 스트레스를 겪고 있으나, 복잡한 감정적 교류와 돌발 상황 처리를 위해 여전히 인간의 검토와 개입이 필요할 수 있습니다.",
+          "stage": "현장 도입",
+          "evidence": [
+            {
+              "id": "article-53",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        }
+      ],
+      "occupationAnalysis": {
+        "startDate": "2026-11-21",
+        "endDate": "2026-12-20",
+        "articleCount": 100,
+        "model": "gemini-3.5-flash-lite",
+        "proposedCount": 1,
+        "acceptedCount": 1
+      },
+      "id": "2026-12-20",
+      "fileName": "2026-12-20.json"
+    },
     {
       "lastUpdated": "2026-12-19T00:59:05.246Z",
       "reportDate": "2026. 12. 19.",
@@ -4929,10 +4987,10 @@
         "전화 민원 응대",
         "고객 문의 처리"
       ],
-      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 현장 부작용이 노출되어 고용 안정성과 직무 환경에 영향이 확인됨.",
+      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 대체 압박과 스트레스를 겪고 있으나, 복잡한 감정적 교류와 돌발 상황 처리를 위해 여전히 인간의 검토와 개입이 필요할 수 있습니다.",
       "stage": "현장 도입",
       "firstObserved": "2026-12-08",
-      "lastObserved": "2026-12-19",
+      "lastObserved": "2026-12-20",
       "lastEvidenceDate": "2026-12-07",
       "evidence": [
         {
@@ -4986,6 +5044,22 @@
           "evidence": [
             {
               "id": "article-48",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "stage": "현장 도입",
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 대체 압박과 스트레스를 겪고 있으나, 복잡한 감정적 교류와 돌발 상황 처리를 위해 여전히 인간의 검토와 개입이 필요할 수 있습니다.",
+          "tasks": [
+            "전화 민원 응대"
+          ],
+          "evidence": [
+            {
+              "id": "article-53",
               "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
               "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
               "reportDate": "2026-12-07"
