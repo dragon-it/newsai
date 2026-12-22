@@ -1,0 +1,119 @@
+{
+  "lastUpdated": "2026-12-22T02:58:42.226Z",
+  "reportDate": "2026. 12. 22.",
+  "summary": "- AI 부정행위 및 보안 위협: 고려대 기말고사에서 함정 문항을 통해 120여 명의 학생이 AI를 활용한 부정행위(커닝)로 적발되는 등 교육 및 시험 영역에서 AI 악용 사례가 빈발하고 있음.\n\n- 반도체 공급망 및 수출 통제: 미국 의회를 통과한 AI칩 수출통제 강화법과 칩 위치 추적 조치 등 중국을 겨냥한 고강도 반도체 규제가 국내 반도체 기업과 글로벌 공급망에 미치는 영향이 주목받고 있음.",
+  "summaryScore": 82,
+  "dailyVelocity": 1.2,
+  "velocityReason": "고려대학교 기말고사 AI 부정행위 적발 및 미국의 대중국 AI칩 수출통제 강화법 통과 등 보안·규제 이슈가 부각되면서 완만한 가속을 기록함.",
+  "cumulativeRiskScore": 57.5,
+  "jobRiskScore": 57.5,
+  "riskScoreBreakdown": [
+    {
+      "event": "고려대 AI 부정행위 120명 적발",
+      "sign": "+",
+      "impact": 4,
+      "newsIndex": 1
+    },
+    {
+      "event": "미국 AI칩 수출통제 강화법 통과",
+      "sign": "+",
+      "impact": 5,
+      "newsIndex": 5
+    }
+  ],
+  "news": [
+    {
+      "title": "시험범위 없던 문제 냈더니…고려대 AI커닝 최소 120명 적발 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zZ3dERjB0bkxMeFozaHd4OWVpeWJvZGlMQ1YzcHd4cDgwaWF0bURsTzA0U3Jvc1lXVU1OX2RXeVJLb1RPV2Z0R3R5cGJ0Uy03bzFJM2RsUm1nbFXSAWBBVV95cUxQMnQ0M1dLVGpTNTZrM29uTGlpNVRYanJ0dnlqUmRJMXEzT1Y4dDBrdldTbXZLYWJCdlRVclU5VUF6Z3hJcGdWemwyQnVlNjJRM3FjeV9ZTnpENVBqQTJYdms?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 09:20:21 GMT",
+      "summary": "시험 범위가 지정되지 않은 고려대 기말고사에서 AI를 활용해 부정행위를 시도한 학생 최소 120명이 '함정 문항'에 적발되었다. 교육 및 평가 현장에서 AI 기술의 무단 활용과 이에 따른 대응 방안이 주요 과제로 부상했다.",
+      "importance": 4,
+      "aiImpact": 3,
+      "automationPotential": 2,
+      "investmentImpact": 2
+    },
+    {
+      "title": "고려대 기말고사 ’함정 문항’에 딱 걸렸다…AI 부정행위 120명 발각 - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96YmZIa3dGM2pBSzdRN08xVkIwTkl2Wm9tb0QxNlZhNzd0WTBZQmQwUncteW5JMDNTc3pzYW1QLTM0OTkxN1BMZ2d5SkxxMHVVQjVtWE1rT1BUZ2JIVElwQXo4dTdrek0?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 00:23:00 GMT",
+      "summary": "고려대 기말고사에서 AI를 이용한 부정행위로 120여 명이 발각되는 사건이 발생했다. AI의 급격한 확산이 학업 평가 및 공정성에 직접적인 도전 과제를 던지고 있음을 보여준다.",
+      "importance": 4,
+      "aiImpact": 3,
+      "automationPotential": 2,
+      "investmentImpact": 2
+    },
+    {
+      "title": "고려대 기말고사서 120여명 'AI 커닝'…'함정문항'에 딱 걸려 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WNUdmS3ZsV3l1ay1kWG9lcE80Q2NJVWs0UWxBWDIydkpaYksxazByX0Z3OG5MNVZaaFhLdXFTLTFDX1lFN1lQN2dJT005eU9ld2hkU1ZWTnpJTFAwLWh4RUNvcDJKM1RQN3pr?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 01:03:04 GMT",
+      "summary": "고려대학교 기말고사에서 AI를 악용한 커닝 행위로 120여 명이 적발되었으며 교수진의 함정 문항에 덜미를 잡혔다. 학업 영역에서의 AI 부정 방지 대책 마련이 시급해진 상황이다.",
+      "importance": 4,
+      "aiImpact": 3,
+      "automationPotential": 2,
+      "investmentImpact": 2
+    },
+    {
+      "title": "칩 위치도 추적한다… 美 ‘中 AI 고사 작전’ - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmkwcnY3a01aMnhyVFE5MUVYMzAtb1JXN0RPWS14cGo0Q19FRm1YMTVibUFQMmF0YkJkeGpNN2VSSmZMVzA1dWt5WjNOZ3U1X3BZMXdjS3NDOWdaUUhnV1dZVWpSSVB5WHpEbGl6OHF0ZU5OeVlaVWdKVTV0SFM0QU9MSQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 15:45:00 GMT",
+      "summary": "미국이 AI 칩의 물리적 위치까지 추적하는 등 고강도의 대중국 반도체 고사 작전에 돌입했다. 글로벌 하드웨어 공급망과 지정학적 리스크가 국내 반도체 산업에 큰 변수로 작용하고 있다.",
+      "importance": 5,
+      "aiImpact": 4,
+      "automationPotential": 1,
+      "investmentImpact": 5
+    },
+    {
+      "title": "美 의회 통과한 'AI칩 수출통제 강화법', 삼전닉스에 미치는 영향은? - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1OE5ndVJFTGpIajBsMFRFSDViNVJBdkpjbzNYVkQ4bXBEbk51R2ZqOUlkU1dWUzFqdDNCbFpVWTJOZjFHcDY3ZFRlbXRiWk9UcXc2TmtRVk12Zw?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 02:17:00 GMT",
+      "summary": "미국 의회를 통과한 'AI칩 수출통제 강화법'이 삼성전자와 SK하이닉스 등 국내 반도체 기업에 미칠 파장에 관심이 집중되고 있다. 글로벌 반도체 공급망 통제가 더욱 조여지며 기업들의 대응 전략이 요구된다.",
+      "importance": 5,
+      "aiImpact": 4,
+      "automationPotential": 1,
+      "investmentImpact": 5
+    }
+  ],
+  "occupationRisks": [
+    {
+      "occupation": "전공의",
+      "tasks": [
+        "수술 과목 선택 및 지원"
+      ],
+      "reason": "AI 기술의 의료계 확산으로 인해 수술 난도가 높은 과로 인력이 몰리는 등 전공의들의 지원 과목 선택 변화와 직무 생태계 재편 양상이 확인됨.",
+      "stage": "고용 영향 확인",
+      "evidence": [
+        {
+          "id": "article-7",
+          "title": "전공의도 AI 영향… 수술 난도 높은 과 몰린다 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzNwdGphRXFCWnF2ckdSSjBzM2thOXhpbFFxa3FsRjBDQlo4NlU1Y0ZSNFdvOTZKR05FNG92TEJ4Y0dxazRIdVBqUDJQNk1XYjd6YTBrSVZJajdNbnpSdG80c1RDTm95YWlNZDVsV3l0eXFHVE1YUkh5ejhReUp2SXZZSzFPSXA1SmhHcFBsZw?oc=5",
+          "reportDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "occupation": "상담원",
+      "tasks": [
+        "전화 민원 응대"
+      ],
+      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 업무 환경 변화와 부작용이 노출됨.",
+      "stage": "현장 도입",
+      "evidence": [
+        {
+          "id": "article-63",
+          "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+          "reportDate": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "occupationAnalysis": {
+    "startDate": "2026-11-23",
+    "endDate": "2026-12-22",
+    "articleCount": 100,
+    "model": "gemini-3.5-flash-lite",
+    "proposedCount": 2,
+    "acceptedCount": 2
+  },
+  "id": "2026-12-22"
+}

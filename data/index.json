@@ -1,7 +1,75 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T00:52:41.999Z",
+  "updatedAt": "2026-12-22T02:58:42.260Z",
   "reports": [
+    {
+      "lastUpdated": "2026-12-22T02:58:42.226Z",
+      "reportDate": "2026. 12. 22.",
+      "summary": "- AI 부정행위 및 보안 위협: 고려대 기말고사에서 함정 문항을 통해 120여 명의 학생이 AI를 활용한 부정행위(커닝)로 적발되는 등 교육 및 시험 영역에서 AI 악용 사례가 빈발하고 있음.\n\n- 반도체 공급망 및 수출 통제: 미국 의회를 통과한 AI칩 수출통제 강화법과 칩 위치 추적 조치 등 중국을 겨냥한 고강도 반도체 규제가 국내 반도체 기업과 글로벌 공급망에 미치는 영향이 주목받고 있음.",
+      "summaryScore": 82,
+      "dailyVelocity": 1.2,
+      "velocityReason": "고려대학교 기말고사 AI 부정행위 적발 및 미국의 대중국 AI칩 수출통제 강화법 통과 등 보안·규제 이슈가 부각되면서 완만한 가속을 기록함.",
+      "cumulativeRiskScore": 57.5,
+      "jobRiskScore": 57.5,
+      "riskScoreBreakdown": [
+        {
+          "event": "고려대 AI 부정행위 120명 적발",
+          "sign": "+",
+          "impact": 4,
+          "newsIndex": 1
+        },
+        {
+          "event": "미국 AI칩 수출통제 강화법 통과",
+          "sign": "+",
+          "impact": 5,
+          "newsIndex": 5
+        }
+      ],
+      "occupationRisks": [
+        {
+          "occupation": "전공의",
+          "tasks": [
+            "수술 과목 선택 및 지원"
+          ],
+          "reason": "AI 기술의 의료계 확산으로 인해 수술 난도가 높은 과로 인력이 몰리는 등 전공의들의 지원 과목 선택 변화와 직무 생태계 재편 양상이 확인됨.",
+          "stage": "고용 영향 확인",
+          "evidence": [
+            {
+              "id": "article-7",
+              "title": "전공의도 AI 영향… 수술 난도 높은 과 몰린다 - 조선일보",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzNwdGphRXFCWnF2ckdSSjBzM2thOXhpbFFxa3FsRjBDQlo4NlU1Y0ZSNFdvOTZKR05FNG92TEJ4Y0dxazRIdVBqUDJQNk1XYjd6YTBrSVZJajdNbnpSdG80c1RDTm95YWlNZDVsV3l0eXFHVE1YUkh5ejhReUp2SXZZSzFPSXA1SmhHcFBsZw?oc=5",
+              "reportDate": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "occupation": "상담원",
+          "tasks": [
+            "전화 민원 응대"
+          ],
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 업무 환경 변화와 부작용이 노출됨.",
+          "stage": "현장 도입",
+          "evidence": [
+            {
+              "id": "article-63",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        }
+      ],
+      "occupationAnalysis": {
+        "startDate": "2026-11-23",
+        "endDate": "2026-12-22",
+        "articleCount": 100,
+        "model": "gemini-3.5-flash-lite",
+        "proposedCount": 2,
+        "acceptedCount": 2
+      },
+      "id": "2026-12-22",
+      "fileName": "2026-12-22.json"
+    },
     {
       "lastUpdated": "2026-12-21T00:52:41.975Z",
       "reportDate": "2026. 12. 21.",
@@ -4808,6 +4876,44 @@
   ],
   "occupationTracking": [
     {
+      "id": "전공의",
+      "occupation": "전공의",
+      "tasks": [
+        "수술 과목 선택 및 지원"
+      ],
+      "reason": "AI 기술의 의료계 확산으로 인해 수술 난도가 높은 과로 인력이 몰리는 등 전공의들의 지원 과목 선택 변화와 직무 생태계 재편 양상이 확인됨.",
+      "stage": "고용 영향 확인",
+      "firstObserved": "2026-12-22",
+      "lastObserved": "2026-12-22",
+      "lastEvidenceDate": "2026-12-21",
+      "evidence": [
+        {
+          "id": "article-7",
+          "title": "전공의도 AI 영향… 수술 난도 높은 과 몰린다 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzNwdGphRXFCWnF2ckdSSjBzM2thOXhpbFFxa3FsRjBDQlo4NlU1Y0ZSNFdvOTZKR05FNG92TEJ4Y0dxazRIdVBqUDJQNk1XYjd6YTBrSVZJajdNbnpSdG80c1RDTm95YWlNZDVsV3l0eXFHVE1YUkh5ejhReUp2SXZZSzFPSXA1SmhHcFBsZw?oc=5",
+          "reportDate": "2026-12-21"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "stage": "고용 영향 확인",
+          "reason": "AI 기술의 의료계 확산으로 인해 수술 난도가 높은 과로 인력이 몰리는 등 전공의들의 지원 과목 선택 변화와 직무 생태계 재편 양상이 확인됨.",
+          "tasks": [
+            "수술 과목 선택 및 지원"
+          ],
+          "evidence": [
+            {
+              "id": "article-7",
+              "title": "전공의도 AI 영향… 수술 난도 높은 과 몰린다 - 조선일보",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzNwdGphRXFCWnF2ckdSSjBzM2thOXhpbFFxa3FsRjBDQlo4NlU1Y0ZSNFdvOTZKR05FNG92TEJ4Y0dxazRIdVBqUDJQNk1XYjd6YTBrSVZJajdNbnpSdG80c1RDTm95YWlNZDVsV3l0eXFHVE1YUkh5ejhReUp2SXZZSzFPSXA1SmhHcFBsZw?oc=5",
+              "reportDate": "2026-12-21"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "변호사",
       "occupation": "변호사",
       "tasks": [
@@ -5141,10 +5247,10 @@
         "전화 민원 응대",
         "고객 문의 처리"
       ],
-      "reason": "AI 비서가 전화 민원 업무에 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 고용 환경 및 업무 수행 방식에 직접적인 압박이 확인됨.",
-      "stage": "고용 영향 확인",
+      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 업무 환경 변화와 부작용이 노출됨.",
+      "stage": "현장 도입",
       "firstObserved": "2026-12-08",
-      "lastObserved": "2026-12-21",
+      "lastObserved": "2026-12-22",
       "lastEvidenceDate": "2026-12-07",
       "evidence": [
         {
@@ -5231,6 +5337,22 @@
           "evidence": [
             {
               "id": "article-58",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "stage": "현장 도입",
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 업무 환경 변화와 부작용이 노출됨.",
+          "tasks": [
+            "전화 민원 응대"
+          ],
+          "evidence": [
+            {
+              "id": "article-63",
               "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
               "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
               "reportDate": "2026-12-07"
