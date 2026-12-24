@@ -1,7 +1,83 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T02:58:42.260Z",
+  "updatedAt": "2026-12-24T02:10:30.593Z",
   "reports": [
+    {
+      "lastUpdated": "2026-12-24T02:10:30.565Z",
+      "reportDate": "2026. 12. 24.",
+      "summary": "- 인프라 및 생태계 확장: AI 로봇 자동 제작 도구와 고성능 AI 모델의 상용화가 가속화되며 서비스 영역이 넓어지고 있음.\n\n- 저작권 및 규제 강화: AI 활용 창작물에 대한 저작권료 지급 인정 및 주요 빅테크 기업에 대한 정부의 규제 압박이 동시에 진행 중임.\n\n- 보안 및 인프라 비용 부담: AI 에이전트의 보안 위협과 방어망 우회 문제 대두 및 고성능 AI 사용에 따른 막대한 비용 부담 이슈가 부각됨.",
+      "summaryScore": 86,
+      "dailyVelocity": 2.2,
+      "velocityReason": "AI 코딩 및 로봇 제작 자동화 도구 출시와 에이전트 기술 확산으로 인해 업무 자동화 가속화가 두드러짐.",
+      "cumulativeRiskScore": 57.7,
+      "jobRiskScore": 57.7,
+      "riskScoreBreakdown": [
+        {
+          "event": "AI 기반 로봇 자동 제작 도구 출시",
+          "sign": "+",
+          "impact": 4,
+          "newsIndex": 1
+        },
+        {
+          "event": "앤트로픽 AI 에이전트 보안 차단망 무력화",
+          "sign": "+",
+          "impact": 3,
+          "newsIndex": 4
+        },
+        {
+          "event": "AI 활용 창작물 저작권료 인정 제도화",
+          "sign": "_",
+          "impact": 2,
+          "newsIndex": 2
+        }
+      ],
+      "occupationRisks": [
+        {
+          "occupation": "상담원",
+          "tasks": [
+            "전화 민원 응대",
+            "반복적인 고객 문의 처리"
+          ],
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 부작용이 노출되어 업무 환경에 직접적인 압박이 확인됨.",
+          "stage": "현장 도입",
+          "evidence": [
+            {
+              "id": "article-68",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "occupation": "군 지휘관",
+          "tasks": [
+            "전술 상황 분석",
+            "군사적 의사결정"
+          ],
+          "reason": "군 AI 참모가 그럴듯한 답변을 생성함에 따라 지휘관이 이를 확신으로 오인할 위험성이 제기되어 의사결정 과정에서 AI 의존과 한계가 지적됨.",
+          "stage": "현장 도입",
+          "evidence": [
+            {
+              "id": "article-62",
+              "title": "軍 AI 참모의 그럴듯한 답…“지휘관이 확신으로 오인할 수도” - 동아일보",
+              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KQU81bkpEWlQ4bDFNUEZER2FZcDhiOThOVW1wVGtuLW5idUs4R1gzTjQtcUN5a3NabDJ2M0dOc2g1Zlp0N2VLM0x0c2pLeHB5a3pJNUNNTGhHTVhLcEV3akU3SE1ncGdwRXFtelZUTDVmQUxNdENmN0xZSV9jUdIBZkFVX3lxTE5WWHBMWE9xTUk1eE5vS2oxeGtNQzhlZ2hMeUVxLUlOTFV5TkdEM19DajZfNkRvd1BaMUZiamJKdHZaWkpFbFVkSXMzckJ1U2F0VEJOaEhSQjNnLUlJSzNGSzBTbjh6QQ?oc=5",
+              "reportDate": "2026-12-08"
+            }
+          ]
+        }
+      ],
+      "occupationAnalysis": {
+        "startDate": "2026-11-25",
+        "endDate": "2026-12-24",
+        "articleCount": 100,
+        "model": "gemini-3.5-flash-lite",
+        "proposedCount": 2,
+        "acceptedCount": 2
+      },
+      "id": "2026-12-24",
+      "fileName": "2026-12-24.json"
+    },
     {
       "lastUpdated": "2026-12-22T02:58:42.226Z",
       "reportDate": "2026. 12. 22.",
@@ -5239,18 +5315,59 @@
       ]
     },
     {
+      "id": "군지휘관",
+      "occupation": "군 지휘관",
+      "tasks": [
+        "전술 상황 분석",
+        "군사적 의사결정"
+      ],
+      "reason": "군 AI 참모가 그럴듯한 답변을 생성함에 따라 지휘관이 이를 확신으로 오인할 위험성이 제기되어 의사결정 과정에서 AI 의존과 한계가 지적됨.",
+      "stage": "현장 도입",
+      "firstObserved": "2026-12-24",
+      "lastObserved": "2026-12-24",
+      "lastEvidenceDate": "2026-12-08",
+      "evidence": [
+        {
+          "id": "article-62",
+          "title": "軍 AI 참모의 그럴듯한 답…“지휘관이 확신으로 오인할 수도” - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KQU81bkpEWlQ4bDFNUEZER2FZcDhiOThOVW1wVGtuLW5idUs4R1gzTjQtcUN5a3NabDJ2M0dOc2g1Zlp0N2VLM0x0c2pLeHB5a3pJNUNNTGhHTVhLcEV3akU3SE1ncGdwRXFtelZUTDVmQUxNdENmN0xZSV9jUdIBZkFVX3lxTE5WWHBMWE9xTUk1eE5vS2oxeGtNQzhlZ2hMeUVxLUlOTFV5TkdEM19DajZfNkRvd1BaMUZiamJKdHZaWkpFbFVkSXMzckJ1U2F0VEJOaEhSQjNnLUlJSzNGSzBTbjh6QQ?oc=5",
+          "reportDate": "2026-12-08"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2026-12-24",
+          "stage": "현장 도입",
+          "reason": "군 AI 참모가 그럴듯한 답변을 생성함에 따라 지휘관이 이를 확신으로 오인할 위험성이 제기되어 의사결정 과정에서 AI 의존과 한계가 지적됨.",
+          "tasks": [
+            "전술 상황 분석",
+            "군사적 의사결정"
+          ],
+          "evidence": [
+            {
+              "id": "article-62",
+              "title": "軍 AI 참모의 그럴듯한 답…“지휘관이 확신으로 오인할 수도” - 동아일보",
+              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KQU81bkpEWlQ4bDFNUEZER2FZcDhiOThOVW1wVGtuLW5idUs4R1gzTjQtcUN5a3NabDJ2M0dOc2g1Zlp0N2VLM0x0c2pLeHB5a3pJNUNNTGhHTVhLcEV3akU3SE1ncGdwRXFtelZUTDVmQUxNdENmN0xZSV9jUdIBZkFVX3lxTE5WWHBMWE9xTUk1eE5vS2oxeGtNQzhlZ2hMeUVxLUlOTFV5TkdEM19DajZfNkRvd1BaMUZiamJKdHZaWkpFbFVkSXMzckJ1U2F0VEJOaEhSQjNnLUlJSzNGSzBTbjh6QQ?oc=5",
+              "reportDate": "2026-12-08"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "상담원",
       "occupation": "상담원",
       "tasks": [
         "전화 민원 응대 및 고객 상담",
         "전화 민원 응대 및 안내",
         "전화 민원 응대",
-        "고객 문의 처리"
+        "고객 문의 처리",
+        "반복적인 고객 문의 처리"
       ],
-      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 업무 환경 변화와 부작용이 노출됨.",
+      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 부작용이 노출되어 업무 환경에 직접적인 압박이 확인됨.",
       "stage": "현장 도입",
       "firstObserved": "2026-12-08",
-      "lastObserved": "2026-12-22",
+      "lastObserved": "2026-12-24",
       "lastEvidenceDate": "2026-12-07",
       "evidence": [
         {
@@ -5353,6 +5470,23 @@
           "evidence": [
             {
               "id": "article-63",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "stage": "현장 도입",
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 부작용이 노출되어 업무 환경에 직접적인 압박이 확인됨.",
+          "tasks": [
+            "전화 민원 응대",
+            "반복적인 고객 문의 처리"
+          ],
+          "evidence": [
+            {
+              "id": "article-68",
               "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
               "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
               "reportDate": "2026-12-07"
