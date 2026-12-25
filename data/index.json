@@ -1,7 +1,42 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T02:10:30.593Z",
+  "updatedAt": "2026-12-25T02:04:34.889Z",
   "reports": [
+    {
+      "lastUpdated": "2026-12-25T02:04:34.838Z",
+      "reportDate": "2026. 12. 25.",
+      "summary": "- 인프라 및 생태계 확장: 정부와 지자체를 중심으로 AI 데이터센터 건립과 대국민 AI 서비스 도입이 가속화되며 인프라 구축이 활발하게 진행됨.\n\n- 보안 및 사이버 위협: 고도화된 AI 도구와 모의해킹 기술이 사이버 공격에 악용될 우려가 커지며 보안 패치와 방어 체계 마련이 시급한 과제로 부상함.\n\n- 플랫폼 및 에이전트 경쟁: 국내외 주요 기업들이 다양한 AI 에이전트 서비스를 잇따라 선보이며 일상 및 업무 영역에서의 활용 경쟁이 더욱 치열해짐.",
+      "summaryScore": 84,
+      "dailyVelocity": 1.2,
+      "velocityReason": "정부 주도의 대국민 AI 서비스 출시와 기업들의 AI 에이전트 도입 확대로 업무 자동화가 완만하게 가속화되고 있음.",
+      "cumulativeRiskScore": 57.8,
+      "jobRiskScore": 57.8,
+      "riskScoreBreakdown": [
+        {
+          "event": "AI 기반 모의해킹 및 사이버 위협 확산",
+          "sign": "+",
+          "impact": 4,
+          "newsIndex": 4
+        },
+        {
+          "event": "대국민 AI 서비스 '모두의 AI' 도입 및 확산",
+          "sign": "+",
+          "impact": 3,
+          "newsIndex": 3
+        }
+      ],
+      "occupationRisks": [],
+      "occupationAnalysis": {
+        "startDate": "2026-11-26",
+        "endDate": "2026-12-25",
+        "articleCount": 100,
+        "model": "gemini-3.5-flash-lite",
+        "proposedCount": 0,
+        "acceptedCount": 0
+      },
+      "id": "2026-12-25",
+      "fileName": "2026-12-25.json"
+    },
     {
       "lastUpdated": "2026-12-24T02:10:30.565Z",
       "reportDate": "2026. 12. 24.",
