@@ -1,5 +1,141 @@
 [
   {
+    "lastUpdated": "2026-12-26T01:59:03.618Z",
+    "reportDate": "2026. 12. 26.",
+    "summary": "- 인프라 및 생태계 확장: 마이크로1이 토큰 비용 부담을 낮추기 위한 새로운 사업 모델을 선보였으며, 현대차그룹은 13조 원 규모의 피지컬 AI 기지 구축에 본격 착수함.\n\n- 보안 및 해킹 리스크 대두: AI 기반의 모의해킹 도구와 '아르텍스' 등이 사이버 공격에 악용되면서 보안 업계의 위협 대응과 제도적 보완 필요성이 커짐.\n\n- 산업 현장 및 법률 적용: 브라질 보안 시장이 AI 스마트 관제로 진화하고 있으며, 일반 개인이 AI를 활용해 대형 보험사를 상대로 소송에서 승소하는 등 실무적 변화가 나타남.",
+    "summaryScore": 82,
+    "dailyVelocity": 1.2,
+    "velocityReason": "AI 토큰 비용 절감 모델 및 피지컬 AI 인프라 투자 발표로 산업계의 AI 도입이 완만하게 가속화됨.",
+    "cumulativeRiskScore": 57.9,
+    "jobRiskScore": 57.9,
+    "riskScoreBreakdown": [
+      {
+        "event": "마이크로1 토큰 비용 절감 모델 출시",
+        "sign": "+",
+        "impact": 3,
+        "newsIndex": 1
+      },
+      {
+        "event": "AI 기반 보안 위협 및 해킹 도구 확산",
+        "sign": "+",
+        "impact": 4,
+        "newsIndex": null
+      }
+    ],
+    "news": [
+      {
+        "title": "\"AI 토큰값 비싸죠? 돈 안 내도 돼요, 대신\"...美 마이크로1의 승부수 - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82RXNoTUtKbGN0OV9fOURWWkFLS3VDb1pXM3pDaDZMNnBRNlBWSGhPRTB2ellheERLaVJXQmxrcXllWnFIR0M0ODBaZG5YOGotNWQyNHFSOGFWN1liQWcxdVcyN0oyT0U1TmfSAW9BVV95cUxNdHpWcjlCWU5OWkVzXzhGSEN6MFZmaEU4VmcxTUJ5LWl1VEgtVkVDNzV5Y242Ym1reHhxaEJmV1ZyMXpzSkRha2lZaDB0MFZXbS11OXJNTUk3Zk5iRS14N1NhR2NLR1pvaDFVdW02S0k?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 20:00:00 GMT",
+        "summary": "마이크로1이 토큰 비용 부담을 낮춘 새로운 요금 모델을 선보이며 시장 공략에 나섰다. AI 활용 장벽을 낮춰 기업과 개발자의 접근성을 높이려는 전략이다.",
+        "importance": 4,
+        "aiImpact": 4,
+        "automationPotential": 3,
+        "investmentImpact": 4
+      },
+      {
+        "title": "AI가 바꾼 개발 생태계, 침체 벗어난 PC·콘솔 시장…K-게임 반등 기대 - 지디넷코리아",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WkpfSWpDdGNzZ3pmaFEyaUhOS28zcDNXWENGeFlQY3BrT1pHSWlVZ1g1Zkt2Zi1XeUdCRzNCNFduN1BKZ19PeVdIcmU5NXh6UGM5Umdn?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 00:04:37 GMT",
+        "summary": "AI가 개발 생태계 전반에 영향을 미치며 PC 및 콘솔 시장의 K-게임 반등 기대로 이어지고 있다. 기술 혁신이 관련 엔터테인먼트 및 소프트웨어 산업에 활력을 불어넣고 있다.",
+        "importance": 3,
+        "aiImpact": 3,
+        "automationPotential": 3,
+        "investmentImpact": 4
+      },
+      {
+        "title": "찰스 영국왕, 성탄절 연설서 AI 위험 경고하며 '인간애' 강조 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11NWFHTDhoMjNWbF9WNC1oNnR1aWJRMmZ6YjR1S0FfS0MxSGJPa2Q1MEdrN1VXTms5WkdFekl0WU03UDNMRHZYaXpnWmU4MWVmR05UblJYaG1jR3PSAWBBVV95cUxNVXUwREpuaEhxNEhMLW1vR082T2tPLVpOM0QtWm9pRWRwa1kzaEZCeTdlelMzb2wwSkN6bU1yVmRIM1JIaWtWUGEwaVFRTzExNUdSbm84TkUta0lTbUFFMk8?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 01:46:24 GMT",
+        "summary": "찰스 영국왕이 성탄절 연설에서 AI의 잠재적 위험을 경고하며 인간애의 중요성을 강조했다. 기술 발전 속도에 발맞춘 사회적 윤리와 통제의 필요성이 대두된다.",
+        "importance": 4,
+        "aiImpact": 2,
+        "automationPotential": 1,
+        "investmentImpact": 2
+      },
+      {
+        "title": "브라질 보안 시장, 인력 중심 경비에서 AI·스마트 관제로 진화 중 - 보안뉴스",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DZjhWMHJ3d1QzeGhpY1VJcDJoNmlzVTlKOEEwbk5RZkEyWG5iX3VYRVgwOF9aWnFqNjB3UDFWeVlNWnpmVzJFUXZjY3I4Zkt2Z2pxX2NvTkljZmVFMGUxVkRjbnNwX2ktMUVJ?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 23:30:00 GMT",
+        "summary": "브라질 보안 시장이 기존 인력 중심 경비에서 AI 기반 스마트 관제로 빠르게 진화하고 있다. 물리적 보안 영역에서도 자동화와 지능화가 핵심 트렌드로 자리 잡았다.",
+        "importance": 4,
+        "aiImpact": 4,
+        "automationPotential": 4,
+        "investmentImpact": 4
+      },
+      {
+        "title": "글로벌 신평사 피치 “내년 신용시장 대체로 안정적…AI가 최대 변수” - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Jazg0VHM2TjJiZzA0Tl8wVVZZbngwWXZMdmtkLXB6a3QwZWhFbmN4RHJYbFoyNHZ2SlZBVENaVUxJa3ZMeVFCZnJoQUFNZw?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 00:58:08 GMT",
+        "summary": "글로벌 신용평가사 피치가 내년 신용시장의 최대 변수로 AI를 지목하며 안정성과 리스크를 동시에 경고했다. 금융 시장 전반에서 AI가 미치는 파급력이 커지고 있다.",
+        "importance": 4,
+        "aiImpact": 3,
+        "automationPotential": 2,
+        "investmentImpact": 4
+      }
+    ],
+    "occupationRisks": [
+      {
+        "occupation": "변호사",
+        "tasks": [
+          "소송 준비 및 서류 작성",
+          "법률 검토"
+        ],
+        "reason": "일반 개인이 변호사의 조력 없이 AI를 활용해 소송을 준비하여 대형 보험사를 상대로 1심에서 승소한 사례가 확인되어 법률 서비스 실무 영역에서의 대체 가능성이 제기됨.",
+        "stage": "현장 도입",
+        "evidence": [
+          {
+            "id": "article-48",
+            "title": "변호사 없이 AI로 소송 준비…대형 보험사 상대 1심 승소 - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FSTZpWjRoLU04UnJXUFkzR2RjTUNUdEQxQlY4eDVrSU12eHJkcVdCWVhxal9sSENQUmdCRW52MGxNdjYzOTBsU19uYzJ4UDNWdEhsdjExSEFDZVHSAWBBVV95cUxOUEJOcGt0QjVMdERjVmpRVzNxY1ljZDF5NVpkcng5em94ajl0UmFvUExhQlB2NTQ1ZndXTW56a0FXRUpyUmtWSVlDQ1ZZNnVsZ00tNHpTYXZkTDdMcmNWUlA?oc=5",
+            "reportDate": "2026-12-16"
+          }
+        ]
+      },
+      {
+        "occupation": "콜센터 상담원",
+        "tasks": [
+          "전화 민원 응대",
+          "고객 상담"
+        ],
+        "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 스트레스와 자괴감을 호소하는 등 현장 업무 환경에 직접적인 변화와 압박이 확인됨.",
+        "stage": "현장 도입",
+        "evidence": [
+          {
+            "id": "article-78",
+            "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+            "reportDate": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "occupation": "번역가",
+        "tasks": [
+          "도서 및 문서 번역"
+        ],
+        "reason": "출판사가 AI를 활용해 번역 업무를 처리하고 가짜 번역가 이름을 내세워 유통한 사실이 적발되는 등 번역 업무의 자동화가 광범위하게 이루어지고 있음.",
+        "stage": "현장 도입",
+        "evidence": [
+          {
+            "id": "article-64",
+            "title": "[단독] AI 클릭 몇번에 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdWlOZlRac1pmdjZGUlg1VERxSVE4TUlxQ1dqempqV0Ixdkd4Q3F3MjJkSDdlNElWb2dWTld3QW12cnp0d0ZBUm8xV1JWTGFNZWRPVkN2a1hpVGxOUDRCblFPU2I?oc=5",
+            "reportDate": "2026-12-09"
+          }
+        ]
+      }
+    ],
+    "occupationAnalysis": {
+      "startDate": "2026-11-27",
+      "endDate": "2026-12-26",
+      "articleCount": 100,
+      "model": "gemini-3.5-flash-lite",
+      "proposedCount": 3,
+      "acceptedCount": 3
+    }
+  },
+  {
     "lastUpdated": "2026-12-25T02:04:34.838Z",
     "reportDate": "2026. 12. 25.",
     "summary": "- 인프라 및 생태계 확장: 정부와 지자체를 중심으로 AI 데이터센터 건립과 대국민 AI 서비스 도입이 가속화되며 인프라 구축이 활발하게 진행됨.\n\n- 보안 및 사이버 위협: 고도화된 AI 도구와 모의해킹 기술이 사이버 공격에 악용될 우려가 커지며 보안 패치와 방어 체계 마련이 시급한 과제로 부상함.\n\n- 플랫폼 및 에이전트 경쟁: 국내외 주요 기업들이 다양한 AI 에이전트 서비스를 잇따라 선보이며 일상 및 업무 영역에서의 활용 경쟁이 더욱 치열해짐.",
@@ -82,7 +218,8 @@
       "model": "gemini-3.5-flash-lite",
       "proposedCount": 0,
       "acceptedCount": 0
-    }
+    },
+    "id": "2026-12-25"
   },
   {
     "lastUpdated": "2026-12-24T02:10:30.565Z",
@@ -3464,126 +3601,5 @@
       "acceptedCount": 3
     },
     "id": "2026-11-20"
-  },
-  {
-    "lastUpdated": "2026-11-19T02:54:17.984Z",
-    "reportDate": "2026. 11. 19.",
-    "summary": "- 하드웨어 및 인프라 투자: 글로벌 AI 시장의 급성장에 대응하기 위해 데이터센터와 반도체 인프라 구축 및 지출이 대규모로 지속되고 있음.\n\n- 웨어러블 기기 및 공정 보안: AI 안경 등 첨단 웨어러블 기기를 활용한 시험 부정행위가 잇따라 적발되면서 공공 시험 제도의 보안 기준 강화와 수사가 진행됨.\n\n- 산업 현장 자동화: 제조업 및 물류 현장에서 AI와 로봇 기술을 융합한 자율제조 및 안전 관리 시스템 도입이 활발히 추진되고 있음.",
-    "summaryScore": 84,
-    "dailyVelocity": 1.2,
-    "velocityReason": "AI 안경을 악용한 부정행위 사건과 이에 따른 공공 보안 대책 강화 소식이 사회적 파장을 일으키며 웨어러블 기기 활용에 대한 경각심을 높이고 있음.",
-    "cumulativeRiskScore": 54.2,
-    "jobRiskScore": 54.2,
-    "riskScoreBreakdown": [
-      {
-        "event": "AI 안경을 악용한 국가 자격시험 부정행위 적발",
-        "sign": "+",
-        "impact": 4,
-        "newsIndex": 1
-      },
-      {
-        "event": "가트너의 대규모 AI 인프라 지출 전망 발표",
-        "sign": "+",
-        "impact": 3,
-        "newsIndex": 3
-      }
-    ],
-    "news": [
-      {
-        "title": "[단독] 韓 돌풍 AI 피클, 미국서 AI안경 만드려다가 가짜 논란 - 매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ITDYzUkYtbnRBVlNqLU5XcGNmcC1zZWtad3EyOFAwNXRhbGVUY3VnYnlCa0RXcnRMM2xpRnpmLUVVYTV6Tl9WVmZmQVJ1R0lJbGc?oc=5",
-        "pubDate": "Thu, 19 Nov 2026 00:40:10 GMT",
-        "summary": "한국의 한 스타트업이 개발한 AI 기기 관련해 미국 현지에서 제품 진위 여부를 둘러싼 논란이 제기되었다. 관련 제품의 신뢰성과 안전성 검증 문제가 대중의 관심을 받고 있다.",
-        "importance": 3,
-        "aiImpact": 3,
-        "automationPotential": 2,
-        "investmentImpact": 3
-      },
-      {
-        "title": "'AI 부정행위' 논란에 한파까지‥이 시각 고사장 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpbDRLeE1mWWtKOE90Nkw0dzRhVmQ5WVpyb2JkdDFEUXZ0NVQyVW5OUjM4Qi05WEw5Nk9oN2dUUGRUUEVMeG0xelBxdG0wZXN4Nlg5SEJQb250dHF3SmUyYVN1cE1PM1FyWUFDSS0tWDl4a3FhR2xNeENB0gF6QVVfeXFMTVR2SzlBenc5QWd0ekhKUThRakx0WGVlNGJsSG9zZVJVQXNPMGRSeTBYZ0JjNDBsOTd1NUhSRDFMOE9BMl9IZUdnbUFTaUJLQThsdWlTSEtXeGRBbWNiV1RWU1VJcEo5M0htRExzUy1kZFkyUHR5eG5uQWc?oc=5",
-        "pubDate": "Wed, 18 Nov 2026 22:09:59 GMT",
-        "summary": "최근 잇따르는 AI 기기 관련 논란과 한파 속에서 수험생들이 고사장에 입실하는 모습이 포착되었다. 시험 당국의 공정성 유지를 위한 대책 마련이 요구되고 있다.",
-        "importance": 4,
-        "aiImpact": 2,
-        "automationPotential": 1,
-        "investmentImpact": 2
-      },
-      {
-        "title": "가트너 \"2027년 AI 인프라 지출 2조4천억 달러 전망, 전체 AI 지출의 59%\" - 비즈니스포스트",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ydmxneDJPc3o4bk0zeHpPSFltM3BqNzVpeTZ2V1htUlNldll6ZlpjR3ZnMzNwa2RHQzA4ZDFGalNHb3doVERnRzY5cU5IcEFGdFJCNDhGVFhaa0ZQVHRNZUltV0FuUFZlVnRWT2xydXlfb3M?oc=5",
-        "pubDate": "Thu, 19 Nov 2026 02:49:05 GMT",
-        "summary": "가트너는 2027년 전 세계 AI 인프라 지출이 전체 AI 지출의 59%에 달할 것으로 전망했다. 하드웨어 및 기반 시설에 대한 투자가 지속적으로 시장의 주류를 이룰 것으로 보인다.",
-        "importance": 4,
-        "aiImpact": 5,
-        "automationPotential": 3,
-        "investmentImpact": 5
-      },
-      {
-        "title": "초등생 한자리 모여 로봇·AI 체험… 동작구, 내달 5일 경진대회 - 문화일보",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40UV9hb3ozUkhNNE45TFI1R2JKV1J4VVZvcXBsX0UwLXdLVjZxenNBTkRyR2pTOGkwZzR4UW9GamlreHRqOFhyTE5pcS1WVmhn?oc=5",
-        "pubDate": "Thu, 19 Nov 2026 02:40:17 GMT",
-        "summary": "지방자치단체가 초등학생들을 대상으로 로봇과 AI 기술을 체험할 수 있는 경진대회를 개최한다. 미래 세대의 기술 이해도를 높이기 위한 지역 사회의 교육 프로그램이 운영된다.",
-        "importance": 2,
-        "aiImpact": 2,
-        "automationPotential": 1,
-        "investmentImpact": 2
-      },
-      {
-        "title": "\"AI 안경 쓰겠다\" 댓글에 경찰 진위 확인 중...이 시각 경남 - YTN",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBia2c4YXVfRGxMOEYyblJXUnhCQTlJWlBUZEhOa21pS3AtcTZPdlFXcHNPalNCWXNDRmNnMERqTEJPc09NY2g2Sm9sbVppYnZFaGVCWmd5SDBnQ1ZTSWc?oc=5",
-        "pubDate": "Thu, 19 Nov 2026 02:45:00 GMT",
-        "summary": "AI 안경 착용 관련 댓글 및 제보와 관련하여 경찰이 진위 확인에 착수했다. 웨어러블 기기의 부작용 및 공공장소에서의 활용 규제에 대한 조사가 진행 중이다.",
-        "importance": 3,
-        "aiImpact": 3,
-        "automationPotential": 2,
-        "investmentImpact": 2
-      }
-    ],
-    "occupationRisks": [
-      {
-        "occupation": "특수교사",
-        "tasks": [
-          "행정 업무",
-          "반복적 업무 처리"
-        ],
-        "reason": "특수교사의 반복 행정 업무를 경감하는 AI 솔루션이 도입되며 업무 부담이 줄어드는 현장 적용 단계가 확인됨.",
-        "stage": "현장 도입",
-        "evidence": [
-          {
-            "id": "article-20",
-            "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
-            "reportDate": "2026-11-16"
-          }
-        ]
-      },
-      {
-        "occupation": "공무원",
-        "tasks": [
-          "일반 행정 업무",
-          "민원 처리"
-        ],
-        "reason": "네덜란드 등에서 공무원 업무에 AI를 도입하여 행정 효율성과 대체 가능성을 검증하는 실험 단계가 진행 중임.",
-        "stage": "기술 시연",
-        "evidence": [
-          {
-            "id": "article-90",
-            "title": "AI가 공무원을 대체한다면…네덜란드의 실험[딥다이브] - 동아일보",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56RnVJLXNjWVJRbVpULWtuY0R2ZnU0TnI2NFZVVzk3NWdrOEZEMjlpOHpDR3BCWXJLQVBDNVp0VHl6amZyODVMSXkyZzNvX1hYNXFrXzBGT3ZQbkhYOUIwbC1EUHktbE9pTWxWX3ZBRXVSNVR6WUHSAWZBVV95cUxOektsald5VkkxbGpyaVpwMXZXT0N4TFE0SE5ya2txRmNVNjUya0hUWGRXT1FQR0VvRDFlNUZLN1B3ODdNc2dmRmdpOXVLM0ZjMFI4N2xWUzJIc3NGbloxZHlFQ1NPdnc?oc=5",
-            "reportDate": "2026-11-01"
-          }
-        ]
-      }
-    ],
-    "occupationAnalysis": {
-      "startDate": "2026-10-21",
-      "endDate": "2026-11-19",
-      "articleCount": 100,
-      "model": "gemini-3.5-flash-lite",
-      "proposedCount": 2,
-      "acceptedCount": 2
-    },
-    "id": "2026-11-19"
   }
 ]

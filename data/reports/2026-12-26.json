@@ -1,0 +1,137 @@
+{
+  "lastUpdated": "2026-12-26T01:59:03.618Z",
+  "reportDate": "2026. 12. 26.",
+  "summary": "- 인프라 및 생태계 확장: 마이크로1이 토큰 비용 부담을 낮추기 위한 새로운 사업 모델을 선보였으며, 현대차그룹은 13조 원 규모의 피지컬 AI 기지 구축에 본격 착수함.\n\n- 보안 및 해킹 리스크 대두: AI 기반의 모의해킹 도구와 '아르텍스' 등이 사이버 공격에 악용되면서 보안 업계의 위협 대응과 제도적 보완 필요성이 커짐.\n\n- 산업 현장 및 법률 적용: 브라질 보안 시장이 AI 스마트 관제로 진화하고 있으며, 일반 개인이 AI를 활용해 대형 보험사를 상대로 소송에서 승소하는 등 실무적 변화가 나타남.",
+  "summaryScore": 82,
+  "dailyVelocity": 1.2,
+  "velocityReason": "AI 토큰 비용 절감 모델 및 피지컬 AI 인프라 투자 발표로 산업계의 AI 도입이 완만하게 가속화됨.",
+  "cumulativeRiskScore": 57.9,
+  "jobRiskScore": 57.9,
+  "riskScoreBreakdown": [
+    {
+      "event": "마이크로1 토큰 비용 절감 모델 출시",
+      "sign": "+",
+      "impact": 3,
+      "newsIndex": 1
+    },
+    {
+      "event": "AI 기반 보안 위협 및 해킹 도구 확산",
+      "sign": "+",
+      "impact": 4,
+      "newsIndex": null
+    }
+  ],
+  "news": [
+    {
+      "title": "\"AI 토큰값 비싸죠? 돈 안 내도 돼요, 대신\"...美 마이크로1의 승부수 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82RXNoTUtKbGN0OV9fOURWWkFLS3VDb1pXM3pDaDZMNnBRNlBWSGhPRTB2ellheERLaVJXQmxrcXllWnFIR0M0ODBaZG5YOGotNWQyNHFSOGFWN1liQWcxdVcyN0oyT0U1TmfSAW9BVV95cUxNdHpWcjlCWU5OWkVzXzhGSEN6MFZmaEU4VmcxTUJ5LWl1VEgtVkVDNzV5Y242Ym1reHhxaEJmV1ZyMXpzSkRha2lZaDB0MFZXbS11OXJNTUk3Zk5iRS14N1NhR2NLR1pvaDFVdW02S0k?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 20:00:00 GMT",
+      "summary": "마이크로1이 토큰 비용 부담을 낮춘 새로운 요금 모델을 선보이며 시장 공략에 나섰다. AI 활용 장벽을 낮춰 기업과 개발자의 접근성을 높이려는 전략이다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 3,
+      "investmentImpact": 4
+    },
+    {
+      "title": "AI가 바꾼 개발 생태계, 침체 벗어난 PC·콘솔 시장…K-게임 반등 기대 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WkpfSWpDdGNzZ3pmaFEyaUhOS28zcDNXWENGeFlQY3BrT1pHSWlVZ1g1Zkt2Zi1XeUdCRzNCNFduN1BKZ19PeVdIcmU5NXh6UGM5Umdn?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 00:04:37 GMT",
+      "summary": "AI가 개발 생태계 전반에 영향을 미치며 PC 및 콘솔 시장의 K-게임 반등 기대로 이어지고 있다. 기술 혁신이 관련 엔터테인먼트 및 소프트웨어 산업에 활력을 불어넣고 있다.",
+      "importance": 3,
+      "aiImpact": 3,
+      "automationPotential": 3,
+      "investmentImpact": 4
+    },
+    {
+      "title": "찰스 영국왕, 성탄절 연설서 AI 위험 경고하며 '인간애' 강조 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11NWFHTDhoMjNWbF9WNC1oNnR1aWJRMmZ6YjR1S0FfS0MxSGJPa2Q1MEdrN1VXTms5WkdFekl0WU03UDNMRHZYaXpnWmU4MWVmR05UblJYaG1jR3PSAWBBVV95cUxNVXUwREpuaEhxNEhMLW1vR082T2tPLVpOM0QtWm9pRWRwa1kzaEZCeTdlelMzb2wwSkN6bU1yVmRIM1JIaWtWUGEwaVFRTzExNUdSbm84TkUta0lTbUFFMk8?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 01:46:24 GMT",
+      "summary": "찰스 영국왕이 성탄절 연설에서 AI의 잠재적 위험을 경고하며 인간애의 중요성을 강조했다. 기술 발전 속도에 발맞춘 사회적 윤리와 통제의 필요성이 대두된다.",
+      "importance": 4,
+      "aiImpact": 2,
+      "automationPotential": 1,
+      "investmentImpact": 2
+    },
+    {
+      "title": "브라질 보안 시장, 인력 중심 경비에서 AI·스마트 관제로 진화 중 - 보안뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DZjhWMHJ3d1QzeGhpY1VJcDJoNmlzVTlKOEEwbk5RZkEyWG5iX3VYRVgwOF9aWnFqNjB3UDFWeVlNWnpmVzJFUXZjY3I4Zkt2Z2pxX2NvTkljZmVFMGUxVkRjbnNwX2ktMUVJ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 23:30:00 GMT",
+      "summary": "브라질 보안 시장이 기존 인력 중심 경비에서 AI 기반 스마트 관제로 빠르게 진화하고 있다. 물리적 보안 영역에서도 자동화와 지능화가 핵심 트렌드로 자리 잡았다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 4,
+      "investmentImpact": 4
+    },
+    {
+      "title": "글로벌 신평사 피치 “내년 신용시장 대체로 안정적…AI가 최대 변수” - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Jazg0VHM2TjJiZzA0Tl8wVVZZbngwWXZMdmtkLXB6a3QwZWhFbmN4RHJYbFoyNHZ2SlZBVENaVUxJa3ZMeVFCZnJoQUFNZw?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 00:58:08 GMT",
+      "summary": "글로벌 신용평가사 피치가 내년 신용시장의 최대 변수로 AI를 지목하며 안정성과 리스크를 동시에 경고했다. 금융 시장 전반에서 AI가 미치는 파급력이 커지고 있다.",
+      "importance": 4,
+      "aiImpact": 3,
+      "automationPotential": 2,
+      "investmentImpact": 4
+    }
+  ],
+  "occupationRisks": [
+    {
+      "occupation": "변호사",
+      "tasks": [
+        "소송 준비 및 서류 작성",
+        "법률 검토"
+      ],
+      "reason": "일반 개인이 변호사의 조력 없이 AI를 활용해 소송을 준비하여 대형 보험사를 상대로 1심에서 승소한 사례가 확인되어 법률 서비스 실무 영역에서의 대체 가능성이 제기됨.",
+      "stage": "현장 도입",
+      "evidence": [
+        {
+          "id": "article-48",
+          "title": "변호사 없이 AI로 소송 준비…대형 보험사 상대 1심 승소 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FSTZpWjRoLU04UnJXUFkzR2RjTUNUdEQxQlY4eDVrSU12eHJkcVdCWVhxal9sSENQUmdCRW52MGxNdjYzOTBsU19uYzJ4UDNWdEhsdjExSEFDZVHSAWBBVV95cUxOUEJOcGt0QjVMdERjVmpRVzNxY1ljZDF5NVpkcng5em94ajl0UmFvUExhQlB2NTQ1ZndXTW56a0FXRUpyUmtWSVlDQ1ZZNnVsZ00tNHpTYXZkTDdMcmNWUlA?oc=5",
+          "reportDate": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "occupation": "콜센터 상담원",
+      "tasks": [
+        "전화 민원 응대",
+        "고객 상담"
+      ],
+      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 스트레스와 자괴감을 호소하는 등 현장 업무 환경에 직접적인 변화와 압박이 확인됨.",
+      "stage": "현장 도입",
+      "evidence": [
+        {
+          "id": "article-78",
+          "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+          "reportDate": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "occupation": "번역가",
+      "tasks": [
+        "도서 및 문서 번역"
+      ],
+      "reason": "출판사가 AI를 활용해 번역 업무를 처리하고 가짜 번역가 이름을 내세워 유통한 사실이 적발되는 등 번역 업무의 자동화가 광범위하게 이루어지고 있음.",
+      "stage": "현장 도입",
+      "evidence": [
+        {
+          "id": "article-64",
+          "title": "[단독] AI 클릭 몇번에 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdWlOZlRac1pmdjZGUlg1VERxSVE4TUlxQ1dqempqV0Ixdkd4Q3F3MjJkSDdlNElWb2dWTld3QW12cnp0d0ZBUm8xV1JWTGFNZWRPVkN2a1hpVGxOUDRCblFPU2I?oc=5",
+          "reportDate": "2026-12-09"
+        }
+      ]
+    }
+  ],
+  "occupationAnalysis": {
+    "startDate": "2026-11-27",
+    "endDate": "2026-12-26",
+    "articleCount": 100,
+    "model": "gemini-3.5-flash-lite",
+    "proposedCount": 3,
+    "acceptedCount": 3
+  },
+  "id": "2026-12-26"
+}
