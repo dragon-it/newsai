@@ -1,7 +1,89 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T01:59:03.634Z",
+  "updatedAt": "2026-12-27T01:08:36.936Z",
   "reports": [
+    {
+      "lastUpdated": "2026-12-27T01:08:36.890Z",
+      "reportDate": "2026. 12. 27.",
+      "summary": "- 반도체 공급망 및 규제 강화: 미국의 대중국 반도체 수출 통제와 칩 위치 추적 조치가 이어지며 글로벌 하드웨어 공급망과 국내 반도체 산업에 지정학적 리스크가 고조됨.\n\n- 공공 AI 생태계 및 인프라 확충: 정부 주도의 '모두의 AI' 서비스가 본격 도입되고 지역 거점 데이터 센터 착공이 이어지며 대중적 활용과 인프라 구축이 가속화됨.\n\n- AI 보안 위협 및 통제 대두: AI를 악용한 해킹과 모의공격 도구가 확산됨에 따라 사이버 보안 강화 및 방어 체계 구축의 중요성이 부각됨.",
+      "summaryScore": 82,
+      "dailyVelocity": 1.2,
+      "velocityReason": "정부 주도의 대국민 AI 서비스 본격 도입과 반도체 수출 통제 강화로 AI 생태계의 변화와 보안 인프라 점검 압박이 커진 것이 주요 원인임.",
+      "cumulativeRiskScore": 58,
+      "jobRiskScore": 58,
+      "riskScoreBreakdown": [
+        {
+          "event": "미국 대중국 반도체 수출 통제 및 고사 작전",
+          "sign": "+",
+          "impact": 4,
+          "newsIndex": 1
+        },
+        {
+          "event": "정부 주도 대국민 AI 서비스 모두의 AI 전개",
+          "sign": "+",
+          "impact": 3,
+          "newsIndex": 4
+        }
+      ],
+      "occupationRisks": [
+        {
+          "occupation": "상담원",
+          "tasks": [
+            "전화 민원 응대",
+            "고객 문의 처리"
+          ],
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 업무 스트레스와 자괴감을 호소하는 현장의 부작용이 확인되었으나, 인력 대체나 감원이 공식적으로 확정된 단계는 아님.",
+          "stage": "현장 도입",
+          "evidence": [
+            {
+              "id": "article-83",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "occupation": "번역가",
+          "tasks": [
+            "도서 번역",
+            "문헌 외국어 변환"
+          ],
+          "reason": "AI를 활용한 자동 번역 도서 출간 및 가짜 번역가 명의 활용 사례가 적발되면서 번역 업무 영역에서 AI 활용의 투명성과 저작물 검증 문제가 대두됨.",
+          "stage": "고용 영향 확인",
+          "evidence": [
+            {
+              "id": "article-69",
+              "title": "[단독] AI 클릭 몇번에 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 - 한겨레",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdWlOZlRac1pmdjZGUlg1VERxSVE4TUlxQ1dqempqV0Ixdkd4Q3F3MjJkSDdlNElWb2dWTld3QW12cnp0d0ZBUm8xV1JWTGFNZWRPVkN2a1hpVGxOUDRCblFPU2I?oc=5",
+              "reportDate": "2026-12-09"
+            },
+            {
+              "id": "article-70",
+              "title": "‘가짜 번역가’ 글항아리 “AI 번역 안 밝혀 책임 통감…전액 환불” - 한겨레",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5TWdZc2xiLVZjaFlpSXViUDB6NEpaeFMtb1pJZGdsM1o1Nm5VbWcwVkRjYlZTeHpYWnF5YzZZcTBfNkNsSW1LMUZUVEM5SEptNllIR2llNkdwdHd4V09RcjNRaw?oc=5",
+              "reportDate": "2026-12-09"
+            },
+            {
+              "id": "article-71",
+              "title": "AI로 책 번역하고 가짜 번역가까지 내세웠다…출판사 글항아리, 판매 중단·환불 - 중앙일보",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tTThoMkMyNmlqUV8wSkxZNklicnZwT0pNOURqUm1ZTHU2NkhFTVY1VldxM3pDeVFpVzhHRGxPMkZhRUJvdTNsZW9paTZreXFLVGlLY293?oc=5",
+              "reportDate": "2026-12-09"
+            }
+          ]
+        }
+      ],
+      "occupationAnalysis": {
+        "startDate": "2026-11-28",
+        "endDate": "2026-12-27",
+        "articleCount": 100,
+        "model": "gemini-3.5-flash-lite",
+        "proposedCount": 2,
+        "acceptedCount": 2
+      },
+      "id": "2026-12-27",
+      "fileName": "2026-12-27.json"
+    },
     {
       "lastUpdated": "2026-12-26T01:59:03.618Z",
       "reportDate": "2026. 12. 26.",
@@ -5254,12 +5336,14 @@
         "도서 번역 및 텍스트 전환",
         "도서 번역 및 콘텐츠 현지화",
         "문서 번역",
-        "출판물 외국어 번역"
+        "출판물 외국어 번역",
+        "도서 번역",
+        "문헌 외국어 변환"
       ],
-      "reason": "출판사가 AI를 활용해 번역 업무를 처리하고 가짜 번역가 이름을 내세워 유통한 사실이 적발되는 등 번역 업무의 자동화가 광범위하게 이루어지고 있음.",
-      "stage": "현장 도입",
+      "reason": "AI를 활용한 자동 번역 도서 출간 및 가짜 번역가 명의 활용 사례가 적발되면서 번역 업무 영역에서 AI 활용의 투명성과 저작물 검증 문제가 대두됨.",
+      "stage": "고용 영향 확인",
       "firstObserved": "2026-12-09",
-      "lastObserved": "2026-12-26",
+      "lastObserved": "2026-12-27",
       "lastEvidenceDate": "2026-12-09",
       "evidence": [
         {
@@ -5467,6 +5551,35 @@
               "reportDate": "2026-12-09"
             }
           ]
+        },
+        {
+          "date": "2026-12-27",
+          "stage": "고용 영향 확인",
+          "reason": "AI를 활용한 자동 번역 도서 출간 및 가짜 번역가 명의 활용 사례가 적발되면서 번역 업무 영역에서 AI 활용의 투명성과 저작물 검증 문제가 대두됨.",
+          "tasks": [
+            "도서 번역",
+            "문헌 외국어 변환"
+          ],
+          "evidence": [
+            {
+              "id": "article-69",
+              "title": "[단독] AI 클릭 몇번에 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 - 한겨레",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdWlOZlRac1pmdjZGUlg1VERxSVE4TUlxQ1dqempqV0Ixdkd4Q3F3MjJkSDdlNElWb2dWTld3QW12cnp0d0ZBUm8xV1JWTGFNZWRPVkN2a1hpVGxOUDRCblFPU2I?oc=5",
+              "reportDate": "2026-12-09"
+            },
+            {
+              "id": "article-70",
+              "title": "‘가짜 번역가’ 글항아리 “AI 번역 안 밝혀 책임 통감…전액 환불” - 한겨레",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5TWdZc2xiLVZjaFlpSXViUDB6NEpaeFMtb1pJZGdsM1o1Nm5VbWcwVkRjYlZTeHpYWnF5YzZZcTBfNkNsSW1LMUZUVEM5SEptNllIR2llNkdwdHd4V09RcjNRaw?oc=5",
+              "reportDate": "2026-12-09"
+            },
+            {
+              "id": "article-71",
+              "title": "AI로 책 번역하고 가짜 번역가까지 내세웠다…출판사 글항아리, 판매 중단·환불 - 중앙일보",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tTThoMkMyNmlqUV8wSkxZNklicnZwT0pNOURqUm1ZTHU2NkhFTVY1VldxM3pDeVFpVzhHRGxPMkZhRUJvdTNsZW9paTZreXFLVGlLY293?oc=5",
+              "reportDate": "2026-12-09"
+            }
+          ]
         }
       ]
     },
@@ -5505,6 +5618,164 @@
               "title": "軍 AI 참모의 그럴듯한 답…“지휘관이 확신으로 오인할 수도” - 동아일보",
               "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KQU81bkpEWlQ4bDFNUEZER2FZcDhiOThOVW1wVGtuLW5idUs4R1gzTjQtcUN5a3NabDJ2M0dOc2g1Zlp0N2VLM0x0c2pLeHB5a3pJNUNNTGhHTVhLcEV3akU3SE1ncGdwRXFtelZUTDVmQUxNdENmN0xZSV9jUdIBZkFVX3lxTE5WWHBMWE9xTUk1eE5vS2oxeGtNQzhlZ2hMeUVxLUlOTFV5TkdEM19DajZfNkRvd1BaMUZiamJKdHZaWkpFbFVkSXMzckJ1U2F0VEJOaEhSQjNnLUlJSzNGSzBTbjh6QQ?oc=5",
               "reportDate": "2026-12-08"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "상담원",
+      "occupation": "상담원",
+      "tasks": [
+        "전화 민원 응대 및 고객 상담",
+        "전화 민원 응대 및 안내",
+        "전화 민원 응대",
+        "고객 문의 처리",
+        "반복적인 고객 문의 처리"
+      ],
+      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 업무 스트레스와 자괴감을 호소하는 현장의 부작용이 확인되었으나, 인력 대체나 감원이 공식적으로 확정된 단계는 아님.",
+      "stage": "현장 도입",
+      "firstObserved": "2026-12-08",
+      "lastObserved": "2026-12-27",
+      "lastEvidenceDate": "2026-12-07",
+      "evidence": [
+        {
+          "id": "article-10",
+          "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+          "reportDate": "2026-12-07"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "stage": "현장 도입",
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 부작용과 고용 환경 변화가 확인됨.",
+          "tasks": [
+            "전화 민원 응대 및 고객 상담"
+          ],
+          "evidence": [
+            {
+              "id": "article-10",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "stage": "현장 도입",
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 스트레스와 자괴감을 호소하는 등 업무 환경 변화와 대체 압력이 확인됨.",
+          "tasks": [
+            "전화 민원 응대 및 안내"
+          ],
+          "evidence": [
+            {
+              "id": "article-43",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "stage": "현장 도입",
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 현장 부작용이 노출되어 고용 안정성과 직무 환경에 영향이 확인됨.",
+          "tasks": [
+            "전화 민원 응대",
+            "고객 문의 처리"
+          ],
+          "evidence": [
+            {
+              "id": "article-48",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "stage": "현장 도입",
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 대체 압박과 스트레스를 겪고 있으나, 복잡한 감정적 교류와 돌발 상황 처리를 위해 여전히 인간의 검토와 개입이 필요할 수 있습니다.",
+          "tasks": [
+            "전화 민원 응대"
+          ],
+          "evidence": [
+            {
+              "id": "article-53",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "stage": "고용 영향 확인",
+          "reason": "AI 비서가 전화 민원 업무에 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 고용 환경 및 업무 수행 방식에 직접적인 압박이 확인됨.",
+          "tasks": [
+            "전화 민원 응대",
+            "고객 문의 처리"
+          ],
+          "evidence": [
+            {
+              "id": "article-58",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "stage": "현장 도입",
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 업무 환경 변화와 부작용이 노출됨.",
+          "tasks": [
+            "전화 민원 응대"
+          ],
+          "evidence": [
+            {
+              "id": "article-63",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "stage": "현장 도입",
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 부작용이 노출되어 업무 환경에 직접적인 압박이 확인됨.",
+          "tasks": [
+            "전화 민원 응대",
+            "반복적인 고객 문의 처리"
+          ],
+          "evidence": [
+            {
+              "id": "article-68",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "stage": "현장 도입",
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 업무 스트레스와 자괴감을 호소하는 현장의 부작용이 확인되었으나, 인력 대체나 감원이 공식적으로 확정된 단계는 아님.",
+          "tasks": [
+            "전화 민원 응대",
+            "고객 문의 처리"
+          ],
+          "evidence": [
+            {
+              "id": "article-83",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
             }
           ]
         }
@@ -5629,147 +5900,6 @@
           "evidence": [
             {
               "id": "article-78",
-              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
-              "reportDate": "2026-12-07"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "상담원",
-      "occupation": "상담원",
-      "tasks": [
-        "전화 민원 응대 및 고객 상담",
-        "전화 민원 응대 및 안내",
-        "전화 민원 응대",
-        "고객 문의 처리",
-        "반복적인 고객 문의 처리"
-      ],
-      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 부작용이 노출되어 업무 환경에 직접적인 압박이 확인됨.",
-      "stage": "현장 도입",
-      "firstObserved": "2026-12-08",
-      "lastObserved": "2026-12-24",
-      "lastEvidenceDate": "2026-12-07",
-      "evidence": [
-        {
-          "id": "article-10",
-          "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
-          "reportDate": "2026-12-07"
-        }
-      ],
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "stage": "현장 도입",
-          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 부작용과 고용 환경 변화가 확인됨.",
-          "tasks": [
-            "전화 민원 응대 및 고객 상담"
-          ],
-          "evidence": [
-            {
-              "id": "article-10",
-              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
-              "reportDate": "2026-12-07"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-18",
-          "stage": "현장 도입",
-          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 스트레스와 자괴감을 호소하는 등 업무 환경 변화와 대체 압력이 확인됨.",
-          "tasks": [
-            "전화 민원 응대 및 안내"
-          ],
-          "evidence": [
-            {
-              "id": "article-43",
-              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
-              "reportDate": "2026-12-07"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "stage": "현장 도입",
-          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 현장 부작용이 노출되어 고용 안정성과 직무 환경에 영향이 확인됨.",
-          "tasks": [
-            "전화 민원 응대",
-            "고객 문의 처리"
-          ],
-          "evidence": [
-            {
-              "id": "article-48",
-              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
-              "reportDate": "2026-12-07"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "stage": "현장 도입",
-          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 대체 압박과 스트레스를 겪고 있으나, 복잡한 감정적 교류와 돌발 상황 처리를 위해 여전히 인간의 검토와 개입이 필요할 수 있습니다.",
-          "tasks": [
-            "전화 민원 응대"
-          ],
-          "evidence": [
-            {
-              "id": "article-53",
-              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
-              "reportDate": "2026-12-07"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-21",
-          "stage": "고용 영향 확인",
-          "reason": "AI 비서가 전화 민원 업무에 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 고용 환경 및 업무 수행 방식에 직접적인 압박이 확인됨.",
-          "tasks": [
-            "전화 민원 응대",
-            "고객 문의 처리"
-          ],
-          "evidence": [
-            {
-              "id": "article-58",
-              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
-              "reportDate": "2026-12-07"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-22",
-          "stage": "현장 도입",
-          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 업무 환경 변화와 부작용이 노출됨.",
-          "tasks": [
-            "전화 민원 응대"
-          ],
-          "evidence": [
-            {
-              "id": "article-63",
-              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
-              "reportDate": "2026-12-07"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-24",
-          "stage": "현장 도입",
-          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 부작용이 노출되어 업무 환경에 직접적인 압박이 확인됨.",
-          "tasks": [
-            "전화 민원 응대",
-            "반복적인 고객 문의 처리"
-          ],
-          "evidence": [
-            {
-              "id": "article-68",
               "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
               "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
               "reportDate": "2026-12-07"
