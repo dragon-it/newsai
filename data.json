@@ -1,5 +1,137 @@
 [
   {
+    "lastUpdated": "2026-12-27T01:08:36.890Z",
+    "reportDate": "2026. 12. 27.",
+    "summary": "- 반도체 공급망 및 규제 강화: 미국의 대중국 반도체 수출 통제와 칩 위치 추적 조치가 이어지며 글로벌 하드웨어 공급망과 국내 반도체 산업에 지정학적 리스크가 고조됨.\n\n- 공공 AI 생태계 및 인프라 확충: 정부 주도의 '모두의 AI' 서비스가 본격 도입되고 지역 거점 데이터 센터 착공이 이어지며 대중적 활용과 인프라 구축이 가속화됨.\n\n- AI 보안 위협 및 통제 대두: AI를 악용한 해킹과 모의공격 도구가 확산됨에 따라 사이버 보안 강화 및 방어 체계 구축의 중요성이 부각됨.",
+    "summaryScore": 82,
+    "dailyVelocity": 1.2,
+    "velocityReason": "정부 주도의 대국민 AI 서비스 본격 도입과 반도체 수출 통제 강화로 AI 생태계의 변화와 보안 인프라 점검 압박이 커진 것이 주요 원인임.",
+    "cumulativeRiskScore": 58,
+    "jobRiskScore": 58,
+    "riskScoreBreakdown": [
+      {
+        "event": "미국 대중국 반도체 수출 통제 및 고사 작전",
+        "sign": "+",
+        "impact": 4,
+        "newsIndex": 1
+      },
+      {
+        "event": "정부 주도 대국민 AI 서비스 모두의 AI 전개",
+        "sign": "+",
+        "impact": 3,
+        "newsIndex": 4
+      }
+    ],
+    "news": [
+      {
+        "title": "中 추격에 좁혀진 AI 격차…美 반도체 수출 규제로 반전하나 - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YNjZkZExpY2o5eV9JUWZvemJuMy15QjhrWlFaYU5CX0FUSjNhU2VTY1Q0c3NxVUNKQUhicXlFSFJQXzd5MThodnhTbWdrLXZUME1pcnh1cGUtc2tXU00yMHEwY2o1NVJlWERGa0hUWXI?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 06:31:53 GMT",
+        "summary": "미국의 대중국 반도체 수출 규제가 심화되면서 미중 간 AI 기술 격차와 글로벌 반도체 공급망 변화에 대한 업계의 촉각이곤두서고 있다. 한국 반도체 산업 역시 지정학적 리스크와 규제 영향을 면밀히 주시하는 상황이다.",
+        "importance": 4,
+        "aiImpact": 3,
+        "automationPotential": 2,
+        "investmentImpact": 4
+      },
+      {
+        "title": "\"美 칩수출통제법, 中과의 AI 기술 격차 2개월 더 벌릴 것\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NbG41VFV1T1ptemtGZF9OZDhoWGFSUkg0LXpEU0hmTUh3Y2pnQjVYTHRTdEstMXR3aUNCenNmLXFEc184ZkdtQURwNGlMR3ZJVmVkLWliZGJmNlXSAWBBVV95cUxObTZIbWZZaXZJM0N4MGVHRExLSEZGb2dpWGVTS09yeHhaMHcxalB3SEI1Q1draEYzSWE3aWRYQnFqV0l4Rk5YRm5yeklzdVBncTlNRHJ1LThIZ1A4Tjh4T0M?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 20:41:21 GMT",
+        "summary": "미국의 강화된 칩 수출 통제법이 중국과의 AI 기술 격차를 일정 기간 추가로 벌릴 수 있다는 분석이 제기되었다. 글로벌 반도체 장비 및 하드웨어 시장 전반에 직접적인 파장이 예상된다.",
+        "importance": 4,
+        "aiImpact": 3,
+        "automationPotential": 1,
+        "investmentImpact": 4
+      },
+      {
+        "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각 - 지디넷코리아",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wbnBNU0pMQjdGQzRJMDBOZ3ZFSHMyS1o2ZGswWlNoUloxd1RrUTFROGljNUFodUJmLVNCeDBJOHBLMDlITU9iVDB6eUowOWNobUhBTWpB?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 00:31:58 GMT",
+        "summary": "엔비디아의 GPU 임대 전략과 미국의 수출 통제 기조가 맞물리면서 국내 AI 업계가 긴장하고 있다. 하드웨어 수급과 인프라 확보 전략에 대한 다각도의 대응이 요구되고 있다.",
+        "importance": 4,
+        "aiImpact": 4,
+        "automationPotential": 2,
+        "investmentImpact": 4
+      },
+      {
+        "title": "李 대통령 “AI 활용 못하면 생존 어려워…국민 AI 역량 강화는 국가 책임” - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5XNWMxMmRNZFJzLVBPRDducVJReVlSNU1lZTB3TEdVQm04UVc3V3VwZmJCbHZyX0VYT0VPUU9USEIyS2c4cEtNZ21ZaWtLUQ?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 01:53:28 GMT",
+        "summary": "대통령이 AI 활용 능력의 중요성을 강조하며 국민 AI 역량 강화를 국가의 책임으로 규정했다. 공공 부문 전반에서 AI 교육과 인프라 보급을 적극적으로 추진하겠다는 방침이다.",
+        "importance": 4,
+        "aiImpact": 3,
+        "automationPotential": 3,
+        "investmentImpact": 3
+      },
+      {
+        "title": "이 대통령 \"AI는 생존 도구‥교육 성과 비례해 학습비 지급 구상\" - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMWVJ4TEw1V3NiSFFEaVByVTBQWHhsUUtzazhqQXE2YTJhQXNkbVRMMGZPV3Naa0ZibWVyOWVpQzBDQ0ppSWpJLWFzTEE4bXZrMjVheGNWY1E1b2ZNSC1vczkxNFUyckV2R25UVm9wbE9UeHI4TkR0SmFB0gF6QVVfeXFMTmhhYzhxOWNTVjIzWU5Ucms5dkwwajV0MXlwRFVQZEZpOWgtODdWVnlNTGw3bF82ZWlTYTUtbzNRZFV3QWp3TFhqTlNLQ3NYTDZOYUsxd285Z2NRWG1fWnU1VWpkaXlZeVJheVVSWFZzZnlsbFU5RHJzTXc?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 02:40:44 GMT",
+        "summary": "정부가 AI를 생존 도구로 규정하고 교육 성과에 비례한 학습비 지원 구상을 밝혔다. 대국민 AI 활용도를 높이기 위한 정책적 지원이 본격화될 전망이다.",
+        "importance": 4,
+        "aiImpact": 3,
+        "automationPotential": 3,
+        "investmentImpact": 3
+      }
+    ],
+    "occupationRisks": [
+      {
+        "occupation": "상담원",
+        "tasks": [
+          "전화 민원 응대",
+          "고객 문의 처리"
+        ],
+        "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 업무 스트레스와 자괴감을 호소하는 현장의 부작용이 확인되었으나, 인력 대체나 감원이 공식적으로 확정된 단계는 아님.",
+        "stage": "현장 도입",
+        "evidence": [
+          {
+            "id": "article-83",
+            "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+            "reportDate": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "occupation": "번역가",
+        "tasks": [
+          "도서 번역",
+          "문헌 외국어 변환"
+        ],
+        "reason": "AI를 활용한 자동 번역 도서 출간 및 가짜 번역가 명의 활용 사례가 적발되면서 번역 업무 영역에서 AI 활용의 투명성과 저작물 검증 문제가 대두됨.",
+        "stage": "고용 영향 확인",
+        "evidence": [
+          {
+            "id": "article-69",
+            "title": "[단독] AI 클릭 몇번에 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdWlOZlRac1pmdjZGUlg1VERxSVE4TUlxQ1dqempqV0Ixdkd4Q3F3MjJkSDdlNElWb2dWTld3QW12cnp0d0ZBUm8xV1JWTGFNZWRPVkN2a1hpVGxOUDRCblFPU2I?oc=5",
+            "reportDate": "2026-12-09"
+          },
+          {
+            "id": "article-70",
+            "title": "‘가짜 번역가’ 글항아리 “AI 번역 안 밝혀 책임 통감…전액 환불” - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5TWdZc2xiLVZjaFlpSXViUDB6NEpaeFMtb1pJZGdsM1o1Nm5VbWcwVkRjYlZTeHpYWnF5YzZZcTBfNkNsSW1LMUZUVEM5SEptNllIR2llNkdwdHd4V09RcjNRaw?oc=5",
+            "reportDate": "2026-12-09"
+          },
+          {
+            "id": "article-71",
+            "title": "AI로 책 번역하고 가짜 번역가까지 내세웠다…출판사 글항아리, 판매 중단·환불 - 중앙일보",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tTThoMkMyNmlqUV8wSkxZNklicnZwT0pNOURqUm1ZTHU2NkhFTVY1VldxM3pDeVFpVzhHRGxPMkZhRUJvdTNsZW9paTZreXFLVGlLY293?oc=5",
+            "reportDate": "2026-12-09"
+          }
+        ]
+      }
+    ],
+    "occupationAnalysis": {
+      "startDate": "2026-11-28",
+      "endDate": "2026-12-27",
+      "articleCount": 100,
+      "model": "gemini-3.5-flash-lite",
+      "proposedCount": 2,
+      "acceptedCount": 2
+    }
+  },
+  {
     "lastUpdated": "2026-12-26T01:59:03.618Z",
     "reportDate": "2026. 12. 26.",
     "summary": "- 인프라 및 생태계 확장: 마이크로1이 토큰 비용 부담을 낮추기 위한 새로운 사업 모델을 선보였으며, 현대차그룹은 13조 원 규모의 피지컬 AI 기지 구축에 본격 착수함.\n\n- 보안 및 해킹 리스크 대두: AI 기반의 모의해킹 도구와 '아르텍스' 등이 사이버 공격에 악용되면서 보안 업계의 위협 대응과 제도적 보완 필요성이 커짐.\n\n- 산업 현장 및 법률 적용: 브라질 보안 시장이 AI 스마트 관제로 진화하고 있으며, 일반 개인이 AI를 활용해 대형 보험사를 상대로 소송에서 승소하는 등 실무적 변화가 나타남.",
@@ -133,7 +265,8 @@
       "model": "gemini-3.5-flash-lite",
       "proposedCount": 3,
       "acceptedCount": 3
-    }
+    },
+    "id": "2026-12-26"
   },
   {
     "lastUpdated": "2026-12-25T02:04:34.838Z",
@@ -3463,143 +3596,5 @@
       "acceptedCount": 1
     },
     "id": "2026-11-21"
-  },
-  {
-    "lastUpdated": "2026-11-20T02:47:44.811Z",
-    "reportDate": "2026. 11. 20.",
-    "summary": "- 인프라 투자 및 생태계 확장: 앤스로픽의 상장 추진과 대규모 인프라 지출 전망이 이어지는 가운데, 글로벌 빅테크 기업들의 데이터센터 및 AI 칩셋 확보 경쟁이 지속됨.\n\n- 기술 성능 검증 및 공공 현장 적용: 생성형 AI가 수능 시험에서 만점을 기록하는 등 고난도 문제 해결 능력을 입증했고, 농업 및 로봇 수확 등 산업 현장 자동화가 진전됨.\n\n- 웨어러블 기기와 보안 위협: AI 안경을 활용한 자격시험 부정행위 논란이 확산되면서 국가 시험 관리 제도의 보안 강화를 위한 대책 마련이 본격화됨.",
-    "summaryScore": 84,
-    "dailyVelocity": 1.2,
-    "velocityReason": "오픈AI 및 주요 빅테크의 에이전트 서비스 확대와 고도화된 AI 모델의 실무 역량 입증 소식이 일자리 자동화 압력을 완만하게 가속시킴.",
-    "cumulativeRiskScore": 54.3,
-    "jobRiskScore": 54.3,
-    "riskScoreBreakdown": [
-      {
-        "event": "앤스로픽 상장 및 대규모 자본 유치",
-        "sign": "+",
-        "impact": 4,
-        "newsIndex": 1
-      },
-      {
-        "event": "AI 수능 시험 만점 및 공공 시험 보안 위협",
-        "sign": "+",
-        "impact": 3,
-        "newsIndex": 4
-      }
-    ],
-    "news": [
-      {
-        "title": "창업 5년새 기업가치 2000조원... 앤스로픽 상장, AI 불씨 살릴까 - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGZzWVVseG4yaDc2Y2VuSW9qeUp6MUN3Ymt6YTRNb0xXaHRNYWJNRTlBQWFYT2F1VS1BelR6XzhzU3c0LWY0ZUFkanRMR1QyUGREdTRLRTdWRDZSRTg1TWoxTDBvMEc5RWYyUFRtc3NZclBCQnpfMk9GYnVTeWpicjgxTGtOV2V1?oc=5",
-        "pubDate": "Thu, 19 Nov 2026 14:52:00 GMT",
-        "summary": "창업 후 빠르게 성장한 앤스로픽의 상장 추진이 AI 생태계의 투자 열기와 불씨를 다시 지필 수 있을지 주목받고 있다. 대규모 자본 유치가 시장 전반의 밸류에이션에 미칠 영향에 관심이 쏠린다.",
-        "importance": 5,
-        "aiImpact": 4,
-        "automationPotential": 3,
-        "investmentImpact": 5
-      },
-      {
-        "title": "아모데이 \"AI 개발 속도 조절…사업·정치적 압력에 굴복 안 해\" - AI타임스",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4cVpoOWxlYlRTTnlDT3NWNlNrOFVJWkc0UWlhWUY1b21MQWtUZmZzUXlvYzRVMUxiSWZEam90SEZNMmoySEhhb1RsQ1NsVFd5SkxSdzJETDJJWGl6ZDBXS3VMRHoxUU9tWmc?oc=5",
-        "pubDate": "Thu, 19 Nov 2026 22:00:23 GMT",
-        "summary": "앤스로픽의 CEO가 사업적, 정치적 압력에 굴복하지 않고 AI 개발 속도를 유지하겠다는 입장을 밝혔다. 외부의 우려에도 불구하고 독자적인 기술 개발 노선을 고수하겠다는 의지를 보였다.",
-        "importance": 4,
-        "aiImpact": 4,
-        "automationPotential": 2,
-        "investmentImpact": 4
-      },
-      {
-        "title": "앤트로픽 상장 날 곳곳에서 ’AI 중단’ 목소리…“우리 목숨 위협“ - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yZWtKMHprWnhqZmpwLURnUmZBbWx5ejlnSHVKZ2tDZEI2SG9xb055VTVhTUNKcGh6ZVBRS1BfdV9hREdnQlF0NU9hUmhoN0VBX3RJVlFub1B2MXI1VlA1OG5NVW44YjQ?oc=5",
-        "pubDate": "Fri, 20 Nov 2026 02:34:00 GMT",
-        "summary": "앤트로픽의 상장 시점에 맞춰 AI 기술 발전의 위험성을 경고하고 개발 중단을 촉구하는 목소리가 터져 나왔다. 기술의 급격한 확산이 인간의 생존을 위협할 수 있다는 우려가 제기되고 있다.",
-        "importance": 4,
-        "aiImpact": 3,
-        "automationPotential": 2,
-        "investmentImpact": 3
-      },
-      {
-        "title": "\"이게 오늘 수능 국어야, 풀어봐\" 시켰더니…AI, 2분 만에 100점 - JTBC",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15dUtQMW5LOEFHMFBqU0F2N05ZUVlKQUpwMW9JMW0ySE1EYjhzNW1LdHh3XzQ3TXdSR082ZzBCb1hzNGVZSWNpY0FCVnZOMkg3b05iXw?oc=5",
-        "pubDate": "Thu, 19 Nov 2026 03:54:00 GMT",
-        "summary": "최신 AI 모델에 수능 국어 문제를 풀게 한 결과 단 2분 만에 100점을 기록하며 뛰어난 추론 능력을 입증했다. 언어 이해와 논리적 분석 영역에서 인간 수준을 뛰어넘는 성능이 확인되었다.",
-        "importance": 5,
-        "aiImpact": 5,
-        "automationPotential": 4,
-        "investmentImpact": 3
-      },
-      {
-        "title": "AI 로봇이 참외·딸기 수확…경북도 농업연구 153개 과제 수행 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0NDdoMnA1Wk45Mnk1MFppLUh0ZkJ1UVdXbWVPRUdGeWZyTXFuNHZUVDE1QXpaSkdwdzVvbWNPVlFyV0RSNmlBdlRIWGRWSEFoMGVTU2FjQ0wzQUHSAWBBVV95cUxQTUdINVBCeVhDeURhLXFlX2FicGF4OGU1d1MzVUdFUHpMT3RweVY4d01uTjRGYkhrYm80aWZOR28yd2trYjJZbVh0Tm5qdlFVLXZQT3B4UF82N0liVzdQT0Q?oc=5",
-        "pubDate": "Fri, 20 Nov 2026 02:28:55 GMT",
-        "summary": "경북도가 참외와 딸기 수확 등 농업 현장에 AI 로봇을 투입하여 다양한 연구 과제를 수행하고 있다. 농촌 고령화에 따른 인력 부족 문제를 해결하기 위한 자동화 기술 도입이 활발하다.",
-        "importance": 4,
-        "aiImpact": 4,
-        "automationPotential": 4,
-        "investmentImpact": 3
-      }
-    ],
-    "occupationRisks": [
-      {
-        "occupation": "농부",
-        "tasks": [
-          "참외 수확",
-          "딸기 수확"
-        ],
-        "reason": "AI 로봇이 농작물 수확 작업을 수행하는 현장 도입 단계이나, 농업 환경의 다양성과 예외 상황 대처를 위해 인간의 최종 검토 및 관리가 여전히 요구되는 불확실성이 존재합니다.",
-        "stage": "현장 도입",
-        "evidence": [
-          {
-            "id": "article-5",
-            "title": "AI 로봇이 참외·딸기 수확…경북도 농업연구 153개 과제 수행 - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0NDdoMnA1Wk45Mnk1MFppLUh0ZkJ1UVdXbWVPRUdGeWZyTXFuNHZUVDE1QXpaSkdwdzVvbWNPVlFyV0RSNmlBdlRIWGRWSEFoMGVTU2FjQ0wzQUHSAWBBVV95cUxQTUdINVBCeVhDeURhLXFlX2FicGF4OGU1d1MzVUdFUHpMT3RweVY4d01uTjRGYkhrYm80aWZOR28yd2trYjJZbVh0Tm5qdlFVLXZQT3B4UF82N0liVzdQT0Q?oc=5",
-            "reportDate": "2026-11-20"
-          }
-        ]
-      },
-      {
-        "occupation": "공무원",
-        "tasks": [
-          "행정 업무",
-          "일반 민원 및 행정 처리"
-        ],
-        "reason": "네덜란드 등에서 공무원 업무에 AI를 도입하여 행정 효율성을 검증하는 실험이 진행되고 있으나, 정책 판단과 복잡한 민원 조율 과정에서 인간의 검토와 책임이 반드시 필요합니다.",
-        "stage": "기술 시연",
-        "evidence": [
-          {
-            "id": "article-95",
-            "title": "AI가 공무원을 대체한다면…네덜란드의 실험[딥다이브] - 동아일보",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56RnVJLXNjWVJRbVpULWtuY0R2ZnU0TnI2NFZVVzk3NWdrOEZEMjlpOHpDR3BCWXJLQVBDNVp0VHl6amZyODVMSXkyZzNvX1hYNXFrXzBGT3ZQbkhYOUIwbC1EUHktbE9pTWxWX3ZBRXVSNVR6WUHSAWZBVV95cUxOektsald5VkkxbGpyaVpwMXZXT0N4TFE0SE5ya2txRmNVNjUya0hUWGRXT1FQR0VvRDFlNUZLN1B3ODdNc2dmRmdpOXVLM0ZjMFI4N2xWUzJIc3NGbloxZHlFQ1NPdnc?oc=5",
-            "reportDate": "2026-11-01"
-          }
-        ]
-      },
-      {
-        "occupation": "특수교사",
-        "tasks": [
-          "행정 업무",
-          "반복 업무"
-        ],
-        "reason": "특수교사의 반복 행정 업무를 경감하는 AI 솔루션이 도입되고 있으나, 학생 개개인에 대한 맞춤형 교육과 돌봄의 본질적 영역은 인간 교사의 면밀한 검토가 필수적입니다.",
-        "stage": "현장 도입",
-        "evidence": [
-          {
-            "id": "article-25",
-            "title": "특수교사 업무 줄이는 AI ‘사회혁신’ 대상 - 서울신문",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mY0RMNG1ZQThaMjFNbUhyUzNRM25OWHNoT3VJdXF3ZU93b1Yzb1JJaU1sWC1hc1gxVmhEeVBTS1FuMWJfZEpWaVVzT0VlaWxuRnhWQzJDa1Z0SGdyWWdPempVeDF5OVBQVDdlbG42UQ?oc=5",
-            "reportDate": "2026-11-16"
-          }
-        ]
-      }
-    ],
-    "occupationAnalysis": {
-      "startDate": "2026-10-22",
-      "endDate": "2026-11-20",
-      "articleCount": 100,
-      "model": "gemini-3.5-flash-lite",
-      "proposedCount": 3,
-      "acceptedCount": 3
-    },
-    "id": "2026-11-20"
   }
 ]
