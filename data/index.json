@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T01:08:36.936Z",
+  "updatedAt": "2026-12-28T01:54:11.998Z",
   "reports": [
+    {
+      "lastUpdated": "2026-12-28T01:54:11.950Z",
+      "reportDate": "2026. 12. 28.",
+      "summary": "- 에이전트 및 마케팅 동향: 캐릭터를 앞세운 AI 에이전트가 등장하여 사용자 불안감을 달래는 마케팅이 시행되는 한편, 에이전트들의 기이한 결혼식 등 이색적인 사례도 주목받고 있음.\n\n- AI 대부의 위험 경고: 제프리 힌턴 교수가 내년 AI판 체르노빌 사고와 같은 대재앙이 일어날 수 있다고 경고하며 안전 관리의 시급성을 강조함.",
+      "summaryScore": 84,
+      "dailyVelocity": 1.2,
+      "velocityReason": "오픈AI의 에이전트 관련 이색 소식 및 AI 대부의 강력한 위험 경고가 동시에 발표되며 업계의 긴장감이 고조됨.",
+      "cumulativeRiskScore": 58.1,
+      "jobRiskScore": 58.1,
+      "riskScoreBreakdown": [
+        {
+          "event": "오픈AI 에이전트 관련 이색 사례 및 마케팅 동향",
+          "sign": "+",
+          "impact": 3,
+          "newsIndex": 1
+        },
+        {
+          "event": "제프리 힌턴 교수의 AI 대재앙 경고",
+          "sign": "+",
+          "impact": 4,
+          "newsIndex": 3
+        }
+      ],
+      "occupationRisks": [
+        {
+          "occupation": "상담원",
+          "tasks": [
+            "전화 민원 응대"
+          ],
+          "reason": "AI 비서가 전화 민원 업무에 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하고 있다는 현장 부작용이 확인됨.",
+          "stage": "고용 영향 확인",
+          "evidence": [
+            {
+              "id": "article-88",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        }
+      ],
+      "occupationAnalysis": {
+        "startDate": "2026-11-29",
+        "endDate": "2026-12-28",
+        "articleCount": 100,
+        "model": "gemini-3.5-flash-lite",
+        "proposedCount": 1,
+        "acceptedCount": 1
+      },
+      "id": "2026-12-28",
+      "fileName": "2026-12-28.json"
+    },
     {
       "lastUpdated": "2026-12-27T01:08:36.890Z",
       "reportDate": "2026. 12. 27.",
@@ -5633,10 +5685,10 @@
         "고객 문의 처리",
         "반복적인 고객 문의 처리"
       ],
-      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 업무 스트레스와 자괴감을 호소하는 현장의 부작용이 확인되었으나, 인력 대체나 감원이 공식적으로 확정된 단계는 아님.",
-      "stage": "현장 도입",
+      "reason": "AI 비서가 전화 민원 업무에 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하고 있다는 현장 부작용이 확인됨.",
+      "stage": "고용 영향 확인",
       "firstObserved": "2026-12-08",
-      "lastObserved": "2026-12-27",
+      "lastObserved": "2026-12-28",
       "lastEvidenceDate": "2026-12-07",
       "evidence": [
         {
@@ -5773,6 +5825,22 @@
           "evidence": [
             {
               "id": "article-83",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "stage": "고용 영향 확인",
+          "reason": "AI 비서가 전화 민원 업무에 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하고 있다는 현장 부작용이 확인됨.",
+          "tasks": [
+            "전화 민원 응대"
+          ],
+          "evidence": [
+            {
+              "id": "article-88",
               "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
               "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
               "reportDate": "2026-12-07"
