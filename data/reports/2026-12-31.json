@@ -1,0 +1,110 @@
+{
+  "lastUpdated": "2026-12-31T02:05:57.542Z",
+  "reportDate": "2026. 12. 31.",
+  "summary": "- 인프라 및 생태계 확장: 국내외 대규모 AI 투자와 데이터센터 구축이 활발하게 진행되는 가운데 비용 효율적인 경량 모델과 에이전트 서비스가 속속 등장함.\n\n- 반도체 및 보안 리스크: 미국 주도의 반도체 수출 통제와 해킹 사고, 암호체계 취약점 발견 등 글로벌 인프라 보안과 지정학적 리스크가 고조됨.\n\n- 산업 현장 및 사회적 영향: 공공 AI 서비스의 성능 논란과 함께 교육, 의료, 법률 등 다양한 영역에서 AI 활용에 따른 부작용과 제도적 대응 방안이 논의됨.",
+  "summaryScore": 88,
+  "dailyVelocity": 1.2,
+  "velocityReason": "구글의 제미나이 코드 유출과 경량 코딩 모델 공개, 그리고 에이전트 서비스 확산 소식이 개발 직무 자동화 압력을 완만하게 가속시킴.",
+  "cumulativeRiskScore": 58.2,
+  "jobRiskScore": 58.2,
+  "riskScoreBreakdown": [
+    {
+      "event": "구글 제미나이 코드 유출",
+      "sign": "+",
+      "impact": 4,
+      "newsIndex": 2
+    },
+    {
+      "event": "구글 제미나이 헬륨 공개",
+      "sign": "+",
+      "impact": 3,
+      "newsIndex": 42
+    },
+    {
+      "event": "AI 보안 위협 및 해킹 증가",
+      "sign": "+",
+      "impact": 3,
+      "newsIndex": 24
+    }
+  ],
+  "news": [
+    {
+      "title": "수조 들인 구글 AI ‘설계도’... 해커가 탈취, 中·러로 가나 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ1ZzMm1rbkNpTWE2V0lGaUdvUmI4VDhoM2taZFBabmt6YXluWVowUWlOZzBwUE84QjJ3NVBROFF1SGstQnNKUGVzTGVxNDRyUjlZa1RDWDVDTzBzYnNSZFZDNlRpLUVFbk1BZnhLclgtTnF0WjNLR21VcW9LdjVzMGNnTQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 15:57:00 GMT",
+      "summary": "구글의 핵심 AI 설계도가 해커에게 탈취되어 해외로 유출될 정황이 포착되며 보안 비상이 걸렸다. 첨단 기술의 기밀 보호와 사이버 보안 대책의 시급성이 대두되고 있다.",
+      "importance": 5,
+      "aiImpact": 4,
+      "automationPotential": 2,
+      "investmentImpact": 4
+    },
+    {
+      "title": "구글, 해킹으로 '제미나이4' 코드 유출…비공개 AI도 피해 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YVjB3ZVpSbWtfaXJieDRNUmZDSEV3bDhpSEktVUtoVG9faGxlVVg2UEVYQTlOSDJzTGlWd3VVRGdVSm9YejMyY1ppZWlydHJXVExhSEpR?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 00:33:19 GMT",
+      "summary": "구글의 '제미나이4' 코드가 해킹으로 인해 유출되면서 비공개 AI 모델들의 보안도 큰 피해를 입었다. 글로벌 빅테크의 핵심 자산 관리 체계에 심각한 결점이 드러났다.",
+      "importance": 5,
+      "aiImpact": 5,
+      "automationPotential": 2,
+      "investmentImpact": 4
+    },
+    {
+      "title": "AI가 위협하자 AI 보안업체로 돈 몰려…루브릭·센티넬원 급등 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10VFBkS1FUdVJHekpQTnpGZ0Z6TG90Z3ZXTjBHNmVLd0N4dGltVTlaYWt5UUVELWtHTjFpTWxiaHRhcUYxVGhkVW4tY3h6RVFSMVN0NWp2aXRsQQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 01:21:30 GMT",
+      "summary": "AI 관련 보안 위협이 거세짐에 따라 루브릭과 센티넬원 등 주요 AI 보안업체들의 주가가 급등했다. 시장에서 사이버 보안 인프라 투자 수요가 폭발적으로 증가하고 있다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 2,
+      "investmentImpact": 5
+    },
+    {
+      "title": "민관 9조원 이상 투입 세계 최상위AI 개발…내년 합작기업 출범 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1b1lRSU9Ia1FYUmxiWnN5amxEa29KOG9BSjFLMWFoellNUE9wWEhxTWw2ZDh3QUhyOG1rWHA3bHJKUjlMTERKRkdVb1RrN0lSV3RIN015NE5HN0nSAWBBVV95cUxPcUhKU0pyWVJMU2lwdG1BMk9YaEs5VUxfcW0tWlRwWVE2WXBNVEh4QVJoeXlXU0NvVi1XbGZGZnBXMHlmRE1wNmg5T24xdmNCaXNTMG9LWUM2Vjl3TGV6NFU?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 07:00:01 GMT",
+      "summary": "민관이 9조 원 이상의 막대한 자금을 투입하여 세계 최상위 AI 개발을 위한 합작 법인을 내년에 출범시킨다. 국가 차원의 AI 기술 자립과 생태계 확장이 본격화된다.",
+      "importance": 5,
+      "aiImpact": 5,
+      "automationPotential": 3,
+      "investmentImpact": 5
+    },
+    {
+      "title": "프론티어 AI 개발에 '베라 루빈' 투입…GPU 8000장 집중 지원 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yaFNMQnRpcmtoVVMxSWVYaEt5ZVRlWW1OVkozbmpLYVdXMkR4UExacXNVbEs5c1FXNHU0d1FPVUdzZXFGNi1PT0FqVWc0eV9jUnlaOS1n?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 07:01:03 GMT",
+      "summary": "프론티어 AI 개발을 위해 '베라 루빈' 칩과 GPU 8000장이 집중 지원된다. 대규모 인프라 투자를 통한 초고성능 AI 모델 개발 경쟁이 가열되고 있다.",
+      "importance": 4,
+      "aiImpact": 5,
+      "automationPotential": 3,
+      "investmentImpact": 4
+    }
+  ],
+  "occupationRisks": [
+    {
+      "occupation": "상담원",
+      "tasks": [
+        "전화 민원 응대",
+        "고객 문의 처리"
+      ],
+      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 업무 현장에서의 역할 변화와 부작용이 노출됨.",
+      "stage": "현장 도입",
+      "evidence": [
+        {
+          "id": "article-93",
+          "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+          "reportDate": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "occupationAnalysis": {
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-31",
+    "articleCount": 100,
+    "model": "gemini-3.5-flash-lite",
+    "proposedCount": 1,
+    "acceptedCount": 1
+  },
+  "id": "2026-12-31"
+}
