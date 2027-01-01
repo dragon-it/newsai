@@ -1,7 +1,89 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T02:05:57.580Z",
+  "updatedAt": "2027-01-01T02:21:29.994Z",
   "reports": [
+    {
+      "lastUpdated": "2027-01-01T02:21:29.971Z",
+      "reportDate": "2027. 1. 1.",
+      "summary": "- 인프라 및 생태계 확장: 일상 전반과 산업 현장에서 에이전틱 AI 도입이 가속화되며 관련 인프라와 서비스 생태계가 빠르게 확장되고 있음.\n\n- 보안 리스크 및 위협 대응: AI 고도화에 따른 해킹 도구 악용과 암호 체계 취약점 발견으로 인해 글로벌 보안 인프라 재구축과 대응 체계 마련이 시급해짐.\n\n- 저작권 및 윤리적 논란: AI를 활용한 창작물과 번역, 그리고 책임자들의 발언을 둘러싸고 사회적 윤리 논란과 투명성 검증 요구가 대두되고 있음.",
+      "summaryScore": 84,
+      "dailyVelocity": 1.2,
+      "velocityReason": "그록 5 베타 출시와 메타 AI 수장의 발언 등 첨단 AI 모델의 지능 향상 및 에이전트 관련 이슈가 업계 전반의 자동화 가능성을 부각함.",
+      "cumulativeRiskScore": 58.3,
+      "jobRiskScore": 58.3,
+      "riskScoreBreakdown": [
+        {
+          "event": "그록 5 베타 출시 및 AI 3강 진입",
+          "sign": "+",
+          "impact": 4,
+          "newsIndex": 2
+        },
+        {
+          "event": "메타 AI 책임자의 인간 비하 및 AI 사업 우위 발언",
+          "sign": "+",
+          "impact": 3,
+          "newsIndex": 5
+        }
+      ],
+      "occupationRisks": [
+        {
+          "occupation": "상담원",
+          "tasks": [
+            "전화 민원 응대",
+            "고객 문의 대응"
+          ],
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 고용 환경 변화와 부작용이 노출됨.",
+          "stage": "현장 도입",
+          "evidence": [
+            {
+              "id": "article-98",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "occupation": "번역가",
+          "tasks": [
+            "도서 번역",
+            "외서 전문 번역"
+          ],
+          "reason": "AI를 활용한 도서 번역 후 가짜 번역가 이름을 내세워 유통한 사례가 적발되어 출판계에 파장을 일으켰으며, 번역 직무의 자동화와 윤리적 문제가 대두됨.",
+          "stage": "고용 영향 확인",
+          "evidence": [
+            {
+              "id": "article-84",
+              "title": "[단독] AI 클릭 몇번에 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 - 한겨레",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdWlOZlRac1pmdjZGUlg1VERxSVE4TUlxQ1dqempqV0Ixdkd4Q3F3MjJkSDdlNElWb2dWTld3QW12cnp0d0ZBUm8xV1JWTGFNZWRPVkN2a1hpVGxOUDRCblFPU2I?oc=5",
+              "reportDate": "2026-12-09"
+            },
+            {
+              "id": "article-85",
+              "title": "‘가짜 번역가’ 글항아리 “AI 번역 안 밝혀 책임 통감…전액 환불” - 한겨레",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5TWdZc2xiLVZjaFlpSXViUDB6NEpaeFMtb1pJZGdsM1o1Nm5VbWcwVkRjYlZTeHpYWnF5YzZZcTBfNkNsSW1LMUZUVEM5SEptNllIR2llNkdwdHd4V09RcjNRaw?oc=5",
+              "reportDate": "2026-12-09"
+            },
+            {
+              "id": "article-86",
+              "title": "AI로 책 번역하고 가짜 번역가까지 내세웠다…출판사 글항아리, 판매 중단·환불 - 중앙일보",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tTThoMkMyNmlqUV8wSkxZNklicnZwT0pNOURqUm1ZTHU2NkhFTVY1VldxM3pDeVFpVzhHRGxPMkZhRUJvdTNsZW9paTZreXFLVGlLY293?oc=5",
+              "reportDate": "2026-12-09"
+            }
+          ]
+        }
+      ],
+      "occupationAnalysis": {
+        "startDate": "2026-12-03",
+        "endDate": "2027-01-01",
+        "articleCount": 100,
+        "model": "gemini-3.5-flash-lite",
+        "proposedCount": 2,
+        "acceptedCount": 2
+      },
+      "id": "2027-01-01",
+      "fileName": "2027-01-01.json"
+    },
     {
       "lastUpdated": "2026-12-31T02:05:57.542Z",
       "reportDate": "2026. 12. 31.",
@@ -5449,12 +5531,13 @@
         "문서 번역",
         "출판물 외국어 번역",
         "도서 번역",
-        "문헌 외국어 변환"
+        "문헌 외국어 변환",
+        "외서 전문 번역"
       ],
-      "reason": "AI를 활용한 자동 번역 도서 출간 및 가짜 번역가 명의 활용 사례가 적발되면서 번역 업무 영역에서 AI 활용의 투명성과 저작물 검증 문제가 대두됨.",
+      "reason": "AI를 활용한 도서 번역 후 가짜 번역가 이름을 내세워 유통한 사례가 적발되어 출판계에 파장을 일으켰으며, 번역 직무의 자동화와 윤리적 문제가 대두됨.",
       "stage": "고용 영향 확인",
       "firstObserved": "2026-12-09",
-      "lastObserved": "2026-12-27",
+      "lastObserved": "2027-01-01",
       "lastEvidenceDate": "2026-12-09",
       "evidence": [
         {
@@ -5691,6 +5774,35 @@
               "reportDate": "2026-12-09"
             }
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "stage": "고용 영향 확인",
+          "reason": "AI를 활용한 도서 번역 후 가짜 번역가 이름을 내세워 유통한 사례가 적발되어 출판계에 파장을 일으켰으며, 번역 직무의 자동화와 윤리적 문제가 대두됨.",
+          "tasks": [
+            "도서 번역",
+            "외서 전문 번역"
+          ],
+          "evidence": [
+            {
+              "id": "article-84",
+              "title": "[단독] AI 클릭 몇번에 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 - 한겨레",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdWlOZlRac1pmdjZGUlg1VERxSVE4TUlxQ1dqempqV0Ixdkd4Q3F3MjJkSDdlNElWb2dWTld3QW12cnp0d0ZBUm8xV1JWTGFNZWRPVkN2a1hpVGxOUDRCblFPU2I?oc=5",
+              "reportDate": "2026-12-09"
+            },
+            {
+              "id": "article-85",
+              "title": "‘가짜 번역가’ 글항아리 “AI 번역 안 밝혀 책임 통감…전액 환불” - 한겨레",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5TWdZc2xiLVZjaFlpSXViUDB6NEpaeFMtb1pJZGdsM1o1Nm5VbWcwVkRjYlZTeHpYWnF5YzZZcTBfNkNsSW1LMUZUVEM5SEptNllIR2llNkdwdHd4V09RcjNRaw?oc=5",
+              "reportDate": "2026-12-09"
+            },
+            {
+              "id": "article-86",
+              "title": "AI로 책 번역하고 가짜 번역가까지 내세웠다…출판사 글항아리, 판매 중단·환불 - 중앙일보",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tTThoMkMyNmlqUV8wSkxZNklicnZwT0pNOURqUm1ZTHU2NkhFTVY1VldxM3pDeVFpVzhHRGxPMkZhRUJvdTNsZW9paTZreXFLVGlLY293?oc=5",
+              "reportDate": "2026-12-09"
+            }
+          ]
         }
       ]
     },
@@ -5742,12 +5854,13 @@
         "전화 민원 응대 및 안내",
         "전화 민원 응대",
         "고객 문의 처리",
-        "반복적인 고객 문의 처리"
+        "반복적인 고객 문의 처리",
+        "고객 문의 대응"
       ],
-      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 업무 현장에서의 역할 변화와 부작용이 노출됨.",
+      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 고용 환경 변화와 부작용이 노출됨.",
       "stage": "현장 도입",
       "firstObserved": "2026-12-08",
-      "lastObserved": "2026-12-31",
+      "lastObserved": "2027-01-01",
       "lastEvidenceDate": "2026-12-07",
       "evidence": [
         {
@@ -5917,6 +6030,23 @@
           "evidence": [
             {
               "id": "article-93",
+              "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+              "reportDate": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "stage": "현장 도입",
+          "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 고용 환경 변화와 부작용이 노출됨.",
+          "tasks": [
+            "전화 민원 응대",
+            "고객 문의 대응"
+          ],
+          "evidence": [
+            {
+              "id": "article-98",
               "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
               "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
               "reportDate": "2026-12-07"
