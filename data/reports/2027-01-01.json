@@ -1,0 +1,133 @@
+{
+  "lastUpdated": "2027-01-01T02:21:29.971Z",
+  "reportDate": "2027. 1. 1.",
+  "summary": "- 인프라 및 생태계 확장: 일상 전반과 산업 현장에서 에이전틱 AI 도입이 가속화되며 관련 인프라와 서비스 생태계가 빠르게 확장되고 있음.\n\n- 보안 리스크 및 위협 대응: AI 고도화에 따른 해킹 도구 악용과 암호 체계 취약점 발견으로 인해 글로벌 보안 인프라 재구축과 대응 체계 마련이 시급해짐.\n\n- 저작권 및 윤리적 논란: AI를 활용한 창작물과 번역, 그리고 책임자들의 발언을 둘러싸고 사회적 윤리 논란과 투명성 검증 요구가 대두되고 있음.",
+  "summaryScore": 84,
+  "dailyVelocity": 1.2,
+  "velocityReason": "그록 5 베타 출시와 메타 AI 수장의 발언 등 첨단 AI 모델의 지능 향상 및 에이전트 관련 이슈가 업계 전반의 자동화 가능성을 부각함.",
+  "cumulativeRiskScore": 58.3,
+  "jobRiskScore": 58.3,
+  "riskScoreBreakdown": [
+    {
+      "event": "그록 5 베타 출시 및 AI 3강 진입",
+      "sign": "+",
+      "impact": 4,
+      "newsIndex": 2
+    },
+    {
+      "event": "메타 AI 책임자의 인간 비하 및 AI 사업 우위 발언",
+      "sign": "+",
+      "impact": 3,
+      "newsIndex": 5
+    }
+  ],
+  "news": [
+    {
+      "title": "“AI 시대, 이 능력 필수” 뇌과학자 정재승이 꼽은 유망 분야 - 중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pcXR5R0tPZWtBMjd4ZDVrVUo2Vkx6T3piX3ZHRmhDdGFHUFMwMUhzVnF3azlJeWQ0ZjNuUnRpaDlpb2kycGh0c0xra2Z0aDQzRFVLdzZn?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 21:00:00 GMT",
+      "summary": "뇌과학자 정재승 교수가 AI 시대에 필수적인 유망 분야와 역량을 조명했다. 기술 변화에 대응하기 위한 개인의 핵심 역량 강화가 중요하게 다뤄졌다.",
+      "importance": 4,
+      "aiImpact": 3,
+      "automationPotential": 2,
+      "investmentImpact": 3
+    },
+    {
+      "title": "'그록 5' 베타 출시...지능 25점 상승하며 \"AI 3강\" 진입 - AI타임스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xbno2aVc4RTMxTXJUY2liNEdsZnhYbzR1Qy1XZUVUbURzNUhpaXF5Qy1YTy1qdlpvN1o0OU11RnNfc0Y4bTIwbHhLOURJTzNPZ05TaFBSbl9SOTItb1UyeVpwNjFFbDJmX3c?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 21:53:55 GMT",
+      "summary": "일론 머스크의 xAI가 '그록 5' 베타 버전을 출시하며 지능 점수를 크게 높였다. 이를 통해 빅테크 간의 초고성능 AI 경쟁이 한층 더 격화되는 양상이다.",
+      "importance": 5,
+      "aiImpact": 5,
+      "automationPotential": 4,
+      "investmentImpact": 5
+    },
+    {
+      "title": "'인간 비하' 논란 메타 AI수장 \"불법녹음\" 주장에 내로남불 비판 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wa2ZRYnVBWno0SUlaVWZ5YWR2Mzd4V0dleWVxaG1MNW1VNkVGMU44T0p2c2EwX1E4ZzIyZF90SGVCbDhnaEtxZEdLb3RWM1FrbU92aUJGeEV2TjTSAWBBVV95cUxNaG9FNWgzbGEyY2V4dmFPRlVXaW1tR2VoQXRhRjk3amVIZHpvcHlrcjFjSGkwN0lLZmdpOWstZzVvVF9ZOFNITUpJVlpwNXRaV25Rc2c4MWVIOGJRRG5nVGQ?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 00:16:13 GMT",
+      "summary": "메타의 AI 수장이 과거 불법 녹음 주장에 이어 내로남불 비판에 직면했다. AI 리더들의 발언과 태도가 연일 사회적 논란의 중심으로 떠오르고 있다.",
+      "importance": 3,
+      "aiImpact": 3,
+      "automationPotential": 1,
+      "investmentImpact": 2
+    },
+    {
+      "title": "저커버그가 영입한 ‘29살 천재’ 메타 AI 수장 “인간은 저능아” 막말 논란 - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWUN2UEdUX2tXSFJHZjlfZE94TnBKR3dLVktRTEJpZ2dxNHhMZDVtQnpzcVpzRW5UNGRlWWdpc21SMm9UY0s2cjRJWFlNMzhNamlDSXZNOU5VekVkYXdJNjliUGphaVNRWG91a21Pd1JWbF9TdmMwNHNkQTRDNXpqb09B?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 13:11:00 GMT",
+      "summary": "저커버그가 영입한 메타의 젊은 AI 책임자가 인간을 비하하는 발언으로 구설수에 올랐다. AI 기술 우위를 강조하는 빅테크 내부의 오만한 시각이 파문을 낳고 있다.",
+      "importance": 3,
+      "aiImpact": 3,
+      "automationPotential": 1,
+      "investmentImpact": 2
+    },
+    {
+      "title": "메타 AI 책임자 \"인간은 너무 어리석어...AI가 사업도 더 잘할 것\" 파문 - AI타임스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnYnZLLUpDN2N0Tk83UHpmdkljbHlkbUp1elVzYk1YUTVDWFhLRi1FSjdlMGNNT2hxWkRQS2hYOENkZWU1cl9sdTZrdFBMdDZNT0JreFFLWUh0UWozX3RrYUp1VXBWRVRxRHc?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 03:40:41 GMT",
+      "summary": "메타 AI 책임자가 인간은 어리석으며 AI가 사업을 더 잘 수행할 것이라고 주장해 논란이 일었다. AI 중심의 경영과 인간 역할 대체에 대한 우려를 증폭시키고 있다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 4,
+      "investmentImpact": 3
+    }
+  ],
+  "occupationRisks": [
+    {
+      "occupation": "상담원",
+      "tasks": [
+        "전화 민원 응대",
+        "고객 문의 대응"
+      ],
+      "reason": "전화 민원 업무에 AI 비서가 도입되면서 상담원들이 과도한 스트레스와 자괴감을 호소하는 등 현장의 고용 환경 변화와 부작용이 노출됨.",
+      "stage": "현장 도입",
+      "evidence": [
+        {
+          "id": "article-98",
+          "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+          "reportDate": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "occupation": "번역가",
+      "tasks": [
+        "도서 번역",
+        "외서 전문 번역"
+      ],
+      "reason": "AI를 활용한 도서 번역 후 가짜 번역가 이름을 내세워 유통한 사례가 적발되어 출판계에 파장을 일으켰으며, 번역 직무의 자동화와 윤리적 문제가 대두됨.",
+      "stage": "고용 영향 확인",
+      "evidence": [
+        {
+          "id": "article-84",
+          "title": "[단독] AI 클릭 몇번에 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdWlOZlRac1pmdjZGUlg1VERxSVE4TUlxQ1dqempqV0Ixdkd4Q3F3MjJkSDdlNElWb2dWTld3QW12cnp0d0ZBUm8xV1JWTGFNZWRPVkN2a1hpVGxOUDRCblFPU2I?oc=5",
+          "reportDate": "2026-12-09"
+        },
+        {
+          "id": "article-85",
+          "title": "‘가짜 번역가’ 글항아리 “AI 번역 안 밝혀 책임 통감…전액 환불” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5TWdZc2xiLVZjaFlpSXViUDB6NEpaeFMtb1pJZGdsM1o1Nm5VbWcwVkRjYlZTeHpYWnF5YzZZcTBfNkNsSW1LMUZUVEM5SEptNllIR2llNkdwdHd4V09RcjNRaw?oc=5",
+          "reportDate": "2026-12-09"
+        },
+        {
+          "id": "article-86",
+          "title": "AI로 책 번역하고 가짜 번역가까지 내세웠다…출판사 글항아리, 판매 중단·환불 - 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tTThoMkMyNmlqUV8wSkxZNklicnZwT0pNOURqUm1ZTHU2NkhFTVY1VldxM3pDeVFpVzhHRGxPMkZhRUJvdTNsZW9paTZreXFLVGlLY293?oc=5",
+          "reportDate": "2026-12-09"
+        }
+      ]
+    }
+  ],
+  "occupationAnalysis": {
+    "startDate": "2026-12-03",
+    "endDate": "2027-01-01",
+    "articleCount": 100,
+    "model": "gemini-3.5-flash-lite",
+    "proposedCount": 2,
+    "acceptedCount": 2
+  },
+  "id": "2027-01-01"
+}
