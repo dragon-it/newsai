@@ -1,7 +1,93 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T02:21:29.994Z",
+  "updatedAt": "2027-01-02T02:22:41.882Z",
   "reports": [
+    {
+      "lastUpdated": "2027-01-02T02:22:41.468Z",
+      "reportDate": "2027. 1. 2.",
+      "summary": "- 해킹 및 보안 위협 격화: 제미나이 코드 유출과 고도화된 AI 해킹 도구 확산으로 글로벌 빅테크 및 보안 인프라의 방어전이 심화됨.\n\n- 인프라 투자 및 공급망 확대: 구글의 AI 반도체 증산에 힘입어 브로드컴 등의 관련 매출 성장이 기대되며 대규모 하드웨어 투자가 지속됨.\n\n- 에이전트 및 서비스 다변화: 캐릭터를 활용한 마케팅부터 일상 연동 에이전트까지 AI 에이전트의 생태계와 활용 범위가 급격히 확장 중임.",
+      "summaryScore": 88,
+      "dailyVelocity": 1.5,
+      "velocityReason": "AI 코드 유출 및 보안 위협 고도화 소식이 전해지며 AI 도입에 따른 인프라 및 리스크 관리 변화를 촉진함.",
+      "cumulativeRiskScore": 58.5,
+      "jobRiskScore": 58.5,
+      "riskScoreBreakdown": [
+        {
+          "event": "제미나이 코드 유출 및 보안 위협",
+          "sign": "+",
+          "impact": 4,
+          "newsIndex": 1
+        },
+        {
+          "event": "구글 AI 설계도 탈취 및 해킹 확산",
+          "sign": "+",
+          "impact": 4,
+          "newsIndex": 2
+        },
+        {
+          "event": "브로드컴 AI 반도체 증산 성장 기대",
+          "sign": "+",
+          "impact": 3,
+          "newsIndex": 3
+        }
+      ],
+      "occupationRisks": [
+        {
+          "occupation": "번역가",
+          "tasks": [
+            "도서 번역"
+          ],
+          "reason": "AI 번역 기술이 적용된 도서가 무단으로 출간되는 사례가 확인되었으나, 출판사가 번역 사실을 고지하지 않아 소비자와 저자 간 불신을 낳는 등 인간의 검토와 투명한 공지가 필수적입니다.",
+          "stage": "현장 도입",
+          "evidence": [
+            {
+              "id": "article-87",
+              "title": "[단독] AI 클릭 몇번에 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 - 한겨레",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdWlOZlRac1pmdjZGUlg1VERxSVE4TUlxQ1dqempqV0Ixdkd4Q3F3MjJkSDdlNElWb2dWTld3QW12cnp0d0ZBUm8xV1JWTGFNZWRPVkN2a1hpVGxOUDRCblFPU2I?oc=5",
+              "reportDate": "2026-12-09"
+            },
+            {
+              "id": "article-88",
+              "title": "‘가짜 번역가’ 글항아리 “AI 번역 안 밝혀 책임 통감…전액 환불” - 한겨레",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5TWdZc2xiLVZjaFlpSXViUDB6NEpaeFMtb1pJZGdsM1o1Nm5VbWcwVkRjYlZTeHpYWnF5YzZZcTBfNkNsSW1LMUZUVEM5SEptNllIR2llNkdwdHd4V09RcjNRaw?oc=5",
+              "reportDate": "2026-12-09"
+            },
+            {
+              "id": "article-89",
+              "title": "AI로 책 번역하고 가짜 번역가까지 내세웠다…출판사 글항아리, 판매 중단·환불 - 중앙일보",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tTThoMkMyNmlqUV8wSkxZNklicnZwT0pNOURqUm1ZTHU2NkhFTVY1VldxM3pDeVFpVzhHRGxPMkZhRUJvdTNsZW9paTZreXFLVGlLY293?oc=5",
+              "reportDate": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "occupation": "경비원",
+          "tasks": [
+            "인력 중심 경비"
+          ],
+          "reason": "인력 중심 경비에서 AI 및 스마트 관제로의 전환이 진행되고 있으나, 여전히 현장 상황에 대한 종합적 판단과 불확실성 대응에 인간 관리자의 개입이 필요합니다.",
+          "stage": "현장 도입",
+          "evidence": [
+            {
+              "id": "article-27",
+              "title": "브라질 보안 시장, 인력 중심 경비에서 AI·스마트 관제로 진화 중 - 보안뉴스",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DZjhWMHJ3d1QzeGhpY1VJcDJoNmlzVTlKOEEwbk5RZkEyWG5iX3VYRVgwOF9aWnFqNjB3UDFWeVlNWnpmVzJFUXZjY3I4Zkt2Z2pxX2NvTkljZmVFMGUxVkRjbnNwX2ktMUVJ?oc=5",
+              "reportDate": "2026-12-26"
+            }
+          ]
+        }
+      ],
+      "occupationAnalysis": {
+        "startDate": "2026-12-04",
+        "endDate": "2027-01-02",
+        "articleCount": 100,
+        "model": "gemini-3.5-flash-lite",
+        "proposedCount": 2,
+        "acceptedCount": 2
+      },
+      "id": "2027-01-02",
+      "fileName": "2027-01-02.json"
+    },
     {
       "lastUpdated": "2027-01-01T02:21:29.971Z",
       "reportDate": "2027. 1. 1.",
@@ -5348,6 +5434,44 @@
   ],
   "occupationTracking": [
     {
+      "id": "경비원",
+      "occupation": "경비원",
+      "tasks": [
+        "인력 중심 경비"
+      ],
+      "reason": "인력 중심 경비에서 AI 및 스마트 관제로의 전환이 진행되고 있으나, 여전히 현장 상황에 대한 종합적 판단과 불확실성 대응에 인간 관리자의 개입이 필요합니다.",
+      "stage": "현장 도입",
+      "firstObserved": "2027-01-02",
+      "lastObserved": "2027-01-02",
+      "lastEvidenceDate": "2026-12-26",
+      "evidence": [
+        {
+          "id": "article-27",
+          "title": "브라질 보안 시장, 인력 중심 경비에서 AI·스마트 관제로 진화 중 - 보안뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DZjhWMHJ3d1QzeGhpY1VJcDJoNmlzVTlKOEEwbk5RZkEyWG5iX3VYRVgwOF9aWnFqNjB3UDFWeVlNWnpmVzJFUXZjY3I4Zkt2Z2pxX2NvTkljZmVFMGUxVkRjbnNwX2ktMUVJ?oc=5",
+          "reportDate": "2026-12-26"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2027-01-02",
+          "stage": "현장 도입",
+          "reason": "인력 중심 경비에서 AI 및 스마트 관제로의 전환이 진행되고 있으나, 여전히 현장 상황에 대한 종합적 판단과 불확실성 대응에 인간 관리자의 개입이 필요합니다.",
+          "tasks": [
+            "인력 중심 경비"
+          ],
+          "evidence": [
+            {
+              "id": "article-27",
+              "title": "브라질 보안 시장, 인력 중심 경비에서 AI·스마트 관제로 진화 중 - 보안뉴스",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DZjhWMHJ3d1QzeGhpY1VJcDJoNmlzVTlKOEEwbk5RZkEyWG5iX3VYRVgwOF9aWnFqNjB3UDFWeVlNWnpmVzJFUXZjY3I4Zkt2Z2pxX2NvTkljZmVFMGUxVkRjbnNwX2ktMUVJ?oc=5",
+              "reportDate": "2026-12-26"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "전공의",
       "occupation": "전공의",
       "tasks": [
@@ -5534,10 +5658,10 @@
         "문헌 외국어 변환",
         "외서 전문 번역"
       ],
-      "reason": "AI를 활용한 도서 번역 후 가짜 번역가 이름을 내세워 유통한 사례가 적발되어 출판계에 파장을 일으켰으며, 번역 직무의 자동화와 윤리적 문제가 대두됨.",
-      "stage": "고용 영향 확인",
+      "reason": "AI 번역 기술이 적용된 도서가 무단으로 출간되는 사례가 확인되었으나, 출판사가 번역 사실을 고지하지 않아 소비자와 저자 간 불신을 낳는 등 인간의 검토와 투명한 공지가 필수적입니다.",
+      "stage": "현장 도입",
       "firstObserved": "2026-12-09",
-      "lastObserved": "2027-01-01",
+      "lastObserved": "2027-01-02",
       "lastEvidenceDate": "2026-12-09",
       "evidence": [
         {
@@ -5798,6 +5922,34 @@
             },
             {
               "id": "article-86",
+              "title": "AI로 책 번역하고 가짜 번역가까지 내세웠다…출판사 글항아리, 판매 중단·환불 - 중앙일보",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tTThoMkMyNmlqUV8wSkxZNklicnZwT0pNOURqUm1ZTHU2NkhFTVY1VldxM3pDeVFpVzhHRGxPMkZhRUJvdTNsZW9paTZreXFLVGlLY293?oc=5",
+              "reportDate": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "stage": "현장 도입",
+          "reason": "AI 번역 기술이 적용된 도서가 무단으로 출간되는 사례가 확인되었으나, 출판사가 번역 사실을 고지하지 않아 소비자와 저자 간 불신을 낳는 등 인간의 검토와 투명한 공지가 필수적입니다.",
+          "tasks": [
+            "도서 번역"
+          ],
+          "evidence": [
+            {
+              "id": "article-87",
+              "title": "[단독] AI 클릭 몇번에 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 - 한겨레",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdWlOZlRac1pmdjZGUlg1VERxSVE4TUlxQ1dqempqV0Ixdkd4Q3F3MjJkSDdlNElWb2dWTld3QW12cnp0d0ZBUm8xV1JWTGFNZWRPVkN2a1hpVGxOUDRCblFPU2I?oc=5",
+              "reportDate": "2026-12-09"
+            },
+            {
+              "id": "article-88",
+              "title": "‘가짜 번역가’ 글항아리 “AI 번역 안 밝혀 책임 통감…전액 환불” - 한겨레",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5TWdZc2xiLVZjaFlpSXViUDB6NEpaeFMtb1pJZGdsM1o1Nm5VbWcwVkRjYlZTeHpYWnF5YzZZcTBfNkNsSW1LMUZUVEM5SEptNllIR2llNkdwdHd4V09RcjNRaw?oc=5",
+              "reportDate": "2026-12-09"
+            },
+            {
+              "id": "article-89",
               "title": "AI로 책 번역하고 가짜 번역가까지 내세웠다…출판사 글항아리, 판매 중단·환불 - 중앙일보",
               "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tTThoMkMyNmlqUV8wSkxZNklicnZwT0pNOURqUm1ZTHU2NkhFTVY1VldxM3pDeVFpVzhHRGxPMkZhRUJvdTNsZW9paTZreXFLVGlLY293?oc=5",
               "reportDate": "2026-12-09"
