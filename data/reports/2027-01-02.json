@@ -1,0 +1,137 @@
+{
+  "lastUpdated": "2027-01-02T02:22:41.468Z",
+  "reportDate": "2027. 1. 2.",
+  "summary": "- 해킹 및 보안 위협 격화: 제미나이 코드 유출과 고도화된 AI 해킹 도구 확산으로 글로벌 빅테크 및 보안 인프라의 방어전이 심화됨.\n\n- 인프라 투자 및 공급망 확대: 구글의 AI 반도체 증산에 힘입어 브로드컴 등의 관련 매출 성장이 기대되며 대규모 하드웨어 투자가 지속됨.\n\n- 에이전트 및 서비스 다변화: 캐릭터를 활용한 마케팅부터 일상 연동 에이전트까지 AI 에이전트의 생태계와 활용 범위가 급격히 확장 중임.",
+  "summaryScore": 88,
+  "dailyVelocity": 1.5,
+  "velocityReason": "AI 코드 유출 및 보안 위협 고도화 소식이 전해지며 AI 도입에 따른 인프라 및 리스크 관리 변화를 촉진함.",
+  "cumulativeRiskScore": 58.5,
+  "jobRiskScore": 58.5,
+  "riskScoreBreakdown": [
+    {
+      "event": "제미나이 코드 유출 및 보안 위협",
+      "sign": "+",
+      "impact": 4,
+      "newsIndex": 1
+    },
+    {
+      "event": "구글 AI 설계도 탈취 및 해킹 확산",
+      "sign": "+",
+      "impact": 4,
+      "newsIndex": 2
+    },
+    {
+      "event": "브로드컴 AI 반도체 증산 성장 기대",
+      "sign": "+",
+      "impact": 3,
+      "newsIndex": 3
+    }
+  ],
+  "news": [
+    {
+      "title": "제미나이 코드 유출에 흔들린 AI판…해킹·방어전 '격화' - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XMzR1OTRrSDZCSXQ3djN4R01mNnVucVFJa01LZFJmV2RUOTBCd285d2FLTktYZzAwWGY1ZC1MYzhiWkp0QUYtY08wSEplNTB4NnZ0U1Z3?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 05:00:03 GMT",
+      "summary": "구글의 제미나이 관련 코드가 유출되면서 AI 업계 전반에 해킹과 방어전이 한층 격화되고 있다. 핵심 자산 보호와 보안 체계 강화의 중요성이 대두되는 상황이다.",
+      "importance": 5,
+      "aiImpact": 4,
+      "automationPotential": 2,
+      "investmentImpact": 4
+    },
+    {
+      "title": "수조 들인 구글 AI ‘설계도’... 해커가 탈취, 中·러로 가나 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ1ZzMm1rbkNpTWE2V0lGaUdvUmI4VDhoM2taZFBabmt6YXluWVowUWlOZzBwUE84QjJ3NVBROFF1SGstQnNKUGVzTGVxNDRyUjlZa1RDWDVDTzBzYnNSZFZDNlRpLUVFbk1BZnhLclgtTnF0WjNLR21VcW9LdjVzMGNnTQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 16:06:18 GMT",
+      "summary": "수조 원을 들인 구글의 핵심 AI 설계도가 해커에게 탈취당해 해외로 유출될 위험이 제기되었다. 빅테크 기업들의 보안 관리 부실이 도마 위에 오르고 있다.",
+      "importance": 5,
+      "aiImpact": 4,
+      "automationPotential": 2,
+      "investmentImpact": 4
+    },
+    {
+      "title": "브로드컴, 구글 AI 반도체 증산에 성장 기대감…올해 AI 매출 1,250억 달러 전망 - 제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVV0dvRDd2RU9ZSWt4ZzVMOE9JaTdJYm00SExrY21RMXczSFVmMHhmTUM5a1NjbUhaZ0NqcjljM1J5ajRXTE5oUDRRSVJYTm1PUHQ0OWdzWlRHVDlHc0dveFhHaVpPcEU?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 23:17:03 GMT",
+      "summary": "구글의 AI 반도체 증산에 힘입어 브로드컴의 가파른 실적 성장이 기대되고 있다. 올해 AI 관련 매출이 크게 증가할 것으로 전망되며 반도체 시장에 활력을 불어넣고 있다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 3,
+      "investmentImpact": 5
+    },
+    {
+      "title": "“AI 시대, 이 능력 필수” 뇌과학자 정재승이 꼽은 유망 분야 - 중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pcXR5R0tPZWtBMjd4ZDVrVUo2Vkx6T3piX3ZHRmhDdGFHUFMwMUhzVnF3azlJeWQ0ZjNuUnRpaDlpb2kycGh0c0xra2Z0aDQzRFVLdzZn?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 21:00:00 GMT",
+      "summary": "뇌과학자 정재승 교수가 AI 시대에 꼭 필요한 필수 능력과 유망 분야를 조명했다. 기술 변화에 발맞춘 인재 양성과 역량 강화를 강조하는 내용이다.",
+      "importance": 3,
+      "aiImpact": 3,
+      "automationPotential": 2,
+      "investmentImpact": 2
+    },
+    {
+      "title": "\"인류 구한다는 오만\"…앤트로픽의 사상적 고향서 나온 경고 [김인엽의 AI 프런티어] - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBETXJtd05Wb0F5TFA3SktuNXRCd2VJbEE0c3Fma0t1Yi1HLU1MRF9UV3h6MjNMa1FDdEdkakJhUlBvZjJCeGlzSHdIODBURnV2UHJsc0YxbmFYQQ?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 01:00:02 GMT",
+      "summary": "앤트로픽의 사상적 고향에서 AI 발전 속도와 오만을 비판하는 경고의 목소리가 나왔다. 통제 불능과 기술 만능주의에 대한 철학적 성찰이 요구되고 있다.",
+      "importance": 4,
+      "aiImpact": 4,
+      "automationPotential": 2,
+      "investmentImpact": 3
+    }
+  ],
+  "occupationRisks": [
+    {
+      "occupation": "번역가",
+      "tasks": [
+        "도서 번역"
+      ],
+      "reason": "AI 번역 기술이 적용된 도서가 무단으로 출간되는 사례가 확인되었으나, 출판사가 번역 사실을 고지하지 않아 소비자와 저자 간 불신을 낳는 등 인간의 검토와 투명한 공지가 필수적입니다.",
+      "stage": "현장 도입",
+      "evidence": [
+        {
+          "id": "article-87",
+          "title": "[단독] AI 클릭 몇번에 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdWlOZlRac1pmdjZGUlg1VERxSVE4TUlxQ1dqempqV0Ixdkd4Q3F3MjJkSDdlNElWb2dWTld3QW12cnp0d0ZBUm8xV1JWTGFNZWRPVkN2a1hpVGxOUDRCblFPU2I?oc=5",
+          "reportDate": "2026-12-09"
+        },
+        {
+          "id": "article-88",
+          "title": "‘가짜 번역가’ 글항아리 “AI 번역 안 밝혀 책임 통감…전액 환불” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5TWdZc2xiLVZjaFlpSXViUDB6NEpaeFMtb1pJZGdsM1o1Nm5VbWcwVkRjYlZTeHpYWnF5YzZZcTBfNkNsSW1LMUZUVEM5SEptNllIR2llNkdwdHd4V09RcjNRaw?oc=5",
+          "reportDate": "2026-12-09"
+        },
+        {
+          "id": "article-89",
+          "title": "AI로 책 번역하고 가짜 번역가까지 내세웠다…출판사 글항아리, 판매 중단·환불 - 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tTThoMkMyNmlqUV8wSkxZNklicnZwT0pNOURqUm1ZTHU2NkhFTVY1VldxM3pDeVFpVzhHRGxPMkZhRUJvdTNsZW9paTZreXFLVGlLY293?oc=5",
+          "reportDate": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "occupation": "경비원",
+      "tasks": [
+        "인력 중심 경비"
+      ],
+      "reason": "인력 중심 경비에서 AI 및 스마트 관제로의 전환이 진행되고 있으나, 여전히 현장 상황에 대한 종합적 판단과 불확실성 대응에 인간 관리자의 개입이 필요합니다.",
+      "stage": "현장 도입",
+      "evidence": [
+        {
+          "id": "article-27",
+          "title": "브라질 보안 시장, 인력 중심 경비에서 AI·스마트 관제로 진화 중 - 보안뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DZjhWMHJ3d1QzeGhpY1VJcDJoNmlzVTlKOEEwbk5RZkEyWG5iX3VYRVgwOF9aWnFqNjB3UDFWeVlNWnpmVzJFUXZjY3I4Zkt2Z2pxX2NvTkljZmVFMGUxVkRjbnNwX2ktMUVJ?oc=5",
+          "reportDate": "2026-12-26"
+        }
+      ]
+    }
+  ],
+  "occupationAnalysis": {
+    "startDate": "2026-12-04",
+    "endDate": "2027-01-02",
+    "articleCount": 100,
+    "model": "gemini-3.5-flash-lite",
+    "proposedCount": 2,
+    "acceptedCount": 2
+  },
+  "id": "2027-01-02"
+}
